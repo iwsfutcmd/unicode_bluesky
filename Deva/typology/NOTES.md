@@ -5,7 +5,7 @@ Figures are for Noto Sans Devanagari 2.007.
 
 ## Size of the inventory
 
-- 845 glyphs, of which **223 are variants** of another glyph (same content,
+- 845 glyphs, of which **222 are variants** of another glyph (same content,
   different shape). That leaves **623 distinct graphemic units**.
 - Of the 623: 184 conjuncts, 112 consonant letters (full and half), 82 Vedic
   and annotation marks, 65 punctuation and symbols, 65 fused mark clusters,

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devanagari glyph typology</title>
+<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Display:wght@600;700&display=swap">
+<style>
+/* VOICE work: a research reference, read closely, graphics-desk clarity
+   IDEA a foundry's printed character-set proof: every glyph on a grid, rubric red for what matters
+   PICTURE the mosaic of all glyphs grouped by type; in Systems, the cross-product grids themselves
+   COLOUR white ground, near-black ink, vermilion rubric #d22f1d, indigo #2c3e94 for variants; night #13110f
+   TYPE Noto Sans Display 700 for titles, Noto Sans text, Noto Sans Devanagari for samples
+   LAYOUT title + tabs across the top; figures row, mosaic full width, two bar charts side by side; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#13110f);--ink:light-dark(#16130f,#f2eee8);--mute:light-dark(#6b645c,#a59d93);--rule:light-dark(#e6e1da,#2e2a25);--panel:light-dark(#f7f4f0,#1c1915);--red:light-dark(#d22f1d,#ff6a55);--ind:light-dark(#2c3e94,#97a8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Noto Sans Display","Noto Sans",sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.2vw,46px)}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
+p{margin:.3em 0 1em;max-width:68ch}
+.lede{color:var(--mute);font-size:17px}
+header.band{border-bottom:1px solid var(--rule);padding-bottom:0}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin-top:18px}
+nav a{padding:10px 16px;min-height:44px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent;font-weight:600}
+nav a[aria-current=page]{border-color:var(--red);color:var(--red)}
+nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,.tile:focus-visible{outline:3px solid var(--ind);outline-offset:2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0 8px}
+.fig-n{font:700 clamp(28px,3.6vw,40px)/1 "Noto Sans Display",sans-serif;font-variant-numeric:tabular-nums}
+.fig-l{color:var(--mute);font-size:14px}
+.fig-n.red{color:var(--red)}
+.mosaic{display:grid;gap:14px;margin-top:10px}
+.mrow{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;align-items:start;border-top:1px solid var(--rule);padding-top:10px}
+.mrow b{font-size:15px}.mrow small{display:block;color:var(--mute);font-size:13px}
+.tiles{display:flex;flex-wrap:wrap;gap:2px}
+.tile{width:30px;height:38px;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;border-radius:3px}
+.tile:hover{background:var(--panel)}
+.tile svg{width:100%;height:100%;display:block}
+.tile.var{color:color-mix(in srgb,var(--ind) 70%,var(--bg))}
+.tile.unr{color:var(--red)}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:8px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}
+.bars{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:6px 10px;align-items:center;font-size:14px}
+.bar{height:16px;display:flex;background:var(--panel);border-radius:2px;overflow:hidden}
+.bar span{display:block;height:100%}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+table.sys{border-collapse:collapse;font-size:14px}
+.sys th{font-weight:600;padding:4px 6px;text-align:center;vertical-align:bottom;white-space:nowrap}
+.sys th small{display:block;color:var(--mute);font-weight:400}
+.sys td{padding:0;border:1px solid var(--rule);text-align:center}
+.sys th[scope=row]{text-align:right;vertical-align:middle;font-family:"Noto Sans",sans-serif;white-space:nowrap}
+.sys .tile{width:44px;height:52px}
+.sys td.empty::after{content:"·";color:var(--rule);font-size:20px}
+.sys.big .tile{width:64px;height:72px}
+section{margin-bottom:44px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:10px 0 14px}
+label{font-size:14px;color:var(--mute)}
+input[type=range]{width:min(320px,70vw);accent-color:var(--red);height:44px}
+select,input[type=search]{font:16px "Noto Sans",sans-serif;padding:9px 10px;border:1px solid var(--mute);border-radius:4px;background:var(--bg);color:var(--ink);min-height:44px}
+.out{font:700 22px "Noto Sans Display",sans-serif;color:var(--red);min-width:5ch}
+.ladder{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid var(--rule)}
+.ladder figure{margin:0;text-align:center;font-size:13px;color:var(--mute)}
+.ladder svg{width:86px;height:70px;display:block;color:var(--ink)}
+.browse{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.card{border:1px solid var(--rule);border-radius:4px;background:none;color:var(--ink);padding:4px 2px 6px;cursor:pointer;font:12px/1.2 "Noto Sans",sans-serif;overflow:hidden}
+.card svg{width:100%;height:58px;display:block}
+.card span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute)}
+.card.var svg{color:color-mix(in srgb,var(--ind) 75%,var(--bg))}
+.card.unr svg{color:var(--red)}
+.card[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+aside{position:sticky;top:12px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);padding:16px}
+aside svg.big{width:100%;height:240px;display:block;background:var(--bg);border-radius:4px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:14px;margin:12px 0}
+dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.deva{font-family:"Noto Sans Devanagari",sans-serif;font-size:20px;line-height:1.3}
+.count{color:var(--mute);font-size:14px;margin:0 0 8px}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
+[hidden]{display:none!important}
+@media(max-width:860px){.browse{grid-template-columns:minmax(0,1fr)}aside{position:static;order:-1}}
+@media(max-width:600px){.mrow{grid-template-columns:minmax(0,1fr)}.tile{width:26px;height:34px}.sys .tile{width:36px;height:44px}.sys.big .tile{width:48px;height:56px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Noto Sans Devanagari draws <span id="h-g">845</span> glyphs for <span id="h-d">623</span> distinct written units</h1>
+  <p class="lede">Every glyph in the font, sorted by what it depicts, not by how Unicode encodes it. <span id="fontname"></span>.</p>
+  <nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a></nav>
+</div></header>
+
+<main>
+<div id="v-overview" class="band"><div class="wrap">
+  <div class="figs" id="figs"></div>
+  <div class="key"><span><i style="background:var(--ink)"></i>distinct unit</span><span><i style="background:color-mix(in srgb,var(--ind) 70%,var(--bg))"></i>variant of another glyph</span><span><i style="background:var(--red)"></i>no input produces it</span><span>Select any glyph for details.</span></div>
+  <div class="mosaic" id="mosaic"></div>
+  <div class="two" style="margin-top:40px">
+    <section><h2>Variants are mostly marks, not consonants</h2><p class="lede">Distinct units and variants per type.</p><div class="bars" id="bars-type"></div></section>
+    <section><h2>Most variants are i-sign lengths</h2><p class="lede">Why a variant exists.</p><div class="bars" id="bars-var"></div></section>
+  </div>
+</div></div>
+
+<div id="v-systems" class="band" hidden><div class="wrap">
+  <section>
+    <h2>Rakār gives most consonants two more forms</h2>
+    <p class="lede">Each consonant in each form the font draws. Columns are independent dimensions: stem (full or half), subscript ra, nukta.</p>
+    <div class="scroll"><table class="sys" id="t-cons"></table></div>
+  </section>
+  <section>
+    <h2>Only <span id="n-pairs"></span> consonant pairs ligate; all others are drawn from half forms</h2>
+    <p class="lede">Two-consonant conjuncts without rakār. Rows: first consonant. Columns: second. Half-form conjuncts are in indigo.</p>
+    <div class="scroll"><table class="sys" id="t-pairs"></table></div>
+  </section>
+  <section>
+    <h2>Marks above combine as a product, and the i-signs add length</h2>
+    <p class="lede">Vowel sign × reph × nasal sign, each cell one glyph. Move the slider to see the i- and ī-sign lengths, set by the width of the consonants they reach over.</p>
+    <div class="ctl"><label for="len">Length</label><input id="len" type="range" min="0" max="15" value="0"><span class="out" id="len-out">default</span></div>
+    <div class="scroll"><table class="sys big" id="t-above"></table></div>
+    <h3 style="margin:22px 0 6px;font-size:17px">All 16 i-signs on one scale</h3>
+    <div class="ladder" id="ladder"></div>
+  </section>
+  <section>
+    <h2>Marks below are nukta × rakār × vowel sign</h2>
+    <p class="lede">Everything that hangs below a consonant, fused into one glyph.</p>
+    <div class="scroll"><table class="sys big" id="t-below"></table></div>
+  </section>
+  <section>
+    <h2>Vedic accents move out of the way of the marks they share space with</h2>
+    <p class="lede">The same accent, raised to clear what sits on the i-sign beneath it.</p>
+    <div class="scroll"><table class="sys big" id="t-vedic"></table></div>
+  </section>
+</div></div>
+
+<div id="v-browse" class="band" hidden><div class="wrap">
+  <div class="ctl">
+    <label for="f-type">Type</label><select id="f-type"></select>
+    <label for="f-var">Show</label><select id="f-var"><option value="all">all glyphs</option><option value="d">distinct units only</option><option value="v">variants only</option></select>
+    <label for="f-kind">Reached</label><select id="f-kind"><option value="">any way</option><option value="encoded">encoded</option><option value="shaped">by shaping only</option><option value="unreachable">not at all</option></select>
+    <input id="f-q" type="search" placeholder="Search name, value, parts" aria-label="Search">
+  </div>
+  <div class="browse">
+    <div><p class="count" id="count"></p><div class="grid" id="grid"></div></div>
+    <aside id="detail" aria-live="polite"></aside>
+  </div>
+</div></div>
+</main>
+<footer class="band"><div class="wrap">Generated from the glyph typology in <code>Deva/typology/</code> by <code>Deva/tools/explorer.py</code>. Values are ISO 15919; a comma below (ț) marks a nukta form with no standard reading; · marks a half form.</div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+
+<script>
+{
+const D = /*__DATA__*/null;
+const G = D.glyphs, byName = new Map(G.map(g => [g.n, g])), TYPES = D.types;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+// Glyph outlines: defined once, used everywhere.
+$("defs").innerHTML = G.map(g => `<path id="p${g.i}" d="${g.d}"/>`).join("");
+const TOP = -1150, H = 1500;  // font units, y down: room for marks above and below
+function vb(g, minW = 1000) {
+  if (!g.b) return `0 ${TOP} ${Math.max(g.a, minW)} ${H}`;
+  const w = Math.max(g.b[2] - g.b[0] + 160, minW), cx = (g.b[0] + g.b[2]) / 2;
+  return `${cx - w / 2} ${TOP} ${w} ${H}`;
+}
+const pic = (g, minW) => `<svg viewBox="${vb(g, minW)}" aria-hidden="true"><use href="#p${g.i}" fill="currentColor"/></svg>`;
+const cls = g => (g.k === "unreachable" ? "unr" : g.va ? "var" : "");
+const label = g => `${g.n}${g.v ? " — " + g.v : g.c ? " — " + g.c : ""}`;
+const tile = (name, minW) => {
+  const g = byName.get(name);
+  return g ? `<button class="tile ${cls(g)}" data-g="${esc(g.n)}" title="${esc(label(g))}" aria-label="${esc(label(g))}">${pic(g, minW)}</button>` : "";
+};
+
+// ---------- Overview ----------
+const n = G.length, nv = G.filter(g => g.va).length;
+$("h-g").textContent = n; $("h-d").textContent = n - nv; $("fontname").textContent = D.font;
+const enc = G.filter(g => g.k === "encoded").length, unr = G.filter(g => g.k === "unreachable").length;
+$("figs").innerHTML = [[n, "glyphs in the font"], [n - nv, "distinct units"], [nv, "variants of another glyph"],
+  [enc, "have their own code point"], [n - enc - unr, "only appear through shaping", "red"], [unr, "can't be produced at all"]]
+  .map(([v, l, c]) => `<div><div class="fig-n ${c || ""}">${v}</div><div class="fig-l">${l}</div></div>`).join("");
+const byType = t => G.filter(g => g.t === t).sort((a, b) => (a.s > b.s) - (a.s < b.s) || a.i - b.i);
+$("mosaic").innerHTML = TYPES.map(t => {
+  const gs = byType(t.id);
+  return `<div class="mrow"><div><b>${esc(t.title)}</b><small>${gs.length} glyphs, ${gs.filter(g => !g.va).length} distinct</small></div><div class="tiles">${gs.map(g => tile(g.n)).join("")}</div></div>`;
+}).join("");
+const maxT = Math.max(...TYPES.map(t => byType(t.id).length));
+$("bars-type").innerHTML = TYPES.map(t => {
+  const gs = byType(t.id), v = gs.filter(g => g.va).length, d = gs.length - v;
+  return `<span>${esc(t.title)}</span><div class="bar" title="${d} distinct, ${v} variants"><span style="width:${100 * d / maxT}%;background:var(--ink)"></span><span style="width:${100 * v / maxT}%;background:var(--ind)"></span></div><span class="num">${d} + ${v}</span>`;
+}).join("");
+const reasons = {};
+G.filter(g => g.va).forEach(g => { const r = g.va.split(/ #|:/)[0]; reasons[r] = (reasons[r] || 0) + 1; });
+const rs = Object.entries(reasons).sort((a, b) => b[1] - a[1]), maxR = rs[0][1];
+$("bars-var").innerHTML = rs.map(([r, c]) => `<span>${esc(r)}</span><div class="bar"><span style="width:${100 * c / maxR}%;background:var(--ind)"></span></div><span class="num">${c}</span>`).join("");
+
+// ---------- Systems ----------
+const S = D.systems;
+const cell = (name, minW) => name ? `<td>${tile(name, minW)}</td>` : `<td class="empty"></td>`;
+const filled = (rows, i) => rows.filter(r => r.cells[i]).length;
+{
+  const heads = [["full", ""], ["half", ""], ["+ rakār", "full"], ["+ rakār", "half"], ["nukta", "full"], ["nukta", "half"], ["nukta + rakār", "full"], ["nukta + rakār", "half"]];
+  $("t-cons").innerHTML = `<thead><tr><th></th>${heads.map((h, i) => `<th>${h[0]}<small>${h[1]} · ${filled(S.consonants, i)}</small></th>`).join("")}</tr></thead><tbody>` +
+    S.consonants.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c)).join("")}</tr>`).join("") + "</tbody>";
+}
+{
+  const firsts = [...new Set(S.pairs.map(p => p.a))], seconds = [...new Set(S.pairs.map(p => p.b))];
+  const at = new Map(S.pairs.map(p => [p.a + "|" + p.b, p]));
+  $("n-pairs").textContent = new Set(S.pairs.map(p => p.a + "|" + p.b)).size;
+  $("t-pairs").innerHTML = `<thead><tr><th></th>${seconds.map(b => `<th>${esc(b)}</th>`).join("")}</tr></thead><tbody>` +
+    firsts.map(a => `<tr><th scope="row">${esc(a)}</th>${seconds.map(b => { const p = at.get(a + "|" + b); return p ? `<td${p.form === "half" ? ' style="background:color-mix(in srgb,var(--ind) 12%,var(--bg))"' : ""}>${tile(p.g)}</td>` : `<td class="empty"></td>`; }).join("")}</tr>`).join("") + "</tbody>";
+}
+const aboveHeads = ["alone", "+ anusvāra", "+ candrabindu", "+ reph", "+ reph + anusvāra", "+ reph + candrabindu"];
+function drawAbove() {
+  const L = +$("len").value;
+  $("len-out").textContent = L ? "#" + L : "default";
+  $("t-above").innerHTML = `<thead><tr><th>sign</th>${aboveHeads.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
+    S.above.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(ls => {
+      // a length that doesn't exist for this sign falls back to its longest one
+      let name = ls[L]; if (!name && L) for (let i = L; i > 0 && !name; i--) name = ls[i];
+      return cell(name || ls[0] || ls[1], 1300);
+    }).join("")}</tr>`).join("") + "</tbody>";
+}
+$("len").addEventListener("input", drawAbove); drawAbove();
+$("ladder").innerHTML = S.above.find(r => r.label === "i").cells[0].map((name, i) => {
+  const g = byName.get(name); if (!g) return "";
+  return `<figure><svg viewBox="-80 -1150 1900 1500" aria-hidden="true"><line x1="-80" x2="1820" y1="0" y2="0" stroke="var(--rule)" stroke-width="12"/><use href="#p${g.i}" fill="currentColor"/></svg><figcaption>${i ? "#" + i : "default"}</figcaption></figure>`;
+}).join("");
+$("t-below").innerHTML = `<thead><tr><th>sign</th>${["alone", "+ nukta", "+ rakār", "+ nukta + rakār"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
+  S.below.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c, 1100)).join("")}</tr>`).join("") + "</tbody>";
+$("t-vedic").innerHTML = `<thead><tr><th>accent</th>${["default", "over i", "over i + anusvāra", "over i + candrabindu", "over i + reph", "over i + reph + candrabindu"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
+  S.vedic.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c, 900)).join("")}</tr>`).join("") + "</tbody>";
+
+// ---------- Browse ----------
+$("f-type").innerHTML = `<option value="">all types</option>` + TYPES.map(t => `<option value="${t.id}">${esc(t.title)}</option>`).join("");
+let selected = null;
+function filtered() {
+  const t = $("f-type").value, v = $("f-var").value, k = $("f-kind").value, q = $("f-q").value.trim().toLowerCase();
+  return G.filter(g => (!t || g.t === t) && (v === "all" || (v === "d") === !g.va) && (!k || g.k === k) &&
+    (!q || [g.n, g.v, g.c, g.s, g.va].some(x => (x || "").toLowerCase().includes(q))));
+}
+function drawGrid() {
+  const gs = filtered().sort((a, b) => TYPES.findIndex(t => t.id === a.t) - TYPES.findIndex(t => t.id === b.t) || (a.s > b.s) - (a.s < b.s) || a.i - b.i);
+  $("count").textContent = `${gs.length} of ${G.length} glyphs`;
+  $("grid").innerHTML = gs.length ? gs.map(g => `<button class="card ${cls(g)}" data-g="${esc(g.n)}" aria-pressed="${g.n === selected}" title="${esc(label(g))}">${pic(g)}<span>${esc(g.v || g.n)}</span></button>`).join("")
+    : `<p>No glyphs match. Clear the search or pick another type.</p>`;
+}
+function showDetail(name) {
+  const g = byName.get(name); if (!g) return;
+  selected = name;
+  const fam = G.filter(x => x.n !== g.n && ((g.vo && (x.n === g.vo || x.vo === g.vo)) || x.vo === g.n));
+  const w = Math.max(g.a, g.b ? g.b[2] : 0, 600), x0 = Math.min(0, g.b ? g.b[0] : 0) - 150;
+  const t = TYPES.find(t => t.id === g.t);
+  $("detail").innerHTML = `<svg class="big" viewBox="${x0} ${TOP} ${w - x0 + 150} ${H}" aria-hidden="true">
+      <line x1="${x0}" x2="${w + 150}" y1="0" y2="0" stroke="var(--rule)" stroke-width="8"/>
+      <line x1="0" x2="0" y1="${TOP}" y2="${TOP + H}" stroke="var(--rule)" stroke-width="6"/>
+      <line x1="${g.a}" x2="${g.a}" y1="${TOP}" y2="${TOP + H}" stroke="var(--red)" stroke-width="6" stroke-dasharray="20 20"/>
+      <use href="#p${g.i}" fill="currentColor"/></svg>
+    <dl><dt>Glyph</dt><dd><code>${esc(g.n)}</code></dd>
+    <dt>Type</dt><dd>${esc(t.title)}</dd><dt>Subtype</dt><dd>${esc(g.s)}</dd>
+    ${g.v ? `<dt>Value</dt><dd>${esc(g.v)}</dd>` : ""}<dt>Parts</dt><dd>${esc(g.c)}</dd>
+    ${g.va ? `<dt>Variant</dt><dd>${esc(g.va)}${g.vo ? ` of <code>${esc(g.vo)}</code>` : ""}</dd>` : ""}
+    <dt>Reached</dt><dd>${esc({encoded: "has its own code point", shaped: "only through shaping", unreachable: "no input produces it"}[g.k])}</dd>
+    ${g.w && g.t !== "technical" ? `<dt>Example</dt><dd class="deva">${esc(g.w)}</dd>` : ""}
+    <dt>Advance</dt><dd>${g.a} units <span style="color:var(--red)">(dashed line)</span></dd></dl>
+    ${fam.length ? `<p class="count">Same glyph family (${fam.length})</p><div class="tiles">${fam.map(x => tile(x.n)).join("")}</div>` : ""}`;
+  document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-pressed", c.dataset.g === name));
+}
+["f-type", "f-var", "f-kind"].forEach(id => $(id).addEventListener("change", drawGrid));
+$("f-q").addEventListener("input", drawGrid);
+
+// ---------- Routing and clicks ----------
+const VIEWS = ["overview", "systems", "browse"];
+function route() {
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview";
+  VIEWS.forEach(x => $("v-" + x).hidden = x !== v);
+  document.querySelectorAll("nav a").forEach(a => { if (a.getAttribute("href") !== "#" + v) a.removeAttribute("aria-current"); else a.setAttribute("aria-current", "page"); });
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-g]"); if (!b) return;
+  const name = b.dataset.g;
+  if (location.hash !== "#browse") {
+    $("f-type").value = ""; $("f-var").value = "all"; $("f-kind").value = ""; $("f-q").value = "";
+    location.hash = "browse";
+  }
+  showDetail(name);
+  if (!b.classList.contains("card")) document.querySelector(`.card[data-g="${CSS.escape(name)}"]`)?.scrollIntoView({block: "center"});
+});
+window.addEventListener("hashchange", route);
+drawGrid(); showDetail("k_ss_ra-deva"); route();
+}
+</script>
+</body>
+</html>
