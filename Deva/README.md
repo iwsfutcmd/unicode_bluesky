@@ -19,6 +19,8 @@ See [`noto/UPSTREAM.md`](noto/UPSTREAM.md) for exact provenance.
 |------|------|
 | [`noto/`](noto/) | Upstream snapshot: fonts, Glyphs sources (OFL) |
 | [`inventory/`](inventory/) | Generated glyph inventory, with a shaping witness for each glyph, and the font's feature code |
+| [`typology/`](typology/) | Glyphs sorted by what they depict (ignoring Unicode), with specimen sheets; [`NOTES.md`](typology/NOTES.md) has observations |
+| [`tools/`](tools/) | Devanagari-specific tools (`typology.py`) |
 | `Makefile` | `make` regenerates `inventory/` |
 
 To study how a particular string is shaped:

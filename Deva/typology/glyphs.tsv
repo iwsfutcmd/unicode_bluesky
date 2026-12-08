@@ -1,0 +1,846 @@
+gid	name	type	subtype	form	value	composition	variant	variant_of	kind	witness	advance
+92	gga-deva	consonant	additional letter, full form	full	g̤a	g̤a			encoded	ॻ	564
+93	jja-deva	consonant	additional letter, full form	full	j̤a	j̤a			encoded	ॼ	743
+94	ddda-deva	consonant	additional letter, full form	full	ḍ̤a	ḍ̤a			encoded	ॾ	541
+95	bba-deva	consonant	additional letter, full form	full	b̤a	b̤a			encoded	ॿ	571
+96	zha-deva	consonant	additional letter, full form	full	ža	ža			encoded	ॹ	743
+97	yaheavy-deva	consonant	additional letter, full form	full	ẏ̄a	ẏ̄a			encoded	ॺ	581
+98	marwaridda-deva	consonant	additional letter, full form	full	ḍ̈a	ḍ̈a			encoded	ॸ	555
+106	glottalstop-deva	consonant	additional letter, full form	full	ʔa	ʔa			encoded	ॽ	469
+262	gg-deva	consonant	additional letter, half form	half	g̤	g̤·			shaped	ॻ्क	281
+263	jj-deva	consonant	additional letter, half form	half	j̤	j̤·			shaped	ॼ्क	572
+264	bb-deva	consonant	additional letter, half form	half	b̤	b̤·			shaped	ॿ्क	401
+265	zh-deva	consonant	additional letter, half form	half	ž	ž·			shaped	ॹ्क	572
+266	y_heavy-deva	consonant	additional letter, half form	half	ẏ̄	ẏ̄·			shaped	ॺ्क	328
+56	ka-deva	consonant	basic letter, full form	full	ka	ka			encoded	क	768
+57	kha-deva	consonant	basic letter, full form	full	kha	kha			encoded	ख	818
+58	ga-deva	consonant	basic letter, full form	full	ga	ga			encoded	ग	563
+59	gha-deva	consonant	basic letter, full form	full	gha	gha			encoded	घ	591
+60	nga-deva	consonant	basic letter, full form	full	ṅa	ṅa			encoded	ङ	637
+61	ca-deva	consonant	basic letter, full form	full	ca	ca			encoded	च	635
+62	cha-deva	consonant	basic letter, full form	full	cha	cha			encoded	छ	701
+63	ja-deva	consonant	basic letter, full form	full	ja	ja			encoded	ज	742
+64	jha-deva	consonant	basic letter, full form	full	jha	jha			encoded	झ	756
+65	nya-deva	consonant	basic letter, full form	full	ña	ña			encoded	ञ	742
+66	tta-deva	consonant	basic letter, full form	full	ṭa	ṭa			encoded	ट	504
+67	ttha-deva	consonant	basic letter, full form	full	ṭha	ṭha			encoded	ठ	581
+68	dda-deva	consonant	basic letter, full form	full	ḍa	ḍa			encoded	ड	535
+69	ddha-deva	consonant	basic letter, full form	full	ḍha	ḍha			encoded	ढ	563
+70	nna-deva	consonant	basic letter, full form	full	ṇa	ṇa			encoded	ण	723
+71	ta-deva	consonant	basic letter, full form	full	ta	ta			encoded	त	570
+72	tha-deva	consonant	basic letter, full form	full	tha	tha			encoded	थ	639
+73	da-deva	consonant	basic letter, full form	full	da	da			encoded	द	531
+74	dha-deva	consonant	basic letter, full form	full	dha	dha			encoded	ध	615
+75	na-deva	consonant	basic letter, full form	full	na	na			encoded	न	555
+76	pa-deva	consonant	basic letter, full form	full	pa	pa			encoded	प	568
+77	pha-deva	consonant	basic letter, full form	full	pha	pha			encoded	फ	771
+78	ba-deva	consonant	basic letter, full form	full	ba	ba			encoded	ब	571
+79	bha-deva	consonant	basic letter, full form	full	bha	bha			encoded	भ	703
+80	ma-deva	consonant	basic letter, full form	full	ma	ma			encoded	म	598
+81	ya-deva	consonant	basic letter, full form	full	ya	ya			encoded	य	580
+82	ra-deva	consonant	basic letter, full form	full	ra	ra			encoded	र	409
+83	la-deva	consonant	basic letter, full form	full	la	la			encoded	ल	678
+84	va-deva	consonant	basic letter, full form	full	va	va			encoded	व	556
+85	sha-deva	consonant	basic letter, full form	full	śa	śa			encoded	श	680
+86	ssa-deva	consonant	basic letter, full form	full	ṣa	ṣa			encoded	ष	578
+87	sa-deva	consonant	basic letter, full form	full	sa	sa			encoded	स	676
+88	ha-deva	consonant	basic letter, full form	full	ha	ha			encoded	ह	531
+89	lla-deva	consonant	basic letter, full form	full	ḷa	ḷa			encoded	ळ	760
+99	jha-deva.NEP	consonant	basic letter, full form	full	jha	jha	regional style (Nepali)	jha-deva	shaped	झ	924
+478	la-deva.MAR	consonant	basic letter, full form	full	la	la	regional style (Marathi)	la-deva	shaped	ल	699
+482	sha-deva.MAR	consonant	basic letter, full form	full	śa	śa	regional style (Marathi)	sha-deva	shaped	श	672
+659	nga-deva.alt	consonant	basic letter, full form	full	ṅa	ṅa	shape: contextual alternate	nga-deva	shaped	ङ्रॄ	623
+660	cha-deva.alt	consonant	basic letter, full form	full	cha	cha	shape: contextual alternate	cha-deva	shaped	छ्रॄ	702
+661	tta-deva.alt	consonant	basic letter, full form	full	ṭa	ṭa	shape: contextual alternate	tta-deva	shaped	ट्रॄ	505
+662	ttha-deva.alt	consonant	basic letter, full form	full	ṭha	ṭha	shape: contextual alternate	ttha-deva	shaped	ठ्रॄ	586
+663	dda-deva.alt	consonant	basic letter, full form	full	ḍa	ḍa	shape: contextual alternate	dda-deva	shaped	ड्रॄ	542
+664	ddha-deva.alt	consonant	basic letter, full form	full	ḍha	ḍha	shape: contextual alternate	ddha-deva	shaped	ढ्रॄ	564
+665	ha-deva.alt	consonant	basic letter, full form	full	ha	ha	shape: contextual alternate	ha-deva	shaped	हॢ॒	531
+669	lla-deva.alt	consonant	basic letter, full form	full	ḷa	ḷa	shape: contextual alternate	lla-deva	shaped	ळ्रॄ	761
+232	k-deva	consonant	basic letter, half form	half	k	k·			shaped	क्क	609
+233	kh-deva	consonant	basic letter, half form	half	kh	kh·			shaped	ख्क	648
+234	g-deva	consonant	basic letter, half form	half	g	g·			shaped	ग्क	281
+235	gh-deva	consonant	basic letter, half form	half	gh	gh·			shaped	घ्क	351
+236	c-deva	consonant	basic letter, half form	half	c	c·			shaped	च्क	396
+237	ch-deva	consonant	basic letter, half form	half	ch	ch·			shaped	छ्क	701
+238	j-deva	consonant	basic letter, half form	half	j	j·			shaped	ज्क	572
+239	jh-deva	consonant	basic letter, half form	half	jh	jh·			shaped	झ्क	497
+240	ny-deva	consonant	basic letter, half form	half	ñ	ñ·			shaped	ञ्क	530
+241	nn-deva	consonant	basic letter, half form	half	ṇ	ṇ·			shaped	ण्क	475
+242	t-deva	consonant	basic letter, half form	half	t	t·			shaped	त्क	349
+243	th-deva	consonant	basic letter, half form	half	th	th·			shaped	थ्क	386
+244	dh-deva	consonant	basic letter, half form	half	dh	dh·			shaped	ध्क	376
+245	n-deva	consonant	basic letter, half form	half	n	n·			shaped	न्क	358
+246	p-deva	consonant	basic letter, half form	half	p	p·			shaped	प्क	308
+247	ph-deva	consonant	basic letter, half form	half	ph	ph·			shaped	फ्क	612
+248	b-deva	consonant	basic letter, half form	half	b	b·			shaped	ब्क	401
+249	bh-deva	consonant	basic letter, half form	half	bh	bh·			shaped	भ्क	439
+250	m-deva	consonant	basic letter, half form	half	m	m·			shaped	म्क	350
+251	y-deva	consonant	basic letter, half form	half	y	y·			shaped	य्क	328
+252	l-deva	consonant	basic letter, half form	half	l	l·			shaped	ल्क	500
+253	v-deva	consonant	basic letter, half form	half	v	v·			shaped	व्क	392
+254	sh-deva	consonant	basic letter, half form	half	ś	ś·			shaped	श्क	425
+255	ss-deva	consonant	basic letter, half form	half	ṣ	ṣ·			shaped	ष्क	376
+256	s-deva	consonant	basic letter, half form	half	s	s·			shaped	स्क	389
+257	h-deva	consonant	basic letter, half form	half	h	h·			shaped	ह्क	452
+258	ll-deva	consonant	basic letter, half form	half	ḷ	ḷ·			shaped	ळ्क	741
+259	jh-deva.NEP	consonant	basic letter, half form	half	jh	jh·	regional style (Nepali)	jh-deva	shaped	झ्क	765
+483	sh-deva.MAR	consonant	basic letter, half form	half	ś	ś·	regional style (Marathi)	sh-deva	shaped	श्क	432
+655	j-deva.alt	consonant	basic letter, half form	half	j	j·	shape: contextual alternate	j-deva	shaped	ज्ज	572
+657	n-deva.alt	consonant	basic letter, half form	half	n	n·	shape: contextual alternate	n-deva	shaped	न्थ	267
+658	m-deva.alt	consonant	basic letter, half form	half	m	m·	shape: contextual alternate	m-deva	shaped	म्भ	350
+221	qa-deva	consonant	nukta letter, full form	full	qa	qa			encoded	क़	768
+222	khha-deva	consonant	nukta letter, full form	full	ḵha	ḵha			encoded	ख़	818
+223	ghha-deva	consonant	nukta letter, full form	full	ġa	ġa			encoded	ग़	563
+224	za-deva	consonant	nukta letter, full form	full	za	za			encoded	ज़	742
+225	dddha-deva	consonant	nukta letter, full form	full	ṛa	ṛa			encoded	ड़	535
+226	rha-deva	consonant	nukta letter, full form	full	ṛha	ṛha			encoded	ढ़	563
+227	nnna-deva	consonant	nukta letter, full form	full	ṉa	ṉa			encoded	ऩ	555
+228	fa-deva	consonant	nukta letter, full form	full	fa	fa			encoded	फ़	771
+229	yya-deva	consonant	nukta letter, full form	full	ẏa	ẏa			encoded	य़	580
+230	rra-deva	consonant	nukta letter, full form	full	ṟa	ṟa			encoded	ऱ	409
+231	llla-deva	consonant	nukta letter, full form	full	ḻa	ḻa			encoded	ऴ	760
+267	q-deva	consonant	nukta letter, half form	half	q	q·			shaped	क़्क	609
+268	khh-deva	consonant	nukta letter, half form	half	ḵh	ḵh·			shaped	ख़्क	648
+269	ghh-deva	consonant	nukta letter, half form	half	ġ	ġ·			shaped	ग़्क	281
+270	gh_nukta-deva	consonant	nukta letter, half form	half	g̦h	g̦h·			shaped	घ़्क	351
+271	c_nukta-deva	consonant	nukta letter, half form	half	c̦	c̦·			shaped	च़्क	396
+272	ch_nukta-deva	consonant	nukta letter, half form	half	c̦h	c̦h·			shaped	छ़्क	701
+273	z-deva	consonant	nukta letter, half form	half	z	z·			shaped	ज़्क	572
+274	jh_nukta-deva	consonant	nukta letter, half form	half	j̦h	j̦h·			shaped	झ़्क	497
+275	ny_nukta-deva	consonant	nukta letter, half form	half	ñ̦	ñ̦·			shaped	ञ़्क	540
+276	nn_nukta-deva	consonant	nukta letter, half form	half	ṇ̦	ṇ̦·			shaped	ण़्क	467
+277	t_nukta-deva	consonant	nukta letter, half form	half	ț	ț·			shaped	त़्क	349
+278	th_nukta-deva	consonant	nukta letter, half form	half	țh	țh·			shaped	थ़्क	389
+279	dh_nukta-deva	consonant	nukta letter, half form	half	d̦h	d̦h·			shaped	ध़्क	362
+280	nnn-deva	consonant	nukta letter, half form	half	ṉ	ṉ·			shaped	ऩ्क	358
+281	p_nukta-deva	consonant	nukta letter, half form	half	p̦	p̦·			shaped	प़्क	308
+282	f-deva	consonant	nukta letter, half form	half	f	f·			shaped	फ़्क	612
+283	b_nukta-deva	consonant	nukta letter, half form	half	b̦	b̦·			shaped	ब़्क	401
+284	bh_nukta-deva	consonant	nukta letter, half form	half	b̦h	b̦h·			shaped	भ़्क	439
+285	m_nukta-deva	consonant	nukta letter, half form	half	m̦	m̦·			shaped	म़्क	350
+286	yy-deva	consonant	nukta letter, half form	half	ẏ	ẏ·			shaped	य़्क	328
+287	l_nukta-deva	consonant	nukta letter, half form	half	l̦	l̦·			shaped	ल़्क	500
+288	v_nukta-deva	consonant	nukta letter, half form	half	v̦	v̦·			shaped	व़्क	392
+289	sh_nukta-deva	consonant	nukta letter, half form	half	ș́	ș́·			shaped	श़्क	407
+290	ss_nukta-deva	consonant	nukta letter, half form	half	ṣ̦	ṣ̦·			shaped	ष़्क	376
+291	s_nukta-deva	consonant	nukta letter, half form	half	ș	ș·			shaped	स़्क	389
+292	h_nukta-deva	consonant	nukta letter, half form	half	h̦	h̦·			shaped	ह़्क	432
+293	ll_nukta-deva	consonant	nukta letter, half form	half	ḻ	ḻ·			shaped	ऴ्क	741
+294	jh_nukta-deva.NEP	consonant	nukta letter, half form	half	j̦h	j̦h·	regional style (Nepali)	jh_nukta-deva	shaped	झ़्क	765
+484	sh_nukta-deva.MAR	consonant	nukta letter, half form	half	ș́	ș́·	regional style (Marathi)	sh_nukta-deva	shaped	श़्क	432
+656	z-deva.alt	consonant	nukta letter, half form	half	z	z·	shape: contextual alternate	z-deva	shaped	ज़्ज	572
+90	k_ssa-deva	conjunct	2 consonants, full form	full	kṣa	k· + ṣa			shaped	क्ष	717
+91	j_nya-deva	conjunct	2 consonants, full form	full	jña	j· + ña			shaped	ज्ञ	641
+418	k_ta-deva.SAN	conjunct	2 consonants, full form	full	kta	k· + ta	regional style (Sanskrit)	k_ta-deva	shaped	क्त	835
+421	ng_ya-deva	conjunct	2 consonants, full form	full	ṅya	ṅ· + ya			shaped	ङ्य	1190
+422	ng_ka-deva	conjunct	2 consonants, full form	full	ṅka	ṅ· + ka			shaped	ङ्क	633
+423	ng_kha-deva	conjunct	2 consonants, full form	full	ṅkha	ṅ· + kha			shaped	ङ्ख	633
+424	ng_ga-deva	conjunct	2 consonants, full form	full	ṅga	ṅ· + ga			shaped	ङ्ग	633
+425	ng_gha-deva	conjunct	2 consonants, full form	full	ṅgha	ṅ· + gha			shaped	ङ्घ	633
+426	ng_ma-deva	conjunct	2 consonants, full form	full	ṅma	ṅ· + ma			shaped	ङ्म	633
+427	c_cha-deva	conjunct	2 consonants, full form	full	ccha	c· + cha			shaped	च्छ	1069
+429	ch_ya-deva	conjunct	2 consonants, full form	full	chya	ch· + ya			shaped	छ्य	1251
+430	ch_va-deva	conjunct	2 consonants, full form	full	chva	ch· + va			shaped	छ्व	702
+431	tt_tta-deva	conjunct	2 consonants, full form	full	ṭṭa	ṭ· + ṭa			shaped	ट्ट	489
+432	tt_ttha-deva	conjunct	2 consonants, full form	full	ṭṭha	ṭ· + ṭha			shaped	ट्ठ	489
+433	tt_ya-deva	conjunct	2 consonants, full form	full	ṭya	ṭ· + ya			shaped	ट्य	1015
+434	tth_ttha-deva	conjunct	2 consonants, full form	full	ṭhṭha	ṭh· + ṭha			shaped	ठ्ठ	571
+435	tth_ya-deva	conjunct	2 consonants, full form	full	ṭhya	ṭh· + ya			shaped	ठ्य	1129
+436	dd_dda-deva	conjunct	2 consonants, full form	full	ḍḍa	ḍ· + ḍa			shaped	ड्ड	542
+437	dd_ddha-deva	conjunct	2 consonants, full form	full	ḍḍha	ḍ· + ḍha			shaped	ड्ढ	542
+438	dd_ya-deva	conjunct	2 consonants, full form	full	ḍya	ḍ· + ya			shaped	ड्य	1087
+440	ddh_ddha-deva	conjunct	2 consonants, full form	full	ḍhḍha	ḍh· + ḍha			shaped	ढ्ढ	554
+441	ddh_ya-deva	conjunct	2 consonants, full form	full	ḍhya	ḍh· + ya			shaped	ढ्य	1108
+442	t_ta-deva	conjunct	2 consonants, full form	full	tta	t· + ta			shaped	त्त	691
+444	d_ga-deva	conjunct	2 consonants, full form	full	dga	d· + ga			shaped	द्ग	533
+445	d_gha-deva	conjunct	2 consonants, full form	full	dgha	d· + gha			shaped	द्घ	692
+446	d_da-deva	conjunct	2 consonants, full form	full	dda	d· + da			shaped	द्द	484
+448	d_dha-deva	conjunct	2 consonants, full form	full	ddha	d· + dha			shaped	द्ध	799
+450	d_ba-deva	conjunct	2 consonants, full form	full	dba	d· + ba			shaped	द्ब	580
+451	d_bha-deva	conjunct	2 consonants, full form	full	dbha	d· + bha			shaped	द्भ	789
+452	d_ma-deva	conjunct	2 consonants, full form	full	dma	d· + ma			shaped	द्म	733
+453	d_ya-deva	conjunct	2 consonants, full form	full	dya	d· + ya			shaped	द्य	630
+455	d_va-deva	conjunct	2 consonants, full form	full	dva	d· + va			shaped	द्व	575
+457	n_na-deva	conjunct	2 consonants, full form	full	nna	n· + na			shaped	न्न	570
+458	p_na-deva	conjunct	2 consonants, full form	full	pna	p· + na			shaped	प्न	569
+459	b_dha-deva	conjunct	2 consonants, full form	full	bdha	b· + dha			shaped	ब्ध	929
+460	v_ya-deva	conjunct	2 consonants, full form	full	vya	v· + ya			shaped	व्य	922
+461	sh_ca-deva	conjunct	2 consonants, full form	full	śca	ś· + ca			shaped	श्च	693
+463	sh_na-deva	conjunct	2 consonants, full form	full	śna	ś· + na			shaped	श्न	707
+464	sh_la-deva	conjunct	2 consonants, full form	full	śla	ś· + la			shaped	श्ल	1090
+465	sh_va-deva	conjunct	2 consonants, full form	full	śva	ś· + va			shaped	श्व	688
+467	ss_tta-deva	conjunct	2 consonants, full form	full	ṣṭa	ṣ· + ṭa			shaped	ष्ट	584
+469	ss_ttha-deva	conjunct	2 consonants, full form	full	ṣṭha	ṣ· + ṭha			shaped	ष्ठ	589
+471	h_nna-deva	conjunct	2 consonants, full form	full	hṇa	h· + ṇa			shaped	ह्ण	623
+472	h_na-deva	conjunct	2 consonants, full form	full	hna	h· + na			shaped	ह्न	622
+473	h_ma-deva	conjunct	2 consonants, full form	full	hma	h· + ma			shaped	ह्म	801
+474	h_ya-deva	conjunct	2 consonants, full form	full	hya	h· + ya			shaped	ह्य	787
+475	h_la-deva	conjunct	2 consonants, full form	full	hla	h· + la			shaped	ह्ल	616
+476	h_va-deva	conjunct	2 consonants, full form	full	hva	h· + va			shaped	ह्व	623
+481	sh_la-deva.MAR	conjunct	2 consonants, full form	full	śla	ś· + la	regional style (Marathi)	sh_la-deva	shaped	श्ल	1090
+485	r_ya-deva	conjunct	2 consonants, full form	full	rya	r· + ya			shaped	र‍्य	943
+486	marwaridd_ddha-deva	conjunct	2 consonants, full form	full	ḍ̈ḍha	ḍ̈· + ḍha			shaped	ॸ्ढ	659
+488	marwaridd_ya-deva	conjunct	2 consonants, full form	full	ḍ̈ya	ḍ̈· + ya			shaped	ॸ्य	814
+489	marwaridd_dda-deva	conjunct	2 consonants, full form	full	ḍ̈ḍ̈a	ḍ̈· + ḍ̈a			shaped	ॸ्ॸ	779
+667	d_da-deva.alt	conjunct	2 consonants, full form	full	dda	d· + da	shape: contextual alternate	d_da-deva	shaped	द्दु॒	484
+668	d_bha-deva.alt	conjunct	2 consonants, full form	full	dbha	d· + bha	shape: contextual alternate	d_bha-deva	shaped	द्भु॒	793
+260	k_ss-deva	conjunct	2 consonants, half form	half	kṣ	k· + ṣ·			shaped	क्ष्क	465
+261	j_ny-deva	conjunct	2 consonants, half form	half	jñ	j· + ñ·			shaped	ज्ञ्क	418
+419	k_t-deva.SAN	conjunct	2 consonants, half form	half	kt	k· + t·	regional style (Sanskrit)	k_t-deva	shaped	क्त्क	682
+443	t_t-deva	conjunct	2 consonants, half form	half	tt	t· + t·			shaped	त्त्क	470
+454	d_y-deva	conjunct	2 consonants, half form	half	dy	d· + y·			unreachable		379
+462	sh_c-deva	conjunct	2 consonants, half form	half	śc	ś· + c·			shaped	श्च्क	512
+466	sh_v-deva	conjunct	2 consonants, half form	half	śv	ś· + v·			shaped	श्व्क	512
+295	k_ra-deva	conjunct	2 consonants, with rakār, full form	full	kra	k· + rakār			shaped	क्र	768
+296	kh_ra-deva	conjunct	2 consonants, with rakār, full form	full	khra	kh· + rakār			shaped	ख्र	819
+297	g_ra-deva	conjunct	2 consonants, with rakār, full form	full	gra	g· + rakār			shaped	ग्र	564
+298	gh_ra-deva	conjunct	2 consonants, with rakār, full form	full	ghra	gh· + rakār			shaped	घ्र	591
+299	c_ra-deva	conjunct	2 consonants, with rakār, full form	full	cra	c· + rakār			shaped	च्र	635
+300	j_ra-deva	conjunct	2 consonants, with rakār, full form	full	jra	j· + rakār			shaped	ज्र	747
+301	jh_ra-deva	conjunct	2 consonants, with rakār, full form	full	jhra	jh· + rakār			shaped	झ्र	818
+302	ny_ra-deva	conjunct	2 consonants, with rakār, full form	full	ñra	ñ· + rakār			shaped	ञ्र	772
+303	nn_ra-deva	conjunct	2 consonants, with rakār, full form	full	ṇra	ṇ· + rakār			shaped	ण्र	723
+304	t_ra-deva	conjunct	2 consonants, with rakār, full form	full	tra	t· + rakār			shaped	त्र	552
+305	th_ra-deva	conjunct	2 consonants, with rakār, full form	full	thra	th· + rakār			shaped	थ्र	639
+306	d_ra-deva	conjunct	2 consonants, with rakār, full form	full	dra	d· + rakār			shaped	द्र	531
+307	dh_ra-deva	conjunct	2 consonants, with rakār, full form	full	dhra	dh· + rakār			shaped	ध्र	615
+308	n_ra-deva	conjunct	2 consonants, with rakār, full form	full	nra	n· + rakār			shaped	न्र	555
+309	p_ra-deva	conjunct	2 consonants, with rakār, full form	full	pra	p· + rakār			shaped	प्र	569
+310	ph_ra-deva	conjunct	2 consonants, with rakār, full form	full	phra	ph· + rakār			shaped	फ्र	771
+311	b_ra-deva	conjunct	2 consonants, with rakār, full form	full	bra	b· + rakār			shaped	ब्र	571
+312	bh_ra-deva	conjunct	2 consonants, with rakār, full form	full	bhra	bh· + rakār			shaped	भ्र	703
+313	m_ra-deva	conjunct	2 consonants, with rakār, full form	full	mra	m· + rakār			shaped	म्र	598
+314	y_ra-deva	conjunct	2 consonants, with rakār, full form	full	yra	y· + rakār			shaped	य्र	580
+315	l_ra-deva	conjunct	2 consonants, with rakār, full form	full	lra	l· + rakār			shaped	ल्र	689
+316	v_ra-deva	conjunct	2 consonants, with rakār, full form	full	vra	v· + rakār			shaped	व्र	556
+317	sh_ra-deva	conjunct	2 consonants, with rakār, full form	full	śra	ś· + rakār			shaped	श्र	708
+318	ss_ra-deva	conjunct	2 consonants, with rakār, full form	full	ṣra	ṣ· + rakār			shaped	ष्र	578
+319	s_ra-deva	conjunct	2 consonants, with rakār, full form	full	sra	s· + rakār			shaped	स्र	686
+320	h_ra-deva	conjunct	2 consonants, with rakār, full form	full	hra	h· + rakār			shaped	ह्र	531
+321	jh_ra-deva.NEP	conjunct	2 consonants, with rakār, full form	full	jhra	jh· + rakār	regional style (Nepali)	jh_ra-deva	shaped	झ्र	924
+322	gg_ra-deva	conjunct	2 consonants, with rakār, full form	full	g̤ra	g̤· + rakār			shaped	ॻ्र	564
+323	jj_ra-deva	conjunct	2 consonants, with rakār, full form	full	j̤ra	j̤· + rakār			shaped	ॼ्र	747
+324	bb_ra-deva	conjunct	2 consonants, with rakār, full form	full	b̤ra	b̤· + rakār			shaped	ॿ्र	571
+327	zh_ra-deva	conjunct	2 consonants, with rakār, full form	full	žra	ž· + rakār			shaped	ॹ्र	733
+328	y_ra_heavy-deva	conjunct	2 consonants, with rakār, full form	full	ẏ̄ra	ẏ̄· + rakār			shaped	ॺ्र	581
+329	k_ra-deva.SAN	conjunct	2 consonants, with rakār, full form	full	kra	k· + rakār	regional style (Sanskrit)	k_ra-deva	shaped	क्र	766
+330	q_ra-deva	conjunct	2 consonants, with rakār, full form	full	qra	q· + rakār			shaped	क़्र	768
+331	khh_ra-deva	conjunct	2 consonants, with rakār, full form	full	ḵhra	ḵh· + rakār			shaped	ख़्र	818
+332	ghh_ra-deva	conjunct	2 consonants, with rakār, full form	full	ġra	ġ· + rakār			shaped	ग़्र	564
+333	gh_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	g̦hra	g̦h· + rakār			shaped	घ़्र	591
+334	c_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	c̦ra	c̦· + rakār			shaped	च़्र	635
+335	z_ra-deva	conjunct	2 consonants, with rakār, full form	full	zra	z· + rakār			shaped	ज़्र	747
+336	jh_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	j̦hra	j̦h· + rakār			shaped	झ़्र	818
+337	ny_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	ñ̦ra	ñ̦· + rakār			shaped	ञ़्र	772
+338	nn_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	ṇ̦ra	ṇ̦· + rakār			shaped	ण़्र	723
+339	t_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	țra	ț· + rakār			shaped	त़्र	552
+340	th_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	țhra	țh· + rakār			shaped	थ़्र	639
+341	d_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	d̦ra	d̦· + rakār			shaped	द़्र	531
+342	dh_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	d̦hra	d̦h· + rakār			shaped	ध़्र	615
+343	nnn_ra-deva	conjunct	2 consonants, with rakār, full form	full	ṉra	ṉ· + rakār			shaped	ऩ्र	555
+344	p_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	p̦ra	p̦· + rakār			shaped	प़्र	569
+345	f_ra-deva	conjunct	2 consonants, with rakār, full form	full	fra	f· + rakār			shaped	फ़्र	771
+346	b_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	b̦ra	b̦· + rakār			shaped	ब़्र	571
+347	bh_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	b̦hra	b̦h· + rakār			shaped	भ़्र	703
+348	m_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	m̦ra	m̦· + rakār			shaped	म़्र	598
+349	yy_ra-deva	conjunct	2 consonants, with rakār, full form	full	ẏra	ẏ· + rakār			shaped	य़्र	580
+350	l_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	l̦ra	l̦· + rakār			shaped	ल़्र	689
+351	v_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	v̦ra	v̦· + rakār			shaped	व़्र	556
+352	sh_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	ș́ra	ș́· + rakār			shaped	श़्र	708
+353	ss_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	ṣ̦ra	ṣ̦· + rakār			shaped	ष़्र	578
+354	s_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	șra	ș· + rakār			shaped	स़्र	686
+355	h_ra_nukta-deva	conjunct	2 consonants, with rakār, full form	full	h̦ra	h̦· + rakār			shaped	ह़्र	531
+356	jh_ra_nukta-deva.NEP	conjunct	2 consonants, with rakār, full form	full	j̦hra	j̦h· + rakār	regional style (Nepali)	jh_ra_nukta-deva	shaped	झ़्र	924
+479	l_ra-deva.MAR	conjunct	2 consonants, with rakār, full form	full	lra	l· + rakār	regional style (Marathi)	l_ra-deva	shaped	ल्र	699
+480	l_ra_nukta-deva.MAR	conjunct	2 consonants, with rakār, full form	full	l̦ra	l̦· + rakār	regional style (Marathi)	l_ra_nukta-deva	shaped	ल़्र	699
+487	marwaridd_ra-deva	conjunct	2 consonants, with rakār, full form	full	ḍ̈ra	ḍ̈· + rakār			shaped	ॸ्र	555
+666	h_ra-deva.alt	conjunct	2 consonants, with rakār, full form	full	hra	h· + rakār	shape: contextual alternate	h_ra-deva	shaped	ह्रृ॒	532
+357	k_r-deva	conjunct	2 consonants, with rakār, half form	half	kr	k· + rakār			shaped	क्र्क	609
+358	kh_r-deva	conjunct	2 consonants, with rakār, half form	half	khr	kh· + rakār			shaped	ख्र्क	648
+359	g_r-deva	conjunct	2 consonants, with rakār, half form	half	gr	g· + rakār			shaped	ग्र्क	336
+360	gh_r-deva	conjunct	2 consonants, with rakār, half form	half	ghr	gh· + rakār			shaped	घ्र्क	351
+361	c_r-deva	conjunct	2 consonants, with rakār, half form	half	cr	c· + rakār			shaped	च्र्क	396
+362	ch_r-deva	conjunct	2 consonants, with rakār, half form	half	chr	ch· + rakār			shaped	छ्र्क	701
+363	j_r-deva	conjunct	2 consonants, with rakār, half form	half	jr	j· + rakār			shaped	ज्र्क	606
+364	jh_r-deva	conjunct	2 consonants, with rakār, half form	half	jhr	jh· + rakār			shaped	झ्र्क	648
+365	ny_r-deva	conjunct	2 consonants, with rakār, half form	half	ñr	ñ· + rakār			shaped	ञ्र्क	601
+366	nn_r-deva	conjunct	2 consonants, with rakār, half form	half	ṇr	ṇ· + rakār			shaped	ण्र्क	495
+367	t_r-deva	conjunct	2 consonants, with rakār, half form	half	tr	t· + rakār			shaped	त्र्क	382
+368	th_r-deva	conjunct	2 consonants, with rakār, half form	half	thr	th· + rakār			shaped	थ्र्क	389
+369	dh_r-deva	conjunct	2 consonants, with rakār, half form	half	dhr	dh· + rakār			shaped	ध्र्क	362
+370	n_r-deva	conjunct	2 consonants, with rakār, half form	half	nr	n· + rakār			shaped	न्र्क	385
+371	p_r-deva	conjunct	2 consonants, with rakār, half form	half	pr	p· + rakār			shaped	प्र्क	308
+372	ph_r-deva	conjunct	2 consonants, with rakār, half form	half	phr	ph· + rakār			shaped	फ्र्क	612
+373	b_r-deva	conjunct	2 consonants, with rakār, half form	half	br	b· + rakār			shaped	ब्र्क	401
+374	bh_r-deva	conjunct	2 consonants, with rakār, half form	half	bhr	bh· + rakār			shaped	भ्र्क	533
+375	m_r-deva	conjunct	2 consonants, with rakār, half form	half	mr	m· + rakār			shaped	म्र्क	428
+376	y_r-deva	conjunct	2 consonants, with rakār, half form	half	yr	y· + rakār			shaped	य्र्क	328
+377	l_r-deva	conjunct	2 consonants, with rakār, half form	half	lr	l· + rakār			shaped	ल्र्क	500
+378	v_r-deva	conjunct	2 consonants, with rakār, half form	half	vr	v· + rakār			shaped	व्र्क	392
+379	sh_r-deva	conjunct	2 consonants, with rakār, half form	half	śr	ś· + rakār			shaped	श्र्क	537
+380	ss_r-deva	conjunct	2 consonants, with rakār, half form	half	ṣr	ṣ· + rakār			shaped	ष्र्क	376
+381	s_r-deva	conjunct	2 consonants, with rakār, half form	half	sr	s· + rakār			shaped	स्र्क	555
+382	ll_r-deva	conjunct	2 consonants, with rakār, half form	half	ḷr	ḷ· + rakār			shaped	ळ्र्क	741
+383	jh_r-deva.NEP	conjunct	2 consonants, with rakār, half form	half	jhr	jh· + rakār	regional style (Nepali)	jh_r-deva	unreachable		765
+384	gg_r-deva	conjunct	2 consonants, with rakār, half form	half	g̤r	g̤· + rakār			shaped	ॻ्र्क	292
+385	jj_r-deva	conjunct	2 consonants, with rakār, half form	half	j̤r	j̤· + rakār			shaped	ॼ्र्क	507
+386	bb_r-deva	conjunct	2 consonants, with rakār, half form	half	b̤r	b̤· + rakār			shaped	ॿ्र्क	339
+389	zh_r-deva	conjunct	2 consonants, with rakār, half form	half	žr	ž· + rakār			shaped	ॹ्र्क	606
+390	y_r_heavy-deva	conjunct	2 consonants, with rakār, half form	half	ẏ̄r	ẏ̄· + rakār			shaped	ॺ्र्क	328
+391	q_r-deva	conjunct	2 consonants, with rakār, half form	half	qr	q· + rakār			shaped	क़्र्क	609
+392	khh_r-deva	conjunct	2 consonants, with rakār, half form	half	ḵhr	ḵh· + rakār			shaped	ख़्र्क	648
+393	ghh_r-deva	conjunct	2 consonants, with rakār, half form	half	ġr	ġ· + rakār			shaped	ग़्र्क	336
+394	gh_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	g̦hr	g̦h· + rakār			shaped	घ़्र्क	351
+395	c_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	c̦r	c̦· + rakār			shaped	च़्र्क	396
+396	ch_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	c̦hr	c̦h· + rakār			unreachable		701
+397	z_r-deva	conjunct	2 consonants, with rakār, half form	half	zr	z· + rakār			shaped	ज़्र्क	606
+398	jh_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	j̦hr	j̦h· + rakār			shaped	झ़्र्क	648
+399	ny_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	ñ̦r	ñ̦· + rakār			shaped	ञ़्र्क	601
+400	nn_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	ṇ̦r	ṇ̦· + rakār			shaped	ण़्र्क	495
+401	t_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	țr	ț· + rakār			shaped	त़्र्क	382
+402	th_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	țhr	țh· + rakār			shaped	थ़्र्क	389
+403	dh_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	d̦hr	d̦h· + rakār			shaped	ध़्र्क	362
+404	nnn_r-deva	conjunct	2 consonants, with rakār, half form	half	ṉr	ṉ· + rakār			shaped	ऩ्र्क	385
+405	p_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	p̦r	p̦· + rakār			shaped	प़्र्क	308
+406	f_r-deva	conjunct	2 consonants, with rakār, half form	half	fr	f· + rakār			shaped	फ़्र्क	612
+407	b_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	b̦r	b̦· + rakār			shaped	ब़्र्क	401
+408	bh_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	b̦hr	b̦h· + rakār			shaped	भ़्र्क	533
+409	m_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	m̦r	m̦· + rakār			shaped	म़्र्क	428
+410	yy_r-deva	conjunct	2 consonants, with rakār, half form	half	ẏr	ẏ· + rakār			shaped	य़्र्क	328
+411	l_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	l̦r	l̦· + rakār			shaped	ल़्र्क	500
+412	v_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	v̦r	v̦· + rakār			shaped	व़्र्क	392
+413	sh_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	ș́r	ș́· + rakār			shaped	श़्र्क	537
+414	ss_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	ṣ̦r	ṣ̦· + rakār			shaped	ष़्र्क	376
+415	s_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	șr	ș· + rakār			shaped	स़्र्क	555
+416	ll_r_nukta-deva	conjunct	2 consonants, with rakār, half form	half	ḻr	ḻ· + rakār			shaped	ऴ्र्क	741
+417	jh_r_nukta-deva.NEP	conjunct	2 consonants, with rakār, half form	half	j̦hr	j̦h· + rakār	regional style (Nepali)	jh_r_nukta-deva	unreachable		765
+428	c_ch_va-deva	conjunct	3 consonants, full form	full	cchva	c· + ch· + va			shaped	च्छ्व	1073
+447	d_d_ya-deva	conjunct	3 consonants, full form	full	ddya	d· + d· + ya			shaped	द्द्य	1011
+449	d_dh_ya-deva	conjunct	3 consonants, full form	full	ddhya	d· + dh· + ya			shaped	द्ध्य	1323
+456	d_v_ya-deva	conjunct	3 consonants, full form	full	dvya	d· + v· + ya			shaped	द्व्य	1121
+468	ss_tt_ya-deva	conjunct	3 consonants, full form	full	ṣṭya	ṣ· + ṭ· + ya			shaped	ष्ट्य	1101
+470	ss_tth_ya-deva	conjunct	3 consonants, full form	full	ṣṭhya	ṣ· + ṭh· + ya			shaped	ष्ठ्य	1127
+477	h_m_ya-deva	conjunct	3 consonants, full form	full	hmya	h· + m· + ya			shaped	ह्म्य	1110
+325	k_ss_ra-deva	conjunct	3 consonants, with rakār, full form	full	kṣra	k· + ṣ· + rakār			shaped	क्ष्र	743
+326	j_ny_ra-deva	conjunct	3 consonants, with rakār, full form	full	jñra	j· + ñ· + rakār			shaped	ज्ञ्र	712
+420	k_t_ra-deva.SAN	conjunct	3 consonants, with rakār, full form	full	ktra	k· + t· + rakār	regional style (Sanskrit)	k_t_ra-deva	shaped	क्त्र	769
+439	dd_r_ya-deva	conjunct	3 consonants, with rakār, full form	full	ḍrya	ḍ· + rakār + ya			shaped	ड्र्य	1087
+387	k_ss_r-deva	conjunct	3 consonants, with rakār, half form	half	kṣr	k· + ṣ· + rakār			shaped	क्ष्र्क	586
+388	j_ny_r-deva	conjunct	3 consonants, with rakār, half form	half	jñr	j· + ñ· + rakār			shaped	ज्ञ्र्क	547
+490	da_uMatra-deva	consonant+vowel	with below vowel sign	full	du	da + u-sign			shaped	दु	531
+491	da_uuMatra-deva	consonant+vowel	with below vowel sign	full	dū	da + ū-sign			shaped	दू	531
+492	da_rVocalicMatra-deva	consonant+vowel	with below vowel sign	full	dr̥	da + r̥-sign			shaped	दृ	531
+493	ra_uMatra-deva	consonant+vowel	with below vowel sign	full	ru	ra + u-sign			shaped	रु	598
+494	ra_uuMatra-deva	consonant+vowel	with below vowel sign	full	rū	ra + ū-sign			shaped	रू	777
+497	sha_rVocalicMatra-deva	consonant+vowel	with below vowel sign	full	śr̥	śa + r̥-sign			shaped	शृ	696
+498	ha_uMatra-deva	consonant+vowel	with below vowel sign	full	hu	ha + u-sign			shaped	हु	531
+499	ha_uuMatra-deva	consonant+vowel	with below vowel sign	full	hū	ha + ū-sign			shaped	हू	531
+500	ha_rVocalicMatra-deva	consonant+vowel	with below vowel sign	full	hr̥	ha + r̥-sign			shaped	हृ	550
+501	ha_rrVocalicMatra-deva	consonant+vowel	with below vowel sign	full	hr̥̄	ha + r̥̄-sign			shaped	हॄ	550
+504	h_ra_uMatra-deva	consonant+vowel	with below vowel sign	full	hru	h· + rakār + u-sign			shaped	ह्रु	531
+505	h_ra_uuMatra-deva	consonant+vowel	with below vowel sign	full	hrū	h· + rakār + ū-sign			shaped	ह्रू	531
+755	ha_uMatra_UI-deva	consonant+vowel	with below vowel sign	full	hu	ha + u-sign	UI: compact form for tight line spacing	ha_uMatra-deva	shaped	हु॒	531
+756	ha_uuMatra_UI-deva	consonant+vowel	with below vowel sign	full	hū	ha + ū-sign	UI: compact form for tight line spacing	ha_uuMatra-deva	shaped	हू॒	531
+757	h_ra_uMatra_UI-deva	consonant+vowel	with below vowel sign	full	hru	h· + rakār + u-sign	UI: compact form for tight line spacing	h_ra_uMatra-deva	shaped	ह्रु॒	531
+758	h_ra_uuMatra_UI-deva	consonant+vowel	with below vowel sign	full	hrū	h· + rakār + ū-sign	UI: compact form for tight line spacing	h_ra_uuMatra-deva	shaped	ह्रू॒	531
+495	ra_uMatra_nukta-deva	consonant+vowel	with below vowel sign, nukta	full	ṟu	ṟa + u-sign			shaped	ऱु	563
+496	ra_uuMatra_nukta-deva	consonant+vowel	with below vowel sign, nukta	full	ṟū	ṟa + ū-sign			shaped	ऱू	787
+502	ha_uMatra_nukta-deva	consonant+vowel	with below vowel sign, nukta	full	h̦u	h̦a + u-sign			shaped	ह़ु	531
+503	ha_uuMatra_nukta-deva	consonant+vowel	with below vowel sign, nukta	full	h̦ū	h̦a + ū-sign			shaped	ह़ू	531
+507	eyelashReph-deva	ra-form	eyelash ra	mark	r	eyelash ra			shaped	ऱ्क	379
+508	rakar-deva	ra-form	subscript ra (rakār)	mark	r	subscript ra (rakār)			shaped	ङ्र	0
+506	reph-deva	ra-form	superscript ra (reph)	mark	r	superscript ra (reph)			shaped	ई	0
+5	a-deva	vowel	vowel letter	spacing	a	vowel a			encoded	अ	764
+6	aa-deva	vowel	vowel letter	spacing	ā	vowel ā			encoded	आ	1022
+7	i-deva	vowel	vowel letter	spacing	i	vowel i			encoded	इ	491
+8	ii-deva	vowel	vowel letter	spacing	ī	vowel ī			encoded		491
+9	u-deva	vowel	vowel letter	spacing	u	vowel u			encoded	उ	548
+10	uu-deva	vowel	vowel letter	spacing	ū	vowel ū			encoded	ऊ	785
+11	rVocalic-deva	vowel	vowel letter	spacing	r̥	vowel r̥			encoded	ऋ	853
+12	rrVocalic-deva	vowel	vowel letter	spacing	r̥̄	vowel r̥̄			encoded	ॠ	853
+13	lVocalic-deva	vowel	vowel letter	spacing	l̥	vowel l̥			encoded	ऌ	699
+14	llVocalic-deva	vowel	vowel letter	spacing	l̥̄	vowel l̥̄			encoded	ॡ	699
+15	e-deva	vowel	vowel letter	spacing	e	vowel e			encoded	ए	553
+16	ai-deva	vowel	vowel letter	spacing	ai	vowel ai			encoded		553
+17	o-deva	vowel	vowel letter	spacing	o	vowel o			encoded	ओ	1023
+18	au-deva	vowel	vowel letter	spacing	au	vowel au			encoded	औ	1023
+25	ue-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	ü	vowel ü			encoded	ॶ	764
+26	uue-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	ǖ	vowel ǖ			encoded	ॷ	764
+27	oe-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	ö	vowel ö			encoded	ॳ	764
+28	ooe-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	ȫ	vowel ȫ			encoded	ॴ	1023
+29	ay-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	ay	vowel ay			encoded	ꣾ	553
+30	aw-deva	vowel	vowel letter (Kashmiri, Bihari)	spacing	aw	vowel aw			encoded	ॵ	1023
+19	aCandra-deva	vowel	vowel letter (additional)	spacing	ê	vowel ê			encoded	ॲ	764
+20	eCandra-deva	vowel	vowel letter (additional)	spacing	ê	vowel ê			encoded	ऍ	553
+21	oCandra-deva	vowel	vowel letter (additional)	spacing	ô	vowel ô			encoded	ऑ	1023
+22	aShort-deva	vowel	vowel letter (additional)	spacing	ă	vowel ă			encoded	ऄ	764
+23	eShort-deva	vowel	vowel letter (additional)	spacing	ĕ	vowel ĕ			encoded	ऎ	553
+24	oShort-deva	vowel	vowel letter (additional)	spacing	ŏ	vowel ŏ			encoded	ऒ	1023
+40	eMatra-deva	vowel-sign	above	mark	e	e-sign			encoded	ऐ	0
+41	aiMatra-deva	vowel-sign	above	mark	ai	ai-sign			encoded	ै	0
+44	eCandraMatra-deva	vowel-sign	above	mark	ê	ê-sign			encoded	ॅ	0
+46	eShortMatra-deva	vowel-sign	above	mark	ĕ	ĕ-sign			encoded	ॆ	0
+50	oeMatra-deva	vowel-sign	above	mark	ö	ö-sign			encoded	ऺ	0
+52	ayMatra-deva	vowel-sign	above	mark	ay	ay-sign			encoded	ꣿ	0
+55	eLongCandra-deva	vowel-sign	above	mark	ē̂	ē̂-sign			encoded	ॕ	0
+34	uMatra-deva	vowel-sign	below	mark	u	u-sign			encoded	ु	0
+35	uuMatra-deva	vowel-sign	below	mark	ū	ū-sign			encoded	ू	0
+36	rVocalicMatra-deva	vowel-sign	below	mark	r̥	r̥-sign			encoded	ृ	0
+37	rrVocalicMatra-deva	vowel-sign	below	mark	r̥̄	r̥̄-sign			encoded	ॄ	0
+38	lVocalicMatra-deva	vowel-sign	below	mark	l̥	l̥-sign			encoded	ॢ	0
+39	llVocalicMatra-deva	vowel-sign	below	mark	l̥̄	l̥̄-sign			encoded	ॣ	0
+48	ueMatra-deva	vowel-sign	below	mark	ü	ü-sign			encoded	ॖ	0
+49	uueMatra-deva	vowel-sign	below	mark	ǖ	ǖ-sign			encoded	ॗ	0
+673	uMatra_Narrow-deva	vowel-sign	below	mark	u	u-sign	narrow: fits under a narrow consonant	uMatra-deva	shaped	झु	0
+702	uMatra-deva.alt	vowel-sign	below	mark	u	u-sign	shape: contextual alternate	uMatra-deva	shaped	ऴु	0
+703	uuMatra-deva.alt	vowel-sign	below	mark	ū	ū-sign	shape: contextual alternate	uuMatra-deva	shaped	ऴू	0
+704	rrVocalicMatra-deva.alt	vowel-sign	below	mark	r̥̄	r̥̄-sign	shape: contextual alternate	rrVocalicMatra-deva	shaped	कॄ॒	0
+705	lVocalicMatra-deva.alt	vowel-sign	below	mark	l̥	l̥-sign	shape: contextual alternate	lVocalicMatra-deva	shaped	हॢ	0
+706	llVocalicMatra-deva.alt	vowel-sign	below	mark	l̥̄	l̥̄-sign	shape: contextual alternate	llVocalicMatra-deva	shaped	हॣ	0
+710	ueMatra-deva.alt	vowel-sign	below	mark	ü	ü-sign	shape: contextual alternate	ueMatra-deva	shaped	ऴॖ	0
+711	uueMatra-deva.alt	vowel-sign	below	mark	ǖ	ǖ-sign	shape: contextual alternate	uueMatra-deva	shaped	ऴॗ	0
+32	iMatra-deva	vowel-sign	left	mark	i	i-sign			encoded	ि	259
+542	iMatra-deva.01	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #1	iMatra-deva	shaped	रि	259
+543	iMatra-deva.02	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #2	iMatra-deva	shaped	टि	259
+544	iMatra-deva.03	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #3	iMatra-deva	shaped	ङि	259
+545	iMatra-deva.04	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #4	iMatra-deva	shaped	कि	259
+546	iMatra-deva.05	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #5	iMatra-deva	shaped	घि	259
+547	iMatra-deva.06	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #6	iMatra-deva	shaped	चि	259
+548	iMatra-deva.07	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #7	iMatra-deva	shaped	थि	259
+549	iMatra-deva.08	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #8	iMatra-deva	shaped	लि	259
+550	iMatra-deva.09	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #9	iMatra-deva	shaped	भि	259
+551	iMatra-deva.10	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #10	iMatra-deva	shaped	जि	259
+552	iMatra-deva.11	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #11	iMatra-deva	shaped	खि	259
+553	iMatra-deva.12	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #12	iMatra-deva	shaped	ग्चि	259
+554	iMatra-deva.13	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #13	iMatra-deva	shaped	क्टि	259
+555	iMatra-deva.14	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #14	iMatra-deva	shaped	क्कि	259
+556	iMatra-deva.15	vowel-sign	left	mark	i	i-sign	length: matches the width of the following consonant(s) #15	iMatra-deva	shaped	क्खि	259
+54	prishthaMatraE-deva	vowel-sign	left (pṛṣṭhamātrā)	mark	e	e-sign			encoded	ॎ	273
+31	aaMatra-deva	vowel-sign	right	mark	ā	ā-sign			encoded	ा	259
+33	iiMatra-deva	vowel-sign	right	mark	ī	ī-sign			encoded	ी	259
+42	oMatra-deva	vowel-sign	right	mark	o	o-sign			encoded	ो	259
+43	auMatra-deva	vowel-sign	right	mark	au	au-sign			encoded	ौ	259
+45	oCandraMatra-deva	vowel-sign	right	mark	ô	ô-sign			encoded	ॉ	259
+47	oShortMatra-deva	vowel-sign	right	mark	ŏ	ŏ-sign			encoded	ॊ	259
+51	ooeMatra-deva	vowel-sign	right	mark	ȫ	ȫ-sign			encoded	ऻ	259
+53	awMatra-deva	vowel-sign	right	mark	aw	aw-sign			encoded	ॏ	259
+632	iiMatra-deva.01	vowel-sign	right	mark	ī	ī-sign	length: matches the width of the following consonant(s) #1	iiMatra-deva	shaped	छी	259
+633	iiMatra-deva.02	vowel-sign	right	mark	ī	ī-sign	length: matches the width of the following consonant(s) #2	iiMatra-deva	shaped	ङी	259
+634	iiMatra-deva.03	vowel-sign	right	mark	ī	ī-sign	length: matches the width of the following consonant(s) #3	iiMatra-deva	shaped	की	259
+510	reph_anusvara-deva	mark-cluster	above the consonant	mark		reph + anusvāra			shaped	ईं	0
+511	reph_candraBindu-deva	mark-cluster	above the consonant	mark		reph + candrabindu			shaped	ईँ	0
+512	eMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		e-sign + anusvāra			shaped	ऐं	0
+513	eMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		e-sign + candrabindu			shaped	ऐँ	0
+514	eMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		e-sign + reph			shaped	र्के	0
+515	eMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		e-sign + reph + anusvāra			shaped	र्कें	0
+516	eMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		e-sign + reph + candrabindu			shaped	र्केँ	0
+517	aiMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ai-sign + anusvāra			shaped	औं	0
+518	aiMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ai-sign + candrabindu			shaped	औँ	0
+519	aiMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		ai-sign + reph			shaped	र्कै	0
+520	aiMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ai-sign + reph + anusvāra			shaped	र्कैं	0
+521	aiMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ai-sign + reph + candrabindu			shaped	र्कैँ	0
+522	ayMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ay-sign + anusvāra			shaped	ॵं	0
+523	ayMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ay-sign + candrabindu			shaped	ॵँ	0
+524	ayMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		ay-sign + reph			shaped	र्कॏ	0
+525	ayMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ay-sign + reph + anusvāra			shaped	र्कꣿं	0
+526	ayMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ay-sign + reph + candrabindu			shaped	र्कꣿँ	0
+527	eCandraMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ê-sign + anusvāra			shaped	ऍं	0
+528	eCandraMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		ê-sign + reph			shaped	र्कॅ	0
+529	eCandraMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ê-sign + reph + anusvāra			shaped	र्कॅं	0
+530	eCandraMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ê-sign + reph + candrabindu			shaped	र्कॅँ	0
+531	eCandraMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ê-sign + candrabindu			shaped	ऍँ	0
+532	eShortMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + anusvāra			shaped	ऄं	0
+533	eShortMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + candrabindu			shaped	ऄँ	0
+534	eShortMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + reph			shaped	र्कॆ	0
+535	eShortMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + reph + anusvāra			shaped	र्कॆं	0
+536	eShortMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + reph + candrabindu			shaped	र्कॆँ	0
+537	oeMatra_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ö-sign + anusvāra			shaped	ॳं	0
+538	oeMatra_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ö-sign + candrabindu			shaped	ॳँ	0
+539	oeMatra_reph-deva	mark-cluster	above vowel sign + marks above	mark		ö-sign + reph			shaped	र्कऺ	0
+540	oeMatra_reph_anusvara-deva	mark-cluster	above vowel sign + marks above	mark		ö-sign + reph + anusvāra			shaped	र्कऺं	0
+541	oeMatra_reph_candraBindu-deva	mark-cluster	above vowel sign + marks above	mark		ö-sign + reph + candrabindu			shaped	र्कऺँ	0
+844	eshortvowelsignrephanusvarade	mark-cluster	above vowel sign + marks above	mark		ĕ-sign + reph + anusvāra	unused duplicate	eShortMatra_reph_anusvara-deva	unreachable		0
+674	nukta_uMatra-deva	mark-cluster	below the consonant	mark		nukta + u-sign			shaped	त़ु	0
+675	nukta_uuMatra-deva	mark-cluster	below the consonant	mark		nukta + ū-sign			shaped	त़ू	0
+676	nukta_rVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + r̥-sign			shaped	ऴृ	0
+677	nukta_rrVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + r̥̄-sign			shaped	ऴॄ	0
+678	nukta_lVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + l̥-sign			shaped	ऩॢ	0
+679	nukta_llVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + l̥̄-sign			shaped	ऩॣ	0
+680	nukta_ueMatra-deva	mark-cluster	below the consonant	mark		nukta + ü-sign			shaped	ऩॖ	0
+681	nukta_uueMatra-deva	mark-cluster	below the consonant	mark		nukta + ǖ-sign			shaped	ऩॗ	0
+682	nukta_halant-deva	mark-cluster	below the consonant	mark		nukta + virāma			shaped	ऴ्	0
+683	rakar_uMatra-deva	mark-cluster	below the consonant	mark		rakār + u-sign			shaped	ङ्रु	0
+684	rakar_uuMatra-deva	mark-cluster	below the consonant	mark		rakār + ū-sign			shaped	ङ्रू	0
+685	rakar_rVocalicMatra-deva	mark-cluster	below the consonant	mark		rakār + r̥-sign			shaped	ङ्रृ	0
+686	rakar_rrVocalicMatra-deva	mark-cluster	below the consonant	mark		rakār + r̥̄-sign			shaped	ङ्रॄ	0
+687	rakar_lVocalicMatra-deva	mark-cluster	below the consonant	mark		rakār + l̥-sign			shaped	ङ्रॢ	0
+688	rakar_llVocalicMatra-deva	mark-cluster	below the consonant	mark		rakār + l̥̄-sign			shaped	ङ्रॣ	0
+689	rakar_ueMatra-deva	mark-cluster	below the consonant	mark		rakār + ü-sign			shaped	ङ्रॖ	0
+690	rakar_uueMatra-deva	mark-cluster	below the consonant	mark		rakār + ǖ-sign			shaped	ङ्रॗ	0
+691	rakar_halant-deva	mark-cluster	below the consonant	mark		rakār + virāma			shaped	ङ्र्	0
+692	nukta_rakar-deva	mark-cluster	below the consonant	mark		nukta + rakār			shaped	ऴ्र	0
+693	nukta_rakar_uMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + u-sign			shaped	ङ़्रु	0
+694	nukta_rakar_uuMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + ū-sign			shaped	ङ़्रू	0
+695	nukta_rakar_rVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + r̥-sign			shaped	ङ़्रृ	0
+696	nukta_rakar_rrVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + r̥̄-sign			shaped	ङ़्रॄ	0
+697	nukta_rakar_lVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + l̥-sign			shaped	ङ़्रॢ	0
+698	nukta_rakar_llVocalicMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + l̥̄-sign			shaped	ङ़्रॣ	0
+699	nukta_rakar_ueMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + ü-sign			shaped	ङ़्रॖ	0
+700	nukta_rakar_uueMatra-deva	mark-cluster	below the consonant	mark		nukta + rakār + ǖ-sign			shaped	ङ़्रॗ	0
+701	nukta_rakar_halant-deva	mark-cluster	below the consonant	mark		nukta + rakār + virāma			shaped	ड़्र्क	0
+707	nukta_rrVocalicMatra-deva.alt	mark-cluster	below the consonant	mark		nukta + r̥̄-sign	shape: contextual alternate	nukta_rrVocalicMatra-deva	shaped	ह़्रॄ	0
+708	nukta_lVocalicMatra-deva.alt	mark-cluster	below the consonant	mark		nukta + l̥-sign	shape: contextual alternate	nukta_lVocalicMatra-deva	shaped	ह़ॢ	0
+709	nukta_llVocalicMatra-deva.alt	mark-cluster	below the consonant	mark		nukta + l̥̄-sign	shape: contextual alternate	nukta_llVocalicMatra-deva	shaped	ह़ॣ	0
+782	rakar_rrVocalicMatra_UI-deva	mark-cluster	below the consonant	mark		rakār + r̥̄-sign	UI: compact form for tight line spacing	rakar_rrVocalicMatra-deva	shaped	ङ्रॄ॒	0
+783	rakar_lVocalicMatra_UI-deva	mark-cluster	below the consonant	mark		rakār + l̥-sign	UI: compact form for tight line spacing	rakar_lVocalicMatra-deva	shaped	ङ्रॢ॒	0
+784	rakar_llVocalicMatra_UI-deva	mark-cluster	below the consonant	mark		rakār + l̥̄-sign	UI: compact form for tight line spacing	rakar_llVocalicMatra-deva	shaped	ङ्रॣ॒	0
+557	iMatra_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #1	iMatra_anusvara-deva	shaped	रिं	259
+558	iMatra_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_anusvara-deva	shaped	टिं	259
+559	iMatra_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_anusvara-deva	shaped	ङिं	259
+560	iMatra_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_anusvara-deva	shaped	किं	259
+561	iMatra_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_anusvara-deva	shaped	घिं	259
+562	iMatra_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_anusvara-deva	shaped	चिं	259
+563	iMatra_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_anusvara-deva	shaped	थिं	259
+564	iMatra_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_anusvara-deva	shaped	लिं	259
+565	iMatra_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_anusvara-deva	shaped	भिं	259
+566	iMatra_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_anusvara-deva	shaped	जिं	259
+567	iMatra_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_anusvara-deva	shaped	खिं	259
+568	iMatra_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_anusvara-deva	shaped	ग्चिं	259
+569	iMatra_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_anusvara-deva	shaped	क्टिं	259
+570	iMatra_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_anusvara-deva	shaped	क्किं	259
+571	iMatra_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_anusvara-deva	shaped	क्खिं	259
+572	iMatra_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #1	iMatra_candraBindu-deva	shaped	रिँ	259
+573	iMatra_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_candraBindu-deva	shaped	टिँ	259
+574	iMatra_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_candraBindu-deva	shaped	ङिँ	259
+575	iMatra_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_candraBindu-deva	shaped	किँ	259
+576	iMatra_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_candraBindu-deva	shaped	घिँ	259
+577	iMatra_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_candraBindu-deva	shaped	चिँ	259
+578	iMatra_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_candraBindu-deva	shaped	थिँ	259
+579	iMatra_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_candraBindu-deva	shaped	लिँ	259
+580	iMatra_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_candraBindu-deva	shaped	भिँ	259
+581	iMatra_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_candraBindu-deva	shaped	जिँ	259
+582	iMatra_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_candraBindu-deva	shaped	खिँ	259
+583	iMatra_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_candraBindu-deva	shaped	ग्चिँ	259
+584	iMatra_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_candraBindu-deva	shaped	क्टिँ	259
+585	iMatra_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_candraBindu-deva	shaped	क्किँ	259
+586	iMatra_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_candraBindu-deva	shaped	क्खिँ	259
+587	iMatra_reph-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #1	iMatra_reph-deva	shaped	र्रि	259
+588	iMatra_reph-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #2	iMatra_reph-deva	shaped	र्टि	259
+589	iMatra_reph-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #3	iMatra_reph-deva	shaped	र्ङि	259
+590	iMatra_reph-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #4	iMatra_reph-deva	shaped	र्कि	259
+591	iMatra_reph-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #5	iMatra_reph-deva	shaped	र्घि	259
+592	iMatra_reph-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #6	iMatra_reph-deva	shaped	र्चि	259
+593	iMatra_reph-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #7	iMatra_reph-deva	shaped	र्थि	259
+594	iMatra_reph-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #8	iMatra_reph-deva	shaped	र्लि	259
+595	iMatra_reph-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #9	iMatra_reph-deva	shaped	र्भि	259
+596	iMatra_reph-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #10	iMatra_reph-deva	shaped	र्जि	259
+597	iMatra_reph-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #11	iMatra_reph-deva	shaped	र्खि	259
+598	iMatra_reph-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #12	iMatra_reph-deva	shaped	र्ग्चि	259
+599	iMatra_reph-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #13	iMatra_reph-deva	shaped	र्क्टि	259
+600	iMatra_reph-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #14	iMatra_reph-deva	shaped	र्क्कि	259
+601	iMatra_reph-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #15	iMatra_reph-deva	shaped	र्क्खि	259
+602	iMatra_reph_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #1	iMatra_reph_anusvara-deva	shaped	र्रिं	259
+603	iMatra_reph_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_reph_anusvara-deva	shaped	र्टिं	259
+604	iMatra_reph_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_reph_anusvara-deva	shaped	र्ङिं	259
+605	iMatra_reph_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_reph_anusvara-deva	shaped	र्किं	259
+606	iMatra_reph_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_reph_anusvara-deva	shaped	र्घिं	259
+607	iMatra_reph_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_reph_anusvara-deva	shaped	र्चिं	259
+608	iMatra_reph_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_reph_anusvara-deva	shaped	र्थिं	259
+609	iMatra_reph_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_reph_anusvara-deva	shaped	र्लिं	259
+610	iMatra_reph_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_reph_anusvara-deva	shaped	र्भिं	259
+611	iMatra_reph_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_reph_anusvara-deva	shaped	र्जिं	259
+612	iMatra_reph_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_reph_anusvara-deva	shaped	र्खिं	259
+613	iMatra_reph_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_reph_anusvara-deva	shaped	र्ग्चिं	259
+614	iMatra_reph_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_reph_anusvara-deva	shaped	र्क्टिं	259
+615	iMatra_reph_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_reph_anusvara-deva	shaped	र्क्किं	259
+616	iMatra_reph_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_reph_anusvara-deva	shaped	र्क्खिं	259
+617	iMatra_reph_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #1	iMatra_reph_candraBindu-deva	shaped	र्रिँ	259
+618	iMatra_reph_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_reph_candraBindu-deva	shaped	र्टिँ	259
+619	iMatra_reph_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_reph_candraBindu-deva	shaped	र्ङिँ	259
+620	iMatra_reph_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_reph_candraBindu-deva	shaped	र्किँ	259
+621	iMatra_reph_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_reph_candraBindu-deva	shaped	र्घिँ	259
+622	iMatra_reph_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_reph_candraBindu-deva	shaped	र्चिँ	259
+623	iMatra_reph_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_reph_candraBindu-deva	shaped	र्थिँ	259
+624	iMatra_reph_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_reph_candraBindu-deva	shaped	र्लिँ	259
+625	iMatra_reph_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_reph_candraBindu-deva	shaped	र्भिँ	259
+626	iMatra_reph_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_reph_candraBindu-deva	shaped	र्जिँ	259
+627	iMatra_reph_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_reph_candraBindu-deva	shaped	र्खिँ	259
+628	iMatra_reph_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_reph_candraBindu-deva	shaped	र्ग्चिँ	259
+629	iMatra_reph_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_reph_candraBindu-deva	shaped	र्क्टिँ	259
+630	iMatra_reph_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_reph_candraBindu-deva	shaped	र्क्किँ	259
+631	iMatra_reph_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_reph_candraBindu-deva	shaped	र्क्खिँ	259
+635	iiMatra_anusvara-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra			shaped	खीं	259
+636	iiMatra_anusvara-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra	length: matches the width of the following consonant(s) #1	iiMatra_anusvara-deva	shaped	छीं	259
+637	iiMatra_anusvara-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra	length: matches the width of the following consonant(s) #2	iiMatra_anusvara-deva	shaped	ङीं	259
+638	iiMatra_anusvara-deva.03	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra	length: matches the width of the following consonant(s) #3	iiMatra_anusvara-deva	shaped	कीं	259
+639	iiMatra_candraBindu-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + candrabindu			shaped	खीँ	259
+640	iiMatra_candraBindu-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + candrabindu	length: matches the width of the following consonant(s) #1	iiMatra_candraBindu-deva	shaped	छीँ	259
+641	iiMatra_candraBindu-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + candrabindu	length: matches the width of the following consonant(s) #2	iiMatra_candraBindu-deva	shaped	ङीँ	259
+642	iiMatra_candraBindu-deva.03	mark-cluster	right vowel sign + marks above	mark		ī-sign + candrabindu	length: matches the width of the following consonant(s) #3	iiMatra_candraBindu-deva	shaped	कीँ	259
+643	iiMatra_reph-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph			shaped	र्खी	259
+644	iiMatra_reph-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph	length: matches the width of the following consonant(s) #1	iiMatra_reph-deva	shaped	र्छी	259
+645	iiMatra_reph-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph	length: matches the width of the following consonant(s) #2	iiMatra_reph-deva	shaped	र्ङी	259
+646	iiMatra_reph-deva.03	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph	length: matches the width of the following consonant(s) #3	iiMatra_reph-deva	shaped	र्की	259
+647	iiMatra_reph_anusvara-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + anusvāra			shaped	र्खीं	259
+648	iiMatra_reph_anusvara-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + anusvāra	length: matches the width of the following consonant(s) #1	iiMatra_reph_anusvara-deva	shaped	र्छीं	259
+649	iiMatra_reph_anusvara-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + anusvāra	length: matches the width of the following consonant(s) #2	iiMatra_reph_anusvara-deva	shaped	र्ङीं	259
+650	iiMatra_reph_anusvara-deva.03	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + anusvāra	length: matches the width of the following consonant(s) #3	iiMatra_reph_anusvara-deva	shaped	र्कीं	259
+651	iiMatra_reph_candraBindu-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + candrabindu			shaped	र्खीँ	259
+652	iiMatra_reph_candraBindu-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + candrabindu	length: matches the width of the following consonant(s) #1	iiMatra_reph_candraBindu-deva	shaped	र्छीँ	259
+653	iiMatra_reph_candraBindu-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + candrabindu	length: matches the width of the following consonant(s) #2	iiMatra_reph_candraBindu-deva	shaped	र्ङीँ	259
+654	iiMatra_reph_candraBindu-deva.03	mark-cluster	right vowel sign + marks above	mark		ī-sign + reph + candrabindu	length: matches the width of the following consonant(s) #3	iiMatra_reph_candraBindu-deva	shaped	र्कीँ	259
+100	anusvara-deva	modifier	nasalisation	mark	ṁ	nasalisation (anusvāra)			encoded	ं	0
+101	candraBindu-deva	modifier	nasalisation	mark	m̐	nasalisation (candrabindu)			encoded	ँ	0
+509	anusvara-deva.alt	modifier	nasalisation	mark	ṁ	nasalisation (anusvāra)	shape: contextual alternate	anusvara-deva	shaped	एं	0
+104	nukta-deva	modifier	nukta	mark	̦	nukta dot			encoded	़	0
+672	nukta-deva.alt	modifier	nukta	mark	̦	nukta dot	shape: contextual alternate	nukta-deva	shaped	ऴु	0
+843	nukta-deva.sat	modifier	nukta	mark	̦	nukta dot	regional style (Santali)	nukta-deva	shaped	आ़	0
+103	halant-deva	modifier	virāma	mark	·	vowel killer (virāma)			encoded	्	0
+102	visarga-deva	modifier	visarga	mark	ḥ	visarga			encoded	ः	202
+670	visarga-deva.alt	modifier	visarga	mark	ḥ	visarga	shape: contextual alternate	visarga-deva	shaped	कः᳣	262
+108	udatta-deva	vedic	Vedic accent (above)	mark		udatta			encoded	॑	0
+110	grave-deva	vedic	Vedic accent (above)	mark		grave			encoded		0
+111	acute-deva	vedic	Vedic accent (above)	mark		acute			encoded		0
+140	doubleSvarita-vedic	vedic	Vedic accent (above)	mark		double svarita			encoded	᳚	0
+141	tripleSvarita-vedic	vedic	Vedic accent (above)	mark		triple svarita			encoded	᳛	0
+146	rigvedicKashmiriIndependentSvarita-vedic	vedic	Vedic accent (above)	mark		rigvedic kashmiri independent svarita			encoded	᳠	442
+166	candraAbove-vedic	vedic	Vedic accent (above)	mark		candra above			encoded	᳴	0
+169	ringAbove-vedic	vedic	Vedic accent (above)	mark		ring above			encoded	᳸	0
+170	doubleRingAbove-vedic	vedic	Vedic accent (above)	mark		double ring above			encoded	᳹	0
+712	udatta-deva.alt01	vedic	Vedic accent (above)	mark		udatta	position: shifted to clear marks it stacks with #1	udatta-deva	shaped	कि॑	0
+713	doubleSvarita-vedic.alt01	vedic	Vedic accent (above)	mark		double svarita	position: shifted to clear marks it stacks with #1	doubleSvarita-vedic	shaped	कि᳚	0
+714	ringAbove-vedic.alt01	vedic	Vedic accent (above)	mark		ring above	position: shifted to clear marks it stacks with #1	ringAbove-vedic	shaped	कि᳸	0
+715	doubleRingAbove-vedic.alt01	vedic	Vedic accent (above)	mark		double ring above	position: shifted to clear marks it stacks with #1	doubleRingAbove-vedic	shaped	कि᳹	0
+716	udatta-deva.alt02	vedic	Vedic accent (above)	mark		udatta	position: shifted to clear marks it stacks with #2	udatta-deva	shaped	किं॑	0
+717	doubleSvarita-vedic.alt02	vedic	Vedic accent (above)	mark		double svarita	position: shifted to clear marks it stacks with #2	doubleSvarita-vedic	shaped	किं᳚	0
+718	ringAbove-vedic.alt02	vedic	Vedic accent (above)	mark		ring above	position: shifted to clear marks it stacks with #2	ringAbove-vedic	shaped	किं᳸	0
+719	doubleRingAbove-vedic.alt02	vedic	Vedic accent (above)	mark		double ring above	position: shifted to clear marks it stacks with #2	doubleRingAbove-vedic	shaped	किं᳹	0
+720	udatta-deva.alt03	vedic	Vedic accent (above)	mark		udatta	position: shifted to clear marks it stacks with #3	udatta-deva	shaped	किँ॑	0
+721	doubleRingAbove-vedic.alt03	vedic	Vedic accent (above)	mark		double ring above	position: shifted to clear marks it stacks with #3	doubleRingAbove-vedic	shaped	किँ᳹	0
+722	doubleSvarita-vedic.alt03	vedic	Vedic accent (above)	mark		double svarita	position: shifted to clear marks it stacks with #3	doubleSvarita-vedic	shaped	किँ᳚	0
+723	ringAbove-vedic.alt03	vedic	Vedic accent (above)	mark		ring above	position: shifted to clear marks it stacks with #3	ringAbove-vedic	shaped	किँ᳸	0
+724	udatta-deva.alt04	vedic	Vedic accent (above)	mark		udatta	position: shifted to clear marks it stacks with #4	udatta-deva	shaped	र्कि॑	0
+725	doubleSvarita-vedic.alt04	vedic	Vedic accent (above)	mark		double svarita	position: shifted to clear marks it stacks with #4	doubleSvarita-vedic	shaped	र्कि᳚	0
+726	ringAbove-vedic.alt04	vedic	Vedic accent (above)	mark		ring above	position: shifted to clear marks it stacks with #4	ringAbove-vedic	shaped	र्कि᳸	0
+727	doubleRingAbove-vedic.alt04	vedic	Vedic accent (above)	mark		double ring above	position: shifted to clear marks it stacks with #4	doubleRingAbove-vedic	shaped	र्कि᳹	0
+728	udatta-deva.alt05	vedic	Vedic accent (above)	mark		udatta	position: shifted to clear marks it stacks with #5	udatta-deva	shaped	र्किँ॑	0
+729	doubleRingAbove-vedic.alt05	vedic	Vedic accent (above)	mark		double ring above	position: shifted to clear marks it stacks with #5	doubleRingAbove-vedic	shaped	र्किँ᳹	0
+730	doubleSvarita-vedic.alt05	vedic	Vedic accent (above)	mark		double svarita	position: shifted to clear marks it stacks with #5	doubleSvarita-vedic	shaped	र्किँ᳚	0
+731	ringAbove-vedic.alt05	vedic	Vedic accent (above)	mark		ring above	position: shifted to clear marks it stacks with #5	ringAbove-vedic	shaped	र्किँ᳸	0
+781	candraAbove-vedic.UI	vedic	Vedic accent (above)	mark		candra above	UI: compact form for tight line spacing	candraAbove-vedic	unreachable		0
+109	anudatta-deva	vedic	Vedic accent (below)	mark		anudatta			encoded	॒	0
+135	yajurvedicAggravatedIndependentSvarita-vedic	vedic	Vedic accent (below)	mark		yajurvedic aggravated independent svarita			encoded	᳕	0
+136	yajurvedicIndependentSvarita-vedic	vedic	Vedic accent (below)	mark		yajurvedic independent svarita			encoded	᳖	0
+137	yajurvedicKathakaSvarita-vedic	vedic	Vedic accent (below)	mark		yajurvedic kathaka svarita			encoded	᳗	0
+138	candraBelow-vedic	vedic	Vedic accent (below)	mark		candra below			encoded	᳘	0
+139	yajurvedicKathakaSvaritaSchroeder-vedic	vedic	Vedic accent (below)	mark		yajurvedic kathaka svarita schroeder			encoded	᳙	0
+142	kathakaAnudatta-vedic	vedic	Vedic accent (below)	mark		kathaka anudatta			encoded	᳜	0
+143	dotBelow-vedic	vedic	Vedic accent (below)	mark		dot below			encoded	᳝	0
+144	twoDotsBelow-vedic	vedic	Vedic accent (below)	mark		two dots below			encoded	᳞	0
+145	threeDotsBelow-vedic	vedic	Vedic accent (below)	mark		three dots below			encoded	᳟	0
+732	anudatta-deva.alt01	vedic	Vedic accent (below)	mark		anudatta	position: shifted to clear marks it stacks with #1	anudatta-deva	shaped	कु॒	0
+733	candraBelow-vedic.alt01	vedic	Vedic accent (below)	mark		candra below	position: shifted to clear marks it stacks with #1	candraBelow-vedic	shaped	कु᳘	0
+734	dotBelow-vedic.alt01	vedic	Vedic accent (below)	mark		dot below	position: shifted to clear marks it stacks with #1	dotBelow-vedic	shaped	कु᳝	0
+735	kathakaAnudatta-vedic.alt01	vedic	Vedic accent (below)	mark		kathaka anudatta	position: shifted to clear marks it stacks with #1	kathakaAnudatta-vedic	shaped	कु᳜	0
+736	threeDotsBelow-vedic.alt01	vedic	Vedic accent (below)	mark		three dots below	position: shifted to clear marks it stacks with #1	threeDotsBelow-vedic	shaped	कु᳟	0
+737	twoDotsBelow-vedic.alt01	vedic	Vedic accent (below)	mark		two dots below	position: shifted to clear marks it stacks with #1	twoDotsBelow-vedic	shaped	कु᳞	0
+738	yajurvedicAggravatedIndependentSvarita-vedic.alt01	vedic	Vedic accent (below)	mark		yajurvedic aggravated independent svarita	position: shifted to clear marks it stacks with #1	yajurvedicAggravatedIndependentSvarita-vedic	shaped	कु᳕	0
+739	yajurvedicIndependentSvarita-vedic.alt01	vedic	Vedic accent (below)	mark		yajurvedic independent svarita	position: shifted to clear marks it stacks with #1	yajurvedicIndependentSvarita-vedic	shaped	कु᳖	0
+740	yajurvedicKathakaSvarita-vedic.alt01	vedic	Vedic accent (below)	mark		yajurvedic kathaka svarita	position: shifted to clear marks it stacks with #1	yajurvedicKathakaSvarita-vedic	shaped	कु᳗	0
+741	yajurvedicKathakaSvaritaSchroeder-vedic.alt01	vedic	Vedic accent (below)	mark		yajurvedic kathaka svarita schroeder	position: shifted to clear marks it stacks with #1	yajurvedicKathakaSvaritaSchroeder-vedic	shaped	कु᳙	0
+134	yajurvedicSvarita-vedic	vedic	Vedic accent (beside)	mark		yajurvedic svarita			encoded	᳔	0
+147	atharvavedicIndependentSvarita-vedic	vedic	Vedic accent (beside)	mark		atharvavedic independent svarita			encoded	᳡	396
+671	atharvavedicIndependentSvarita-vedic.alt	vedic	Vedic accent (beside)	mark		atharvavedic independent svarita	shape: contextual alternate	atharvavedicIndependentSvarita-vedic	shaped	ऋ᳡	396
+112	invertedCandrabindu-deva	vedic	Vedic sign (nasal/visarga variant)	mark		inverted candrabindu			encoded	ऀ	0
+148	visargaSvarita-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		visarga svarita			encoded	᳢	0
+149	visargaUdatta-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		visarga udatta			encoded	᳣	184
+150	reversedVisargaUdatta-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		reversed visarga udatta			encoded	᳤	185
+151	visargaAnudatta-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		visarga anudatta			encoded	᳥	185
+152	reversedVisargaAnudatta-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		reversed visarga anudatta			encoded	᳦	184
+153	visargaUdattaTail-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		visarga udatta tail			encoded	᳧	263
+154	visargaAnudattaTail-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		visarga anudatta tail			encoded	᳨	205
+155	anusvaraAntargomukha-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		anusvara antargomukha			encoded	ᳩ	798
+156	anusvaraBahirgomukha-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		anusvara bahirgomukha			encoded	ᳪ	748
+157	anusvaraVamagomukha-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		anusvara vamagomukha			encoded	ᳫ	751
+158	anusvaraVamagomukhaTail-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		anusvara vamagomukha tail			encoded	ᳬ	828
+159	tiryak-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		tiryak			encoded	᳭	0
+160	hexiformLongAnusvara-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		hexiform long anusvara			encoded	ᳮ	539
+161	longAnusvara-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		long anusvara			encoded	ᳯ	460
+162	rthangLongAnusvara-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		rthang long anusvara			encoded	ᳰ	543
+163	anusvaraUbhayatoMukha-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		anusvara ubhayato mukha			encoded	ᳱ	503
+164	ardhavisarga-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		ardhavisarga			encoded	ᳲ	514
+165	rotatedArdhavisarga-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		rotated ardhavisarga			encoded	ᳳ	542
+167	jihvamuliyaSign-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		jihvamuliya sign			encoded		522
+168	upadhmaniyaSign-vedic	vedic	Vedic sign (nasal/visarga variant)	mark		upadhmaniya sign			encoded		628
+200	candrabinduhalant-deva	vedic	Vedic sign (nasal/visarga variant)	mark		candrabinduhalant			encoded	ꣳ	490
+201	doublecandrabinduhalant-deva	vedic	Vedic sign (nasal/visarga variant)	mark		doublecandrabinduhalant			encoded	ꣴ	490
+202	candrabindutwo-deva	vedic	Vedic sign (nasal/visarga variant)	mark		candrabindutwo			encoded	ꣵ	490
+203	candrabinduthree-deva	vedic	Vedic sign (nasal/visarga variant)	mark		candrabinduthree			encoded	ꣶ	490
+204	candrabinduavagraha-deva	vedic	Vedic sign (nasal/visarga variant)	mark		candrabinduavagraha			encoded	ꣷ	490
+742	tiryak-vedic.alt01	vedic	Vedic sign (nasal/visarga variant)	mark		tiryak	position: shifted to clear marks it stacks with #1	tiryak-vedic	shaped	कु᳭	0
+130	karshana-vedic	vedic	Vedic sign (recitation)	mark		karshana			encoded	᳐	0
+131	shara-vedic	vedic	Vedic sign (recitation)	mark		shara			encoded	᳑	0
+132	prenkha-vedic	vedic	Vedic sign (recitation)	mark		prenkha			encoded	᳒	0
+133	nihshvasa-vedic	vedic	Vedic sign (recitation)	mark		nihshvasa			encoded	᳓	274
+759	karshana-vedic.UI	vedic	Vedic sign (recitation)	mark		karshana	UI: compact form for tight line spacing	karshana-vedic	unreachable		0
+760	shara-vedic.UI	vedic	Vedic sign (recitation)	mark		shara	UI: compact form for tight line spacing	shara-vedic	unreachable		0
+761	prenkha-vedic.UI	vedic	Vedic sign (recitation)	mark		prenkha	UI: compact form for tight line spacing	prenkha-vedic	unreachable		0
+743	one_one-deva	vedic	ligated annotation signs	mark		small one + small one above			shaped	क꣡꣡	0
+744	one_ra-deva	vedic	ligated annotation signs	mark		small one + small ra above			shaped	क꣡꣯	0
+745	two_karshana-deva	vedic	ligated annotation signs	mark		small two + small karshana above			shaped	क꣢᳐	0
+746	two_u-deva	vedic	ligated annotation signs	mark		small two + small u above			shaped	क꣢꣫	0
+747	two_ra-deva	vedic	ligated annotation signs	mark		small two + small ra above			shaped	क꣢꣯	0
+748	two_avagraha-deva	vedic	ligated annotation signs	mark		small two + small avagraha above			shaped	क꣢꣱	0
+749	three_ka-deva	vedic	ligated annotation signs	mark		small three + small ka above			shaped	क꣣꣬	0
+750	three_ra-deva	vedic	ligated annotation signs	mark		small three + small ra above			shaped	क꣣꣯	0
+751	four_ra-deva	vedic	ligated annotation signs	mark		small four + small ra above			shaped	क꣤꣯	0
+752	five_ra-deva	vedic	ligated annotation signs	mark		small five + small ra above			shaped	क꣥꣯	0
+753	vi_ra-deva	vedic	ligated annotation signs	mark		small vi + small ra above			shaped	क꣰꣯	0
+754	visarga_svarita	vedic	ligated annotation signs	mark		small visarga + small svarita above			shaped	कः᳢	262
+181	zerocomb-deva	vedic	superscript annotation sign	mark		small zero above			encoded	꣠	0
+182	onecomb-deva	vedic	superscript annotation sign	mark		small one above			encoded	꣡	0
+183	twocomb-deva	vedic	superscript annotation sign	mark		small two above			encoded	꣢	0
+184	threecomb-deva	vedic	superscript annotation sign	mark		small three above			encoded	꣣	0
+185	fourcomb-deva	vedic	superscript annotation sign	mark		small four above			encoded	꣤	0
+186	fivecomb-deva	vedic	superscript annotation sign	mark		small five above			encoded	꣥	0
+187	sixcomb-deva	vedic	superscript annotation sign	mark		small six above			encoded	꣦	0
+188	sevencomb-deva	vedic	superscript annotation sign	mark		small seven above			encoded	꣧	0
+189	eightcomb-deva	vedic	superscript annotation sign	mark		small eight above			encoded	꣨	0
+190	ninecomb-deva	vedic	superscript annotation sign	mark		small nine above			encoded	꣩	0
+191	acomb-deva	vedic	superscript annotation sign	mark		small a above			encoded	꣪	0
+192	ucomb-deva	vedic	superscript annotation sign	mark		small u above			encoded	꣫	0
+193	kacomb-deva	vedic	superscript annotation sign	mark		small ka above			encoded	꣬	0
+194	nacomb-deva	vedic	superscript annotation sign	mark		small na above			encoded	꣭	0
+195	pacomb-deva	vedic	superscript annotation sign	mark		small pa above			encoded	꣮	0
+196	racomb-deva	vedic	superscript annotation sign	mark		small ra above			encoded	꣯	0
+197	vicomb-deva	vedic	superscript annotation sign	mark		small vi above			encoded	꣰	0
+198	avagrahacomb-deva	vedic	superscript annotation sign	mark		small avagraha above			encoded	꣱	0
+762	asteriskabovecomb.UI	vedic	superscript annotation sign	mark		small asteriskabove above	UI: compact form for tight line spacing	asteriskabovecomb	unreachable		0
+763	zerocomb-deva.UI	vedic	superscript annotation sign	mark		small zero above	UI: compact form for tight line spacing	zerocomb-deva	unreachable		0
+764	onecomb-deva.UI	vedic	superscript annotation sign	mark		small one above	UI: compact form for tight line spacing	onecomb-deva	unreachable		0
+765	twocomb-deva.UI	vedic	superscript annotation sign	mark		small two above	UI: compact form for tight line spacing	twocomb-deva	unreachable		0
+766	threecomb-deva.UI	vedic	superscript annotation sign	mark		small three above	UI: compact form for tight line spacing	threecomb-deva	unreachable		0
+767	fourcomb-deva.UI	vedic	superscript annotation sign	mark		small four above	UI: compact form for tight line spacing	fourcomb-deva	unreachable		0
+768	fivecomb-deva.UI	vedic	superscript annotation sign	mark		small five above	UI: compact form for tight line spacing	fivecomb-deva	unreachable		0
+769	sixcomb-deva.UI	vedic	superscript annotation sign	mark		small six above	UI: compact form for tight line spacing	sixcomb-deva	unreachable		0
+770	sevencomb-deva.UI	vedic	superscript annotation sign	mark		small seven above	UI: compact form for tight line spacing	sevencomb-deva	unreachable		0
+771	eightcomb-deva.UI	vedic	superscript annotation sign	mark		small eight above	UI: compact form for tight line spacing	eightcomb-deva	unreachable		0
+772	ninecomb-deva.UI	vedic	superscript annotation sign	mark		small nine above	UI: compact form for tight line spacing	ninecomb-deva	unreachable		0
+773	acomb-deva.UI	vedic	superscript annotation sign	mark		small a above	UI: compact form for tight line spacing	acomb-deva	unreachable		0
+774	ucomb-deva.UI	vedic	superscript annotation sign	mark		small u above	UI: compact form for tight line spacing	ucomb-deva	unreachable		0
+775	kacomb-deva.UI	vedic	superscript annotation sign	mark		small ka above	UI: compact form for tight line spacing	kacomb-deva	unreachable		0
+776	nacomb-deva.UI	vedic	superscript annotation sign	mark		small na above	UI: compact form for tight line spacing	nacomb-deva	unreachable		0
+777	pacomb-deva.UI	vedic	superscript annotation sign	mark		small pa above	UI: compact form for tight line spacing	pacomb-deva	unreachable		0
+778	racomb-deva.UI	vedic	superscript annotation sign	mark		small ra above	UI: compact form for tight line spacing	racomb-deva	unreachable		0
+779	vicomb-deva.UI	vedic	superscript annotation sign	mark		small vi above	UI: compact form for tight line spacing	vicomb-deva	unreachable		0
+780	avagrahacomb-deva.UI	vedic	superscript annotation sign	mark		small avagraha above	UI: compact form for tight line spacing	avagrahacomb-deva	unreachable		0
+842	asteriskabovecomb	vedic	superscript annotation sign	mark		small asteriskabove above			encoded	⃰	0
+113	zero-deva	numeral	Devanagari digit	spacing	0	digit 0			encoded	०	520
+114	one-deva	numeral	Devanagari digit	spacing	1	digit 1			encoded	१	520
+115	two-deva	numeral	Devanagari digit	spacing	2	digit 2			encoded	२	520
+116	three-deva	numeral	Devanagari digit	spacing	3	digit 3			encoded	३	520
+117	four-deva	numeral	Devanagari digit	spacing	4	digit 4			encoded	४	520
+118	five-deva	numeral	Devanagari digit	spacing	5	digit 5			encoded	५	520
+119	six-deva	numeral	Devanagari digit	spacing	6	digit 6			encoded	६	520
+120	seven-deva	numeral	Devanagari digit	spacing	7	digit 7			encoded	७	520
+121	eight-deva	numeral	Devanagari digit	spacing	8	digit 8			encoded	८	520
+122	nine-deva	numeral	Devanagari digit	spacing	9	digit 9			encoded	९	520
+123	five-deva.NEP	numeral	Devanagari digit	spacing	5	digit 5	regional style (Nepali)	five-deva	shaped	५	520
+124	eight-deva.NEP	numeral	Devanagari digit	spacing	8	digit 8	regional style (Nepali)	eight-deva	shaped	८	520
+125	nine-deva.NEP	numeral	Devanagari digit	spacing	9	digit 9	regional style (Nepali)	nine-deva	shaped	९	520
+804	zero	numeral	European digit	spacing	0	digit zero			encoded		551
+805	one	numeral	European digit	spacing	1	digit one			encoded		551
+806	two	numeral	European digit	spacing	2	digit two			encoded		551
+807	three	numeral	European digit	spacing	3	digit three			encoded		551
+808	four	numeral	European digit	spacing	4	digit four			encoded		551
+809	five	numeral	European digit	spacing	5	digit five			encoded		551
+810	six	numeral	European digit	spacing	6	digit six			encoded		551
+811	seven	numeral	European digit	spacing	7	digit seven			encoded		551
+812	eight	numeral	European digit	spacing	8	digit eight			encoded		551
+813	nine	numeral	European digit	spacing	9	digit nine			encoded		551
+171	fractionOneQuarter-cinf	numeral	North Indic fraction	spacing		fraction one quarter			encoded	꠰	237
+172	fractionOneHalf-cinf	numeral	North Indic fraction	spacing		fraction one half			encoded	꠱	437
+173	fractionThreeQuarters-cinf	numeral	North Indic fraction	spacing		fraction three quarters			encoded	꠲	637
+174	fractionOneSixteenth-cinf	numeral	North Indic fraction	spacing		fraction one sixteenth			encoded	꠳	622
+175	fractionOneEighth-cinf	numeral	North Indic fraction	spacing		fraction one eighth			encoded	꠴	622
+176	fractionThreeSixteenths-cinf	numeral	North Indic fraction	spacing		fraction three sixteenths			encoded	꠵	622
+177	quarterMark-cinf	numeral	North Indic number sign	spacing		quarter mark			encoded	꠶	460
+178	placeholderMark-cinf	numeral	North Indic number sign	spacing		placeholder mark			encoded	꠷	509
+179	rupeeMark-cinf	numeral	North Indic number sign	spacing		rupee mark			encoded	꠸	307
+180	quantityMark-cinf	numeral	North Indic number sign	spacing		quantity mark			encoded	꠹	337
+211	headMark-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		head mark			encoded	𑬀	536
+212	headMarkWithHeadStroke-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		head mark with head stroke			encoded	𑬁	536
+213	signBhale-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign bhale			encoded	𑬂	528
+214	signBhaleWithHook-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign bhale with hook			encoded	𑬃	528
+215	signExtendedBhale-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign extended bhale			encoded	𑬄	717
+216	signExtendedBhaleWithHook-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign extended bhale with hook			encoded	𑬅	717
+217	signWesternFiveLikeBhale-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign western five like bhale			encoded	𑬆	526
+218	signWesternNineLikeBhale-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign western nine like bhale			encoded	𑬇	728
+219	signReversedNineLikeBhale-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign reversed nine like bhale			encoded	𑬈	728
+220	signMindu-deva	punctuation	Devanagari Extended-A sign (head marks, bhale)	spacing		sign mindu			encoded	𑬉	524
+128	danda-deva	punctuation	Devanagari punctuation	spacing		daṇḍa (sentence end)			encoded	।	379
+129	dbldanda-deva	punctuation	Devanagari punctuation	spacing		double daṇḍa (verse end)			encoded	॥	599
+105	avagraha-deva	punctuation	Devanagari sign	spacing		avagraha (elided a)			encoded	ऽ	467
+107	highspacingdot-deva	punctuation	Devanagari sign	spacing		high spacing dot			encoded	ॱ	317
+126	om-deva	punctuation	Devanagari sign	spacing		oṃ			encoded	ॐ	912
+127	abbreviation-deva	punctuation	Devanagari sign	spacing		abbreviation sign			encoded	॰	426
+199	spacingcandrabindu-deva	punctuation	Devanagari sign	spacing		spacing candrabindu			encoded	ꣲ	490
+205	pushpika-deva	punctuation	Devanagari sign	spacing		puṣpikā (end of section)			encoded	꣸	730
+206	gapfiller-deva	punctuation	Devanagari sign	spacing		gap filler			encoded	꣹	672
+207	caret-deva	punctuation	Devanagari sign	spacing		caret			encoded	꣺	0
+208	headstroke-deva	punctuation	Devanagari sign	spacing		head stroke			encoded	ꣻ	696
+209	siddham-deva	punctuation	Devanagari sign	spacing		siddham sign			encoded	꣼	795
+210	jainom-deva	punctuation	Devanagari sign	spacing		Jain oṃ			encoded	ꣽ	609
+791	exclam	punctuation	common punctuation	spacing		exclamation mark			encoded		383
+792	quotedbl	punctuation	common punctuation	spacing		quotation mark			encoded		502
+795	quotesingle	punctuation	common punctuation	spacing		apostrophe			encoded		326
+796	parenleft	punctuation	common punctuation	spacing		left parenthesis			encoded		354
+797	parenright	punctuation	common punctuation	spacing		right parenthesis			encoded		354
+798	asterisk	punctuation	common punctuation	spacing		asterisk			encoded		607
+800	comma	punctuation	common punctuation	spacing		comma			encoded		268
+801	hyphen	punctuation	common punctuation	spacing		hyphen-minus			encoded		340
+802	period	punctuation	common punctuation	spacing		full stop			encoded		268
+803	slash	punctuation	common punctuation	spacing		solidus			encoded		429
+814	colon	punctuation	common punctuation	spacing		colon			encoded		294
+815	semicolon	punctuation	common punctuation	spacing		semicolon			encoded		294
+819	question	punctuation	common punctuation	spacing		question mark			encoded		518
+820	bracketleft	punctuation	common punctuation	spacing		left square bracket			encoded		356
+821	backslash	punctuation	common punctuation	spacing		reverse solidus			encoded		429
+822	bracketright	punctuation	common punctuation	spacing		right square bracket			encoded		356
+824	underscore	punctuation	common punctuation	spacing		low line			encoded		411
+825	braceleft	punctuation	common punctuation	spacing		left curly bracket			encoded		391
+827	braceright	punctuation	common punctuation	spacing		right curly bracket			encoded		376
+829	uni2010	punctuation	common punctuation	spacing		hyphen			encoded		340
+830	uni00AD	punctuation	common punctuation	spacing		soft hyphen			encoded		340
+831	endash	punctuation	common punctuation	spacing		en dash			encoded		500
+832	emdash	punctuation	common punctuation	spacing		em dash			encoded		1000
+833	quoteleft	punctuation	common punctuation	spacing		left single quotation mark			encoded		312
+834	quoteright	punctuation	common punctuation	spacing		right single quotation mark			encoded		312
+835	quotedblleft	punctuation	common punctuation	spacing		left double quotation mark			encoded		500
+836	quotedblright	punctuation	common punctuation	spacing		right double quotation mark			encoded		500
+837	uni02BC	punctuation	common punctuation	spacing		modifier letter apostrophe			encoded	ʼ	312
+838	ellipsis	punctuation	common punctuation	spacing		horizontal ellipsis			encoded		804
+793	numbersign	punctuation	common symbol	spacing		number sign			encoded		653
+794	percent	punctuation	common symbol	spacing		percent sign			encoded		828
+799	plus	punctuation	common symbol	spacing		plus sign			encoded		551
+816	less	punctuation	common symbol	spacing		less-than sign			encoded		551
+817	equal	punctuation	common symbol	spacing		equals sign			encoded		551
+818	greater	punctuation	common symbol	spacing		greater-than sign			encoded		551
+823	asciicircum	punctuation	common symbol	spacing		circumflex accent			encoded		551
+826	bar	punctuation	common symbol	spacing		vertical line			encoded		540
+828	asciitilde	punctuation	common symbol	spacing		tilde			encoded		551
+839	multiply	punctuation	common symbol	spacing		multiplication sign			encoded		551
+840	divide	punctuation	common symbol	spacing		division sign			encoded		551
+841	minus	punctuation	common symbol	spacing		minus sign			encoded		551
+790	rupeeIndian	punctuation	currency	spacing		indian rupee sign			encoded		551
+785	NullMark	technical	internal placeholder	n/a		NullMark			shaped	किँ	0
+0	.notdef	technical	missing glyph	n/a		.notdef			unreachable		600
+789	dottedCircle	technical	placeholder base	n/a		dottedCircle			encoded	ऀ	510
+1	NULL	technical	space or format control	n/a		NULL			unreachable		0
+2	CR	technical	space or format control	n/a		CR			encoded		260
+3	space	technical	space or format control	n/a		space			encoded	क्‍	260
+4	nbspace	technical	space or format control	n/a		nbspace			encoded		260
+786	zerowidthspace	technical	space or format control	n/a		zerowidthspace			encoded		0
+787	zerowidthnonjoiner	technical	space or format control	n/a		zerowidthnonjoiner			encoded		0
+788	zerowidthjoiner	technical	space or format control	n/a		zerowidthjoiner			encoded		0

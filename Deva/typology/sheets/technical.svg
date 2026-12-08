@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13000 1920" width="1000" height="147" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="650.0" y="1590" font-size="95" text-anchor="middle" fill="#333">NullMark</text>
+<text x="650.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">NullMark</text>
+<rect x="1320" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="1360" x2="2540" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M1744.5 336.0H2155.5V1050.0H1744.5ZM2104.5 999.0V387.0H1795.5V999.0Z" fill="#000"/>
+<text x="1950.0" y="1590" font-size="95" text-anchor="middle" fill="#333">.notdef</text>
+<text x="1950.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">.notdef</text>
+<rect x="2620" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="2660" x2="3840" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M3249.0 593.0Q3221.0 593.0 3221.0 564.0Q3221.0 536.0 3249.0 536.0Q3279.0 536.0 3279.0 564.0Q3279.0 593.0 3249.0 593.0ZM3379.0 643.0Q3350.0 643.0 3350.0 614.0Q3350.0 585.0 3379.0 585.0Q3408.0 585.0 3408.0 614.0Q3408.0 643.0 3379.0 643.0ZM3120.0 643.0Q3092.0 643.0 3092.0 614.0Q3092.0 585.0 3120.0 585.0Q3149.0 585.0 3149.0 614.0Q3149.0 643.0 3120.0 643.0ZM3076.0 767.0Q3047.0 767.0 3047.0 738.0Q3047.0 710.0 3076.0 710.0Q3104.0 710.0 3104.0 738.0Q3104.0 767.0 3076.0 767.0ZM3424.0 767.0Q3395.0 767.0 3395.0 738.0Q3395.0 710.0 3424.0 710.0Q3453.0 710.0 3453.0 738.0Q3453.0 767.0 3424.0 767.0ZM3120.0 892.0Q3092.0 892.0 3092.0 863.0Q3092.0 834.0 3120.0 834.0Q3149.0 834.0 3149.0 863.0Q3149.0 892.0 3120.0 892.0ZM3379.0 892.0Q3350.0 892.0 3350.0 863.0Q3350.0 834.0 3379.0 834.0Q3408.0 834.0 3408.0 863.0Q3408.0 892.0 3379.0 892.0ZM3249.0 942.0Q3221.0 942.0 3221.0 913.0Q3221.0 884.0 3249.0 884.0Q3279.0 884.0 3279.0 913.0Q3279.0 942.0 3249.0 942.0Z" fill="#000"/>
+<text x="3250.0" y="1590" font-size="95" text-anchor="middle" fill="#333">dottedCircle</text>
+<text x="3250.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">dottedCircle</text>
+<rect x="3920" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="4550.0" y="1590" font-size="95" text-anchor="middle" fill="#333">NULL</text>
+<text x="4550.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">NULL</text>
+<rect x="5220" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="5850.0" y="1590" font-size="95" text-anchor="middle" fill="#333">CR</text>
+<text x="5850.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">CR</text>
+<rect x="6520" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="7150.0" y="1590" font-size="95" text-anchor="middle" fill="#333">space</text>
+<text x="7150.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">space</text>
+<rect x="7820" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="8450.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nbspace</text>
+<text x="8450.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">nbspace</text>
+<rect x="9120" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="9750.0" y="1590" font-size="95" text-anchor="middle" fill="#333">zerowidthspace</text>
+<text x="9750.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">zerowidthspace</text>
+<rect x="10420" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="10460" x2="11640" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M11024.0 262.0H11076.0V1216.0H11024.0Z" fill="#000"/>
+<text x="11050.0" y="1590" font-size="95" text-anchor="middle" fill="#333">zerowidthnonjoiner</text>
+<text x="11050.0" y="1730" font-size="113" text-anchor="middle" fill="#06c">zerowidthnonjoiner</text>
+<rect x="11720" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="11760" x2="12940" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M12496.0 511.0 12459.0 547.0 12376.0 465.0V1215.0H12324.0V465.0L12241.0 547.0L12204.0 511.0L12314.0 404.0L12204.0 298.0L12241.0 262.0L12350.0 370.0L12459.0 262.0L12496.0 299.0L12386.0 404.0Z" fill="#000"/>
+<text x="12350.0" y="1590" font-size="95" text-anchor="middle" fill="#333">zerowidthjoiner</text>
+<text x="12350.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">zerowidthjoiner</text>
+</svg>
