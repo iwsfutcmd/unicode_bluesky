@@ -94,10 +94,13 @@ orphans: nothing in the font produces them.
   - ḍ̦, ḍ̦h, ṛh;
   - `ghh_nuka`.
   
-  In both fonts, ङ्क, ट्ट and द्ध therefore come out as a full letter plus a
-  visible virama, or as a ligature. Serif's designer drew the half forms
-  anyway, which shows that "half form or visible virama" is a decision
-  made by the font, not by the text.
+  ङ्क, ट्ट and द्ध are ligatures in both fonts, so those half forms would
+  only be needed before some other consonant. There, both fonts show a
+  visible virama instead (and so does ZWJ, which asks for a half form:
+  द्‍ध → `da halant dha`). Serif's designer drew the half forms anyway,
+  which shows that "half form or visible virama" is a decision made by
+  the font, not by the text.
+
 - **Serif keeps an older layer.** It still has:
   - a second set of Vedic accent position variants;
   - precomposed nukta letters (`gha_nukta`, `jha_nukta`, …), although the

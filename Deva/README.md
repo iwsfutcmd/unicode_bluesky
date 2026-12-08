@@ -21,11 +21,12 @@ See [`noto/UPSTREAM.md`](noto/UPSTREAM.md) for exact provenance.
 
 | Path | What |
 |------|------|
+| [`ANALYSIS.md`](ANALYSIS.md) | Where the Unicode encoding fails, with shaping evidence from both fonts ([`analysis/examples.md`](analysis/examples.md)) |
 | [`noto/`](noto/) | Upstream snapshot: Sans and Serif fonts, and their Glyphs sources (OFL) |
 | [`inventory/`](inventory/) | Generated glyph inventory of each font, with a shaping witness for each glyph, and each font's feature code |
 | [`typology/`](typology/) | Glyphs of each font sorted by what they depict (ignoring Unicode), with specimen sheets; [`NOTES.md`](typology/NOTES.md) has observations |
 | [`explorer/`](explorer/) | Interactive explorer of both typologies, switchable between Sans and Serif, with a Compare view that pairs every glyph name across the two fonts: open `explorer/index.html` in a browser (self-contained, works offline apart from web fonts) |
-| [`tools/`](tools/) | Devanagari-specific tools (`typology.py`, `explorer.py`) |
+| [`tools/`](tools/) | Devanagari-specific tools (`typology.py`, `explorer.py`, `encoding_examples.py`) |
 | `Makefile` | `make` regenerates `inventory/`, `typology/` and `explorer/` for both fonts |
 
 To study how a particular string is shaped:

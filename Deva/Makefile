@@ -3,7 +3,7 @@ PY ?= python3
 FAMILIES := NotoSansDevanagari NotoSerifDevanagari
 font = noto/fonts/$(1)-Regular.ttf
 
-all: $(foreach f,$(FAMILIES),inventory/$(f)-Regular.tsv inventory/$(f).fea typology/$(f)/glyphs.tsv) explorer/index.html
+all: $(foreach f,$(FAMILIES),inventory/$(f)-Regular.tsv inventory/$(f).fea typology/$(f)/glyphs.tsv) explorer/index.html analysis/examples.md
 
 inventory/%-Regular.tsv: noto/fonts/%-Regular.ttf ../tools/glyph_inventory.py ../tools/ucd.py
 	$(PY) ../tools/glyph_inventory.py $< --script Deva --out-dir inventory
@@ -16,5 +16,8 @@ typology/%/glyphs.tsv: tools/typology.py inventory/%-Regular.tsv noto/fonts/%-Re
 
 explorer/index.html: tools/explorer.py tools/explorer_template.html $(foreach f,$(FAMILIES),typology/$(f)/glyphs.tsv)
 	$(PY) tools/explorer.py
+
+analysis/examples.md: tools/encoding_examples.py ../tools/shape.py $(foreach f,$(FAMILIES),noto/fonts/$(f)-Regular.ttf)
+	$(PY) tools/encoding_examples.py
 
 .PHONY: all
