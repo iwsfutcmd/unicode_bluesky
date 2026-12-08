@@ -24,14 +24,15 @@ See [`noto/UPSTREAM.md`](noto/UPSTREAM.md) for exact provenance.
 
 | Path | What |
 |------|------|
-| [`ANALYSIS.md`](ANALYSIS.md) | Where the Unicode encoding fails, with shaping evidence from both fonts ([`analysis/examples.md`](analysis/examples.md)) |
+| [`ANALYSIS.md`](ANALYSIS.md) | Where the Unicode encoding fails, with shaping evidence from the fonts ([`analysis/examples.md`](analysis/examples.md)); how each font draws every two-consonant cluster ([`analysis/conjunct_forms.md`](analysis/conjunct_forms.md)) |
+| [`proposals/`](proposals/) | Design of a new encoding: decisions, open questions, and a prototype converter |
 | [`noto/`](noto/) | Upstream snapshot: Sans and Serif fonts, and their Glyphs sources (OFL) |
 | [`shobhika/`](shobhika/), [`siddhanta/`](siddhanta/) | The two conjunct-heavy comparison fonts, with provenance and licenses |
 | [`inventory/`](inventory/) | Generated glyph inventory of each font, with a shaping witness for each glyph, and each font's feature code |
 | [`typology/`](typology/) | Glyphs of each font sorted by what they depict (ignoring Unicode), with specimen sheets; [`NOTES.md`](typology/NOTES.md) has observations |
 | [`explorer/`](explorer/) | Interactive explorer of all four typologies, switchable between fonts, with a Compare view that lines the fonts up by written unit: open `explorer/index.html` in a browser (self-contained, works offline apart from web fonts) |
-| [`tools/`](tools/) | Devanagari-specific tools (`typology.py`, `typology_shaped.py`, `explorer.py`, `encoding_examples.py`) |
-| `Makefile` | `make` regenerates `inventory/`, `typology/`, `explorer/` and `analysis/` for all four fonts |
+| [`tools/`](tools/) | Devanagari-specific tools (`typology.py`, `typology_shaped.py`, `explorer.py`, `encoding_examples.py`, `conjunct_forms.py`) |
+| `Makefile` | `make` regenerates `inventory/`, `typology/`, `explorer/` and `analysis/` for all four fonts, and tests the proposal prototype |
 
 To study how a particular string is shaped:
 

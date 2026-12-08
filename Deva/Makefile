@@ -7,7 +7,8 @@ SHOBHIKA  := shobhika/fonts/Shobhika-Regular.otf
 SIDDHANTA := siddhanta/fonts/Siddhanta.ttf
 
 all: $(foreach f,$(FAMILIES),inventory/$(f)-Regular.tsv inventory/$(f).fea typology/$(f)/glyphs.tsv typology/$(f)/glyphs.shaped.json) \
-     typology/Shobhika/glyphs.tsv typology/Siddhanta/glyphs.tsv explorer/index.html analysis/examples.md
+     typology/Shobhika/glyphs.tsv typology/Siddhanta/glyphs.tsv explorer/index.html analysis/examples.md \
+     analysis/conjunct_forms.md proposals/roundtrip.md
 
 # ---- Glyph inventories -------------------------------------------------------
 inventory/%-Regular.tsv: noto/fonts/%-Regular.ttf ../tools/glyph_inventory.py ../tools/ucd.py
@@ -52,3 +53,16 @@ analysis/examples.md: tools/encoding_examples.py ../tools/shape.py $(foreach f,$
 	$(PY) tools/encoding_examples.py
 
 .PHONY: all
+
+# ---- Conjunct forms and the proposal prototype --------------------------------
+ALL_TYP := $(NOTO_TYP) $(foreach f,$(FAMILIES),typology/$(f)/glyphs.shaped.json) \
+           typology/Shobhika/glyphs.tsv typology/Siddhanta/glyphs.tsv
+ALL_INV := $(foreach f,$(FAMILIES),inventory/$(f)-Regular.tsv) inventory/Shobhika-Regular.tsv inventory/Siddhanta.tsv
+
+analysis/conjunct_forms.md: tools/conjunct_forms.py $(ALL_TYP)
+	$(PY) tools/conjunct_forms.py
+
+proposals/roundtrip.md: proposals/tools/proto.py $(ALL_INV)
+	$(PY) proposals/tools/proto.py --test
+	$(PY) proposals/tools/proto.py --roundtrip $@
+
