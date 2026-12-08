@@ -19,17 +19,17 @@ Full data: [`glyphs.tsv`](glyphs.tsv), [`glyphs.json`](glyphs.json).
 
 ## Overview
 
-845 glyphs, 222 of them variants of another glyph.
+845 glyphs, 214 of them variants of another glyph.
 
 | Type | Glyphs | Encoded | Shaped only | Unreachable | Variants |
 |------|-------:|--------:|------------:|------------:|---------:|
 | [Consonant letters](#consonant-letters) | 131 | 53 | 78 | 0 | 19 |
-| [Conjuncts](#conjuncts) | 198 | 0 | 194 | 4 | 14 |
+| [Conjuncts](#conjuncts) | 198 | 0 | 194 | 4 | 11 |
 | [Consonant–vowel-sign ligatures](#consonantvowel-sign-ligatures) | 20 | 0 | 20 | 0 | 4 |
 | [Positional forms of ra](#positional-forms-of-ra) | 3 | 0 | 3 | 0 | 0 |
 | [Vowel letters](#vowel-letters) | 26 | 26 | 0 | 0 | 0 |
 | [Vowel signs](#vowel-signs) | 51 | 25 | 26 | 0 | 26 |
-| [Fused mark clusters](#fused-mark-clusters) | 162 | 0 | 161 | 1 | 97 |
+| [Fused mark clusters](#fused-mark-clusters) | 162 | 0 | 161 | 1 | 92 |
 | [Syllable modifiers](#syllable-modifiers) | 9 | 5 | 4 | 0 | 4 |
 | [Vedic and annotation marks](#vedic-and-annotation-marks) | 137 | 70 | 44 | 23 | 55 |
 | [Numerals and number signs](#numerals-and-number-signs) | 33 | 30 | 3 | 0 | 3 |
@@ -40,13 +40,13 @@ Full data: [`glyphs.tsv`](glyphs.tsv), [`glyphs.json`](glyphs.json).
 
 | Reason | Glyphs |
 |--------|------:|
-| length | 108 |
+| length | 103 |
 | position | 31 |
 | UI | 30 |
 | shape | 29 |
 | regional style (Nepali) | 10 |
 | regional style (Marathi) | 7 |
-| regional style (Sanskrit) | 4 |
+| regional style (Sanskrit) | 1 |
 | narrow | 1 |
 | regional style (Santali) | 1 |
 | unused duplicate | 1 |
@@ -226,7 +226,7 @@ Two or more consonants fused into one glyph, without intervening vowels.
 |-------|-------|-------------|---------|------|---------|
 | `k_ssa-deva` | kṣa | k· + ṣa |  | shaped | क्ष |
 | `j_nya-deva` | jña | j· + ña |  | shaped | ज्ञ |
-| `k_ta-deva.SAN` | kta | k· + ta | regional style (Sanskrit) | shaped | क्त |
+| `k_ta-deva.SAN` | kta | k· + ta |  | shaped | क्त |
 | `ng_ya-deva` | ṅya | ṅ· + ya |  | shaped | ङ्य |
 | `ng_ka-deva` | ṅka | ṅ· + ka |  | shaped | ङ्क |
 | `ng_kha-deva` | ṅkha | ṅ· + kha |  | shaped | ङ्ख |
@@ -281,7 +281,7 @@ Two or more consonants fused into one glyph, without intervening vowels.
 | `d_bha-deva.alt` | dbha | d· + bha | shape: contextual alternate | shaped | द्भु॒ |
 | `k_ss-deva` | kṣ | k· + ṣ· |  | shaped | क्ष्क |
 | `j_ny-deva` | jñ | j· + ñ· |  | shaped | ज्ञ्क |
-| `k_t-deva.SAN` | kt | k· + t· | regional style (Sanskrit) | shaped | क्त्क |
+| `k_t-deva.SAN` | kt | k· + t· |  | shaped | क्त्क |
 | `t_t-deva` | tt | t· + t· |  | shaped | त्त्क |
 | `d_y-deva` | dy | d· + y· |  | unreachable |  |
 | `sh_c-deva` | śc | ś· + c· |  | shaped | श्च्क |
@@ -418,7 +418,7 @@ Two or more consonants fused into one glyph, without intervening vowels.
 | `h_m_ya-deva` | hmya | h· + m· + ya |  | shaped | ह्म्य |
 | `k_ss_ra-deva` | kṣra | k· + ṣ· + rakār |  | shaped | क्ष्र |
 | `j_ny_ra-deva` | jñra | j· + ñ· + rakār |  | shaped | ज्ञ्र |
-| `k_t_ra-deva.SAN` | ktra | k· + t· + rakār | regional style (Sanskrit) | shaped | क्त्र |
+| `k_t_ra-deva.SAN` | ktra | k· + t· + rakār |  | shaped | क्त्र |
 | `dd_r_ya-deva` | ḍrya | ḍ· + rakār + ya |  | shaped | ड्र्य |
 | `k_ss_r-deva` | kṣr | k· + ṣ· + rakār |  | shaped | क्ष्र्क |
 | `j_ny_r-deva` | jñr | j· + ñ· + rakār |  | shaped | ज्ञ्र्क |
@@ -687,7 +687,7 @@ Two or more marks that occur together over or under a consonant, drawn as one gl
 | `rakar_rrVocalicMatra_UI-deva` |  | rakār + r̥̄-sign | UI: compact form for tight line spacing | shaped | ङ्रॄ॒ |
 | `rakar_lVocalicMatra_UI-deva` |  | rakār + l̥-sign | UI: compact form for tight line spacing | shaped | ङ्रॢ॒ |
 | `rakar_llVocalicMatra_UI-deva` |  | rakār + l̥̄-sign | UI: compact form for tight line spacing | shaped | ङ्रॣ॒ |
-| `iMatra_anusvara-deva.01` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #1 | shaped | रिं |
+| `iMatra_anusvara-deva.01` |  | i-sign + anusvāra |  | shaped | रिं |
 | `iMatra_anusvara-deva.02` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #2 | shaped | टिं |
 | `iMatra_anusvara-deva.03` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #3 | shaped | ङिं |
 | `iMatra_anusvara-deva.04` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #4 | shaped | किं |
@@ -702,7 +702,7 @@ Two or more marks that occur together over or under a consonant, drawn as one gl
 | `iMatra_anusvara-deva.13` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #13 | shaped | क्टिं |
 | `iMatra_anusvara-deva.14` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #14 | shaped | क्किं |
 | `iMatra_anusvara-deva.15` |  | i-sign + anusvāra | length: matches the width of the following consonant(s) #15 | shaped | क्खिं |
-| `iMatra_candraBindu-deva.01` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #1 | shaped | रिँ |
+| `iMatra_candraBindu-deva.01` |  | i-sign + candrabindu |  | shaped | रिँ |
 | `iMatra_candraBindu-deva.02` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #2 | shaped | टिँ |
 | `iMatra_candraBindu-deva.03` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #3 | shaped | ङिँ |
 | `iMatra_candraBindu-deva.04` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #4 | shaped | किँ |
@@ -717,7 +717,7 @@ Two or more marks that occur together over or under a consonant, drawn as one gl
 | `iMatra_candraBindu-deva.13` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #13 | shaped | क्टिँ |
 | `iMatra_candraBindu-deva.14` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #14 | shaped | क्किँ |
 | `iMatra_candraBindu-deva.15` |  | i-sign + candrabindu | length: matches the width of the following consonant(s) #15 | shaped | क्खिँ |
-| `iMatra_reph-deva.01` |  | i-sign + reph | length: matches the width of the following consonant(s) #1 | shaped | र्रि |
+| `iMatra_reph-deva.01` |  | i-sign + reph |  | shaped | र्रि |
 | `iMatra_reph-deva.02` |  | i-sign + reph | length: matches the width of the following consonant(s) #2 | shaped | र्टि |
 | `iMatra_reph-deva.03` |  | i-sign + reph | length: matches the width of the following consonant(s) #3 | shaped | र्ङि |
 | `iMatra_reph-deva.04` |  | i-sign + reph | length: matches the width of the following consonant(s) #4 | shaped | र्कि |
@@ -732,7 +732,7 @@ Two or more marks that occur together over or under a consonant, drawn as one gl
 | `iMatra_reph-deva.13` |  | i-sign + reph | length: matches the width of the following consonant(s) #13 | shaped | र्क्टि |
 | `iMatra_reph-deva.14` |  | i-sign + reph | length: matches the width of the following consonant(s) #14 | shaped | र्क्कि |
 | `iMatra_reph-deva.15` |  | i-sign + reph | length: matches the width of the following consonant(s) #15 | shaped | र्क्खि |
-| `iMatra_reph_anusvara-deva.01` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #1 | shaped | र्रिं |
+| `iMatra_reph_anusvara-deva.01` |  | i-sign + reph + anusvāra |  | shaped | र्रिं |
 | `iMatra_reph_anusvara-deva.02` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #2 | shaped | र्टिं |
 | `iMatra_reph_anusvara-deva.03` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #3 | shaped | र्ङिं |
 | `iMatra_reph_anusvara-deva.04` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #4 | shaped | र्किं |
@@ -747,7 +747,7 @@ Two or more marks that occur together over or under a consonant, drawn as one gl
 | `iMatra_reph_anusvara-deva.13` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #13 | shaped | र्क्टिं |
 | `iMatra_reph_anusvara-deva.14` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #14 | shaped | र्क्किं |
 | `iMatra_reph_anusvara-deva.15` |  | i-sign + reph + anusvāra | length: matches the width of the following consonant(s) #15 | shaped | र्क्खिं |
-| `iMatra_reph_candraBindu-deva.01` |  | i-sign + reph + candrabindu | length: matches the width of the following consonant(s) #1 | shaped | र्रिँ |
+| `iMatra_reph_candraBindu-deva.01` |  | i-sign + reph + candrabindu |  | shaped | र्रिँ |
 | `iMatra_reph_candraBindu-deva.02` |  | i-sign + reph + candrabindu | length: matches the width of the following consonant(s) #2 | shaped | र्टिँ |
 | `iMatra_reph_candraBindu-deva.03` |  | i-sign + reph + candrabindu | length: matches the width of the following consonant(s) #3 | shaped | र्ङिँ |
 | `iMatra_reph_candraBindu-deva.04` |  | i-sign + reph + candrabindu | length: matches the width of the following consonant(s) #4 | shaped | र्किँ |

@@ -8,10 +8,10 @@ The last section compares it with Noto Serif Devanagari.
 
 ## Size of the inventory
 
-- 845 glyphs, of which **222 are variants** of another glyph (same content,
-  different shape). That leaves **623 distinct graphemic units**.
-- Of the 623: 184 conjuncts, 112 consonant letters (full and half), 82 Vedic
-  and annotation marks, 65 punctuation and symbols, 65 fused mark clusters,
+- 845 glyphs, of which **214 are variants** of another glyph (same content,
+  different shape). That leaves **631 distinct graphemic units**.
+- Of the 631: 187 conjuncts, 112 consonant letters (full and half), 82 Vedic
+  and annotation marks, 70 fused mark clusters, 65 punctuation and symbols,
   30 numerals, 26 vowel letters, 25 vowel signs, 16 consonant–vowel-sign
   ligatures, 5 modifiers, 3 ra-forms, 10 technical.
 
@@ -78,8 +78,8 @@ dimension in the glyph inventory, whatever the encoding does with them.
 
 ## Sans vs. Serif
 
-Noto Serif Devanagari (`main`, version string 2.006) has 997 glyphs, 301 of
-them variants, which leaves 696 distinct units. 187 of its glyphs are
+Noto Serif Devanagari (`main`, version string 2.006) has 997 glyphs, 291 of
+them variants, which leaves 706 distinct units. 187 of its glyphs are
 orphans: nothing in the font produces them.
 
 - **The two fonts agree on almost every reachable unit.** 775 glyph names are
@@ -110,9 +110,10 @@ orphans: nothing in the font produces them.
   None of these is reachable. They are the remains of earlier encodings and
   earlier shaping models.
 - **Variants:**
-  - Both fonts have exactly 108 length variants: sixteen i-sign lengths
-    times the same reph and bindu combinations. The i-sign system is
-    identical in the two designs.
+  - Both fonts have exactly 103 length variants. The plain i-sign comes in
+    sixteen lengths, and each of its five combinations with reph and the
+    bindus in fifteen; the ī-sign and its combinations come in four. The
+    i-sign system is identical in the two designs.
   - Serif has 103 position variants against 31 in Sans. 61 of Serif's are
     unreachable, so it has 42 working position variants.
   - Sans has 30 `.UI` variants that Serif lacks.

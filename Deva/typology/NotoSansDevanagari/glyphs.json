@@ -9309,8 +9309,8 @@
   "form": "full",
   "value": "kta",
   "composition": "k· + ta",
-  "variant": "regional style (Sanskrit)",
-  "variant_of": "k_ta-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "cons",
@@ -9334,8 +9334,8 @@
   "form": "half",
   "value": "kt",
   "composition": "k· + t·",
-  "variant": "regional style (Sanskrit)",
-  "variant_of": "k_t-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "cons",
@@ -9359,8 +9359,8 @@
   "form": "full",
   "value": "ktra",
   "composition": "k· + t· + rakār",
-  "variant": "regional style (Sanskrit)",
-  "variant_of": "k_t_ra-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "cons",
@@ -12784,8 +12784,8 @@
   "form": "mark",
   "value": "",
   "composition": "i-sign + anusvāra",
-  "variant": "length: matches the width of the following consonant(s) #1",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "vsign",
@@ -12810,7 +12810,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #2",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12835,7 +12835,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #3",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12860,7 +12860,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #4",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12885,7 +12885,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #5",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12910,7 +12910,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #6",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12935,7 +12935,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #7",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12960,7 +12960,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #8",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -12985,7 +12985,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #9",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13010,7 +13010,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #10",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13035,7 +13035,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #11",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13060,7 +13060,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #12",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13085,7 +13085,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #13",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13110,7 +13110,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #14",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13135,7 +13135,7 @@
   "value": "",
   "composition": "i-sign + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #15",
-  "variant_of": "iMatra_anusvara-deva",
+  "variant_of": "iMatra_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13159,8 +13159,8 @@
   "form": "mark",
   "value": "",
   "composition": "i-sign + candrabindu",
-  "variant": "length: matches the width of the following consonant(s) #1",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "vsign",
@@ -13185,7 +13185,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #2",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13210,7 +13210,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #3",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13235,7 +13235,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #4",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13260,7 +13260,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #5",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13285,7 +13285,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #6",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13310,7 +13310,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #7",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13335,7 +13335,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #8",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13360,7 +13360,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #9",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13385,7 +13385,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #10",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13410,7 +13410,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #11",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13435,7 +13435,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #12",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13460,7 +13460,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #13",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13485,7 +13485,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #14",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13510,7 +13510,7 @@
   "value": "",
   "composition": "i-sign + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #15",
-  "variant_of": "iMatra_candraBindu-deva",
+  "variant_of": "iMatra_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -13534,8 +13534,8 @@
   "form": "mark",
   "value": "",
   "composition": "i-sign + reph",
-  "variant": "length: matches the width of the following consonant(s) #1",
-  "variant_of": "iMatra_reph-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "vsign",
@@ -13560,7 +13560,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #2",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13585,7 +13585,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #3",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13610,7 +13610,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #4",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13635,7 +13635,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #5",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13660,7 +13660,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #6",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13685,7 +13685,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #7",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13710,7 +13710,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #8",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13735,7 +13735,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #9",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13760,7 +13760,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #10",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13785,7 +13785,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #11",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13810,7 +13810,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #12",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13835,7 +13835,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #13",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13860,7 +13860,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #14",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13885,7 +13885,7 @@
   "value": "",
   "composition": "i-sign + reph",
   "variant": "length: matches the width of the following consonant(s) #15",
-  "variant_of": "iMatra_reph-deva",
+  "variant_of": "iMatra_reph-deva.01",
   "parts": [
    [
     "vsign",
@@ -13909,8 +13909,8 @@
   "form": "mark",
   "value": "",
   "composition": "i-sign + reph + anusvāra",
-  "variant": "length: matches the width of the following consonant(s) #1",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "vsign",
@@ -13939,7 +13939,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #2",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13968,7 +13968,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #3",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -13997,7 +13997,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #4",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14026,7 +14026,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #5",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14055,7 +14055,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #6",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14084,7 +14084,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #7",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14113,7 +14113,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #8",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14142,7 +14142,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #9",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14171,7 +14171,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #10",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14200,7 +14200,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #11",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14229,7 +14229,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #12",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14258,7 +14258,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #13",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14287,7 +14287,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #14",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14316,7 +14316,7 @@
   "value": "",
   "composition": "i-sign + reph + anusvāra",
   "variant": "length: matches the width of the following consonant(s) #15",
-  "variant_of": "iMatra_reph_anusvara-deva",
+  "variant_of": "iMatra_reph_anusvara-deva.01",
   "parts": [
    [
     "vsign",
@@ -14344,8 +14344,8 @@
   "form": "mark",
   "value": "",
   "composition": "i-sign + reph + candrabindu",
-  "variant": "length: matches the width of the following consonant(s) #1",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant": "",
+  "variant_of": "",
   "parts": [
    [
     "vsign",
@@ -14374,7 +14374,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #2",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14403,7 +14403,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #3",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14432,7 +14432,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #4",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14461,7 +14461,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #5",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14490,7 +14490,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #6",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14519,7 +14519,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #7",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14548,7 +14548,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #8",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14577,7 +14577,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #9",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14606,7 +14606,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #10",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14635,7 +14635,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #11",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14664,7 +14664,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #12",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14693,7 +14693,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #13",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14722,7 +14722,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #14",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",
@@ -14751,7 +14751,7 @@
   "value": "",
   "composition": "i-sign + reph + candrabindu",
   "variant": "length: matches the width of the following consonant(s) #15",
-  "variant_of": "iMatra_reph_candraBindu-deva",
+  "variant_of": "iMatra_reph_candraBindu-deva.01",
   "parts": [
    [
     "vsign",

@@ -174,7 +174,7 @@ gid	name	type	subtype	form	value	composition	variant	variant_of	kind	witness	adv
 92	k_ssa-deva	conjunct	2 consonants, full form	full	kṣa	k· + ṣa			shaped	क्ष	695
 93	k_ssa-deva.short	conjunct	2 consonants, full form	full	kṣa	k· + ṣa	shape: contextual alternate	k_ssa-deva	shaped	क्षु	695
 94	j_nya-deva	conjunct	2 consonants, full form	full	jña	j· + ña			shaped	ज्ञ	591
-421	k_ta-deva.SAN	conjunct	2 consonants, full form	full	kta	k· + ta	regional style (Sanskrit)	k_ta-deva	shaped	क्त	780
+421	k_ta-deva.SAN	conjunct	2 consonants, full form	full	kta	k· + ta			shaped	क्त	780
 424	ng_ya-deva	conjunct	2 consonants, full form	full	ṅya	ṅ· + ya			shaped	ङ्य	1157
 425	ng_ka-deva	conjunct	2 consonants, full form	full	ṅka	ṅ· + ka			shaped	ङ्क	553
 426	ng_kha-deva	conjunct	2 consonants, full form	full	ṅkha	ṅ· + kha			shaped	ङ्ख	553
@@ -230,7 +230,7 @@ gid	name	type	subtype	form	value	composition	variant	variant_of	kind	witness	adv
 497	marwaridd_dda-deva	conjunct	2 consonants, full form	full	ḍ̈ḍ̈a	ḍ̈· + ḍ̈a			shaped	ॸ्ॸ	703
 263	k_ss-deva	conjunct	2 consonants, half form	half	kṣ	k· + ṣ·			shaped	क्ष्क	523
 264	j_ny-deva	conjunct	2 consonants, half form	half	jñ	j· + ñ·			shaped	ज्ञ्क	441
-422	k_t-deva.SAN	conjunct	2 consonants, half form	half	kt	k· + t·	regional style (Sanskrit)	k_t-deva	shaped	क्त्क	688
+422	k_t-deva.SAN	conjunct	2 consonants, half form	half	kt	k· + t·			shaped	क्त्क	688
 447	t_t-deva	conjunct	2 consonants, half form	half	tt	t· + t·			shaped	त्त्क	455
 458	d_y-deva	conjunct	2 consonants, half form	half	dy	d· + y·			unreachable		439
 467	sh_c-deva	conjunct	2 consonants, half form	half	śc	ś· + c·			shaped	श्च्क	566
@@ -398,11 +398,11 @@ gid	name	type	subtype	form	value	composition	variant	variant_of	kind	witness	adv
 473	ss_tt_ya-deva	conjunct	3 consonants, full form	full	ṣṭya	ṣ· + ṭ· + ya			shaped	ष्ट्य	1038
 475	ss_tth_ya-deva	conjunct	3 consonants, full form	full	ṣṭhya	ṣ· + ṭh· + ya			shaped	ष्ठ्य	1078
 483	h_m_ya-deva	conjunct	3 consonants, full form	full	hmya	h· + m· + ya			shaped	ह्म्य	1050
-892	k_t_ya-deva.SAN	conjunct	3 consonants, full form	full	ktya	k· + t· + ya	regional style (Sanskrit)	k_t_ya-deva	unreachable		1162
-893	k_t_va-deva.SAN	conjunct	3 consonants, full form	full	ktva	k· + t· + va	regional style (Sanskrit)	k_t_va-deva	unreachable		1108
+892	k_t_ya-deva.SAN	conjunct	3 consonants, full form	full	ktya	k· + t· + ya			unreachable		1162
+893	k_t_va-deva.SAN	conjunct	3 consonants, full form	full	ktva	k· + t· + va			unreachable		1108
 328	k_ss_ra-deva	conjunct	3 consonants, with rakār, full form	full	kṣra	k· + ṣ· + rakār			shaped	क्ष्र	755
 329	j_ny_ra-deva	conjunct	3 consonants, with rakār, full form	full	jñra	j· + ñ· + rakār			shaped	ज्ञ्र	620
-423	k_t_ra-deva.SAN	conjunct	3 consonants, with rakār, full form	full	ktra	k· + t· + rakār	regional style (Sanskrit)	k_t_ra-deva	shaped	क्त्र	780
+423	k_t_ra-deva.SAN	conjunct	3 consonants, with rakār, full form	full	ktra	k· + t· + rakār			shaped	क्त्र	780
 443	dd_r_ya-deva	conjunct	3 consonants, with rakār, full form	full	ḍrya	ḍ· + rakār + ya			shaped	ड्र्य	1051
 390	k_ss_r-deva	conjunct	3 consonants, with rakār, half form	half	kṣr	k· + ṣ· + rakār			shaped	क्ष्र्क	600
 391	j_ny_r-deva	conjunct	3 consonants, with rakār, half form	half	jñr	j· + ñ· + rakār			shaped	ज्ञ्र्क	464
@@ -569,81 +569,81 @@ gid	name	type	subtype	form	value	composition	variant	variant_of	kind	witness	adv
 905	rakar_nukta-deva	mark-cluster	below the consonant	mark		rakār + nukta			unreachable		0
 910	nukta_uMatra-deva.01	mark-cluster	below the consonant	mark		nukta + u-sign	numbered alternate #1	nukta_uMatra-deva	unreachable		0
 911	nukta_uuMatra-deva.01	mark-cluster	below the consonant	mark		nukta + ū-sign	numbered alternate #1	nukta_uuMatra-deva	unreachable		0
-570	iMatra_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #1	iMatra_anusvara-deva	shaped	रिं	246
-571	iMatra_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_anusvara-deva	shaped	ठिं	246
-572	iMatra_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_anusvara-deva	shaped	ङिं	246
-573	iMatra_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_anusvara-deva	shaped	किं	246
-574	iMatra_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_anusvara-deva	shaped	गिं	246
-575	iMatra_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_anusvara-deva	shaped	घिं	246
-576	iMatra_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_anusvara-deva	shaped	चिं	246
-577	iMatra_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_anusvara-deva	shaped	ळिं	246
-578	iMatra_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_anusvara-deva	shaped	जिं	246
-579	iMatra_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_anusvara-deva	shaped	झिं	246
-580	iMatra_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_anusvara-deva	shaped	खिं	246
-581	iMatra_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_anusvara-deva	shaped	ग्गिं	246
-582	iMatra_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_anusvara-deva	shaped	ख्ठिं	246
-583	iMatra_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_anusvara-deva	shaped	क्ङिं	246
-584	iMatra_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_anusvara-deva	shaped	क्किं	246
-585	iMatra_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #1	iMatra_candraBindu-deva	shaped	रिँ	246
-586	iMatra_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_candraBindu-deva	shaped	ठिँ	246
-587	iMatra_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_candraBindu-deva	shaped	ङिँ	246
-588	iMatra_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_candraBindu-deva	shaped	किँ	246
-589	iMatra_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_candraBindu-deva	shaped	गिँ	246
-590	iMatra_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_candraBindu-deva	shaped	घिँ	246
-591	iMatra_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_candraBindu-deva	shaped	चिँ	246
-592	iMatra_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_candraBindu-deva	shaped	ळिँ	246
-593	iMatra_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_candraBindu-deva	shaped	जिँ	246
-594	iMatra_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_candraBindu-deva	shaped	झिँ	246
-595	iMatra_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_candraBindu-deva	shaped	खिँ	246
-596	iMatra_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_candraBindu-deva	shaped	ग्गिँ	246
-597	iMatra_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_candraBindu-deva	shaped	ख्ठिँ	246
-598	iMatra_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_candraBindu-deva	shaped	क्ङिँ	246
-599	iMatra_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_candraBindu-deva	shaped	क्किँ	246
-600	iMatra_reph-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #1	iMatra_reph-deva	shaped	र्रि	246
-601	iMatra_reph-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #2	iMatra_reph-deva	shaped	र्ठि	246
-602	iMatra_reph-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #3	iMatra_reph-deva	shaped	र्ङि	246
-603	iMatra_reph-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #4	iMatra_reph-deva	shaped	र्कि	246
-604	iMatra_reph-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #5	iMatra_reph-deva	shaped	र्गि	246
-605	iMatra_reph-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #6	iMatra_reph-deva	shaped	र्घि	246
-606	iMatra_reph-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #7	iMatra_reph-deva	shaped	र्चि	246
-607	iMatra_reph-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #8	iMatra_reph-deva	shaped	र्ळि	246
-608	iMatra_reph-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #9	iMatra_reph-deva	shaped	र्जि	246
-609	iMatra_reph-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #10	iMatra_reph-deva	shaped	र्झि	246
-610	iMatra_reph-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #11	iMatra_reph-deva	shaped	र्खि	246
-611	iMatra_reph-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #12	iMatra_reph-deva	shaped	र्ग्गि	246
-612	iMatra_reph-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #13	iMatra_reph-deva	shaped	र्ख्ठि	246
-613	iMatra_reph-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #14	iMatra_reph-deva	shaped	र्क्ङि	246
-614	iMatra_reph-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #15	iMatra_reph-deva	shaped	र्क्कि	246
-615	iMatra_reph_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #1	iMatra_reph_anusvara-deva	shaped	र्रिं	246
-616	iMatra_reph_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_reph_anusvara-deva	shaped	र्ठिं	246
-617	iMatra_reph_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_reph_anusvara-deva	shaped	र्ङिं	246
-618	iMatra_reph_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_reph_anusvara-deva	shaped	र्किं	246
-619	iMatra_reph_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_reph_anusvara-deva	shaped	र्गिं	246
-620	iMatra_reph_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_reph_anusvara-deva	shaped	र्घिं	246
-621	iMatra_reph_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_reph_anusvara-deva	shaped	र्चिं	246
-622	iMatra_reph_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_reph_anusvara-deva	shaped	र्ळिं	246
-623	iMatra_reph_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_reph_anusvara-deva	shaped	र्जिं	246
-624	iMatra_reph_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_reph_anusvara-deva	shaped	र्झिं	246
-625	iMatra_reph_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_reph_anusvara-deva	shaped	र्खिं	246
-626	iMatra_reph_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_reph_anusvara-deva	shaped	र्ग्गिं	246
-627	iMatra_reph_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_reph_anusvara-deva	shaped	र्ख्ठिं	246
-628	iMatra_reph_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_reph_anusvara-deva	shaped	र्क्ङिं	246
-629	iMatra_reph_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_reph_anusvara-deva	shaped	र्क्किं	246
-630	iMatra_reph_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #1	iMatra_reph_candraBindu-deva	shaped	र्रिँ	246
-631	iMatra_reph_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_reph_candraBindu-deva	shaped	र्ठिँ	246
-632	iMatra_reph_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_reph_candraBindu-deva	shaped	र्ङिँ	246
-633	iMatra_reph_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_reph_candraBindu-deva	shaped	र्किँ	246
-634	iMatra_reph_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_reph_candraBindu-deva	shaped	र्गिँ	246
-635	iMatra_reph_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_reph_candraBindu-deva	shaped	र्घिँ	246
-636	iMatra_reph_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_reph_candraBindu-deva	shaped	र्चिँ	246
-637	iMatra_reph_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_reph_candraBindu-deva	shaped	र्ळिँ	246
-638	iMatra_reph_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_reph_candraBindu-deva	shaped	र्जिँ	246
-639	iMatra_reph_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_reph_candraBindu-deva	shaped	र्झिँ	246
-640	iMatra_reph_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_reph_candraBindu-deva	shaped	र्खिँ	246
-641	iMatra_reph_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_reph_candraBindu-deva	shaped	र्ग्गिँ	246
-642	iMatra_reph_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_reph_candraBindu-deva	shaped	र्ख्ठिँ	246
-643	iMatra_reph_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_reph_candraBindu-deva	shaped	र्क्ङिँ	246
-644	iMatra_reph_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_reph_candraBindu-deva	shaped	र्क्किँ	246
+570	iMatra_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra			shaped	रिं	246
+571	iMatra_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_anusvara-deva.01	shaped	ठिं	246
+572	iMatra_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_anusvara-deva.01	shaped	ङिं	246
+573	iMatra_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_anusvara-deva.01	shaped	किं	246
+574	iMatra_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_anusvara-deva.01	shaped	गिं	246
+575	iMatra_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_anusvara-deva.01	shaped	घिं	246
+576	iMatra_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_anusvara-deva.01	shaped	चिं	246
+577	iMatra_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_anusvara-deva.01	shaped	ळिं	246
+578	iMatra_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_anusvara-deva.01	shaped	जिं	246
+579	iMatra_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_anusvara-deva.01	shaped	झिं	246
+580	iMatra_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_anusvara-deva.01	shaped	खिं	246
+581	iMatra_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_anusvara-deva.01	shaped	ग्गिं	246
+582	iMatra_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_anusvara-deva.01	shaped	ख्ठिं	246
+583	iMatra_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_anusvara-deva.01	shaped	क्ङिं	246
+584	iMatra_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_anusvara-deva.01	shaped	क्किं	246
+585	iMatra_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu			shaped	रिँ	246
+586	iMatra_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_candraBindu-deva.01	shaped	ठिँ	246
+587	iMatra_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_candraBindu-deva.01	shaped	ङिँ	246
+588	iMatra_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_candraBindu-deva.01	shaped	किँ	246
+589	iMatra_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_candraBindu-deva.01	shaped	गिँ	246
+590	iMatra_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_candraBindu-deva.01	shaped	घिँ	246
+591	iMatra_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_candraBindu-deva.01	shaped	चिँ	246
+592	iMatra_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_candraBindu-deva.01	shaped	ळिँ	246
+593	iMatra_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_candraBindu-deva.01	shaped	जिँ	246
+594	iMatra_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_candraBindu-deva.01	shaped	झिँ	246
+595	iMatra_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_candraBindu-deva.01	shaped	खिँ	246
+596	iMatra_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_candraBindu-deva.01	shaped	ग्गिँ	246
+597	iMatra_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_candraBindu-deva.01	shaped	ख्ठिँ	246
+598	iMatra_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_candraBindu-deva.01	shaped	क्ङिँ	246
+599	iMatra_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_candraBindu-deva.01	shaped	क्किँ	246
+600	iMatra_reph-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph			shaped	र्रि	246
+601	iMatra_reph-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #2	iMatra_reph-deva.01	shaped	र्ठि	246
+602	iMatra_reph-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #3	iMatra_reph-deva.01	shaped	र्ङि	246
+603	iMatra_reph-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #4	iMatra_reph-deva.01	shaped	र्कि	246
+604	iMatra_reph-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #5	iMatra_reph-deva.01	shaped	र्गि	246
+605	iMatra_reph-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #6	iMatra_reph-deva.01	shaped	र्घि	246
+606	iMatra_reph-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #7	iMatra_reph-deva.01	shaped	र्चि	246
+607	iMatra_reph-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #8	iMatra_reph-deva.01	shaped	र्ळि	246
+608	iMatra_reph-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #9	iMatra_reph-deva.01	shaped	र्जि	246
+609	iMatra_reph-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #10	iMatra_reph-deva.01	shaped	र्झि	246
+610	iMatra_reph-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #11	iMatra_reph-deva.01	shaped	र्खि	246
+611	iMatra_reph-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #12	iMatra_reph-deva.01	shaped	र्ग्गि	246
+612	iMatra_reph-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #13	iMatra_reph-deva.01	shaped	र्ख्ठि	246
+613	iMatra_reph-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #14	iMatra_reph-deva.01	shaped	र्क्ङि	246
+614	iMatra_reph-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph	length: matches the width of the following consonant(s) #15	iMatra_reph-deva.01	shaped	र्क्कि	246
+615	iMatra_reph_anusvara-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra			shaped	र्रिं	246
+616	iMatra_reph_anusvara-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #2	iMatra_reph_anusvara-deva.01	shaped	र्ठिं	246
+617	iMatra_reph_anusvara-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #3	iMatra_reph_anusvara-deva.01	shaped	र्ङिं	246
+618	iMatra_reph_anusvara-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #4	iMatra_reph_anusvara-deva.01	shaped	र्किं	246
+619	iMatra_reph_anusvara-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #5	iMatra_reph_anusvara-deva.01	shaped	र्गिं	246
+620	iMatra_reph_anusvara-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #6	iMatra_reph_anusvara-deva.01	shaped	र्घिं	246
+621	iMatra_reph_anusvara-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #7	iMatra_reph_anusvara-deva.01	shaped	र्चिं	246
+622	iMatra_reph_anusvara-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #8	iMatra_reph_anusvara-deva.01	shaped	र्ळिं	246
+623	iMatra_reph_anusvara-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #9	iMatra_reph_anusvara-deva.01	shaped	र्जिं	246
+624	iMatra_reph_anusvara-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #10	iMatra_reph_anusvara-deva.01	shaped	र्झिं	246
+625	iMatra_reph_anusvara-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #11	iMatra_reph_anusvara-deva.01	shaped	र्खिं	246
+626	iMatra_reph_anusvara-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #12	iMatra_reph_anusvara-deva.01	shaped	र्ग्गिं	246
+627	iMatra_reph_anusvara-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #13	iMatra_reph_anusvara-deva.01	shaped	र्ख्ठिं	246
+628	iMatra_reph_anusvara-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #14	iMatra_reph_anusvara-deva.01	shaped	र्क्ङिं	246
+629	iMatra_reph_anusvara-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + anusvāra	length: matches the width of the following consonant(s) #15	iMatra_reph_anusvara-deva.01	shaped	र्क्किं	246
+630	iMatra_reph_candraBindu-deva.01	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu			shaped	र्रिँ	246
+631	iMatra_reph_candraBindu-deva.02	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #2	iMatra_reph_candraBindu-deva.01	shaped	र्ठिँ	246
+632	iMatra_reph_candraBindu-deva.03	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #3	iMatra_reph_candraBindu-deva.01	shaped	र्ङिँ	246
+633	iMatra_reph_candraBindu-deva.04	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #4	iMatra_reph_candraBindu-deva.01	shaped	र्किँ	246
+634	iMatra_reph_candraBindu-deva.05	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #5	iMatra_reph_candraBindu-deva.01	shaped	र्गिँ	246
+635	iMatra_reph_candraBindu-deva.06	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #6	iMatra_reph_candraBindu-deva.01	shaped	र्घिँ	246
+636	iMatra_reph_candraBindu-deva.07	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #7	iMatra_reph_candraBindu-deva.01	shaped	र्चिँ	246
+637	iMatra_reph_candraBindu-deva.08	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #8	iMatra_reph_candraBindu-deva.01	shaped	र्ळिँ	246
+638	iMatra_reph_candraBindu-deva.09	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #9	iMatra_reph_candraBindu-deva.01	shaped	र्जिँ	246
+639	iMatra_reph_candraBindu-deva.10	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #10	iMatra_reph_candraBindu-deva.01	shaped	र्झिँ	246
+640	iMatra_reph_candraBindu-deva.11	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #11	iMatra_reph_candraBindu-deva.01	shaped	र्खिँ	246
+641	iMatra_reph_candraBindu-deva.12	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #12	iMatra_reph_candraBindu-deva.01	shaped	र्ग्गिँ	246
+642	iMatra_reph_candraBindu-deva.13	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #13	iMatra_reph_candraBindu-deva.01	shaped	र्ख्ठिँ	246
+643	iMatra_reph_candraBindu-deva.14	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #14	iMatra_reph_candraBindu-deva.01	shaped	र्क्ङिँ	246
+644	iMatra_reph_candraBindu-deva.15	mark-cluster	left vowel sign + marks above	mark		i-sign + reph + candrabindu	length: matches the width of the following consonant(s) #15	iMatra_reph_candraBindu-deva.01	shaped	र्क्किँ	246
 648	iiMatra_anusvara-deva	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra			shaped	खीं	246
 649	iiMatra_anusvara-deva.01	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra	length: matches the width of the following consonant(s) #1	iiMatra_anusvara-deva	shaped	छीं	246
 650	iiMatra_anusvara-deva.02	mark-cluster	right vowel sign + marks above	mark		ī-sign + anusvāra	length: matches the width of the following consonant(s) #2	iiMatra_anusvara-deva	shaped	ङीं	246

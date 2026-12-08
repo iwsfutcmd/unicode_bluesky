@@ -489,6 +489,25 @@ def main(argv=None) -> None:
                 " (private-use code point only)" if gi["codepoints"] else "")
         glyphs.append(g)
 
+    # a glyph that only a language system produces, from the very text that
+    # produces another glyph by default (ल्र: la + rakār, but half la + ra under
+    # MAR), is that language's style of the same unit, whatever its parts say
+    default_of: dict[str, str] = {}
+    for g in glyphs:
+        cfgs = by_name[g.name].get("witness_configs") or []
+        if g.witness and not g.variant and "default" in cfgs:
+            default_of.setdefault(g.witness, g.name)
+    n_lang = 0
+    for g in glyphs:
+        cfgs = by_name[g.name].get("witness_configs") or []
+        base = default_of.get(g.witness)
+        if (not g.variant and base and base != g.name and cfgs
+                and all(c.startswith("lang=") for c in cfgs)):
+            langs = ", ".join(c[5:] for c in cfgs)
+            g.variant, g.variant_of = f"regional style ({langs})", base
+            n_lang += 1
+    print(f"language-only glyphs made regional variants: {n_lang}", file=sys.stderr)
+
     # two non-variant glyphs for the same unit: the later one is an alternate
     def unit(g):
         return (g.type, g.form, g.value, tuple(

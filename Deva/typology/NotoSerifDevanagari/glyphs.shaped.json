@@ -5768,7 +5768,7 @@
   "form": "half",
   "value": "jh",
   "composition": "jh·",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (NEP)",
   "variant_of": "jh-deva",
   "parts": [
    [
@@ -6548,7 +6548,7 @@
   "form": "half",
   "value": "j̦h",
   "composition": "j̦h·",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (NEP)",
   "variant_of": "jh_nukta-deva",
   "parts": [
    [
@@ -7272,8 +7272,8 @@
   "form": "full",
   "value": "jhra",
   "composition": "jh· + ra",
-  "variant": "",
-  "variant_of": "",
+  "variant": "regional style (NEP)",
+  "variant_of": "jh_ra-deva",
   "parts": [
    [
     "half",
@@ -7498,7 +7498,7 @@
   "form": "full",
   "value": "kra",
   "composition": "ka + rakār",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (SAN)",
   "variant_of": "k_ra-deva",
   "parts": [
    [
@@ -8227,7 +8227,7 @@
   "form": "full",
   "value": "j̦hra",
   "composition": "j̦h· + ra",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (NEP)",
   "variant_of": "jh_ra_nukta-deva",
   "parts": [
    [
@@ -11673,8 +11673,8 @@
   "form": "full",
   "value": "lra",
   "composition": "l· + ra",
-  "variant": "",
-  "variant_of": "",
+  "variant": "regional style (MAR)",
+  "variant_of": "l_ra-deva",
   "parts": [
    [
     "half",
@@ -11700,7 +11700,7 @@
   "form": "full",
   "value": "l̦ra",
   "composition": "l̦· + ra",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (MAR)",
   "variant_of": "l_ra_nukta-deva",
   "parts": [
    [
@@ -11727,7 +11727,7 @@
   "form": "full",
   "value": "śla",
   "composition": "ś· + la",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (MAR)",
   "variant_of": "sh_la-deva",
   "parts": [
    [
@@ -11776,7 +11776,7 @@
   "form": "half",
   "value": "ś",
   "composition": "ś·",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (MAR)",
   "variant_of": "sh-deva",
   "parts": [
    [
@@ -11798,7 +11798,7 @@
   "form": "half",
   "value": "ș́",
   "composition": "ș́·",
-  "variant": "alternate: another glyph for the same unit",
+  "variant": "regional style (MAR)",
   "variant_of": "sh_nukta-deva",
   "parts": [
    [

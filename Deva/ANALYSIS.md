@@ -28,7 +28,7 @@ classes, and the glyphs each font produces. Values are ISO 15919.
 | 8 | Invalid text | Sequences the script never uses can be encoded; the shaper flags only some | A grammar of well-formed syllables |
 | 9 | Language tags | Ligature vs. half form, letter shapes and digits depend on a tag | Which differences are identity and which are style |
 | 10 | Font vs. script | Two fonts give a different answer for the same text | Which units are fixed by the script |
-| 11 | Conjunct repertoire | Sanskrit fonts draw up to seven times as many conjuncts, and hide some glyphs behind private-use code points | Whether conjunct shapes are units at all, or always composed |
+| 11 | Conjunct repertoire | Shobhika draws over six times as many conjuncts as Noto Sans, and hide some glyphs behind private-use code points | Whether conjunct shapes are units at all, or always composed |
 
 ## 1. One virama, three jobs
 
@@ -293,7 +293,7 @@ the design choices a single encoding leaves to fonts:
 - **They agree on most units.** 775 glyph names are reachable in both.
   Among non-variant conjuncts, only `b_dha` is Sans-only, and only
   `l_ta`, `l_ya`, `ny_ca` and `s_ma` are Serif-only.
-- **They agree on the i-sign system:** 108 length variants each, the
+- **They agree on the i-sign system:** 103 length variants each, the
   same sixteen lengths.
 - **They disagree on:**
   - which consonant pairs ligate (§1);
@@ -322,15 +322,15 @@ unit (consonants, rakār, reph, marks), not by glyph name; see
 | | Noto Sans | Noto Serif | Shobhika | Siddhanta |
 |---|--:|--:|--:|--:|
 | Devanagari glyphs | 845 | 997 | 1,995 | 1,508 |
-| Distinct units | 612 | 602 | 1,718 | 975 |
-| Conjunct units | 184 | 221 | 1,214 | 547 |
-| Ligated two-consonant pairs | 57 | 60 | 574 | 159 |
+| Distinct units | 615 | 605 | 1,718 | 975 |
+| Conjunct units | 187 | 226 | 1,214 | 547 |
+| Ligated two-consonant pairs | 59 | 62 | 574 | 159 |
 | Most consonants in one conjunct glyph | 3 | 3 | 5 | 4 |
 | Reached only by a private-use code point | 0 | 0 | 92 | 465 |
 | Units no other font has | 12 | 2 | 1,090 | 372 |
 
-- **The fonts agree on the system, not on the conjuncts.** 335 of the
-  2,300 units appear in all four fonts, but only 76 of the 1,596 conjunct
+- **The fonts agree on the system, not on the conjuncts.** 338 of the
+  2,300 units appear in all four fonts, but only 79 of the 1,596 conjunct
   units do. Every font has the same consonants, half forms, rakār, reph
   and vowel signs; which clusters become one ligature is a design choice.
 - **The same text has two structures.** Shobhika draws a conjunct such as

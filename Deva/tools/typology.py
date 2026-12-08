@@ -657,6 +657,22 @@ def main(argv=None) -> None:
         if note == "irregular spelling" and norm in real and not g.variant:
             g.variant, g.variant_of = "unused duplicate (irregular spelling)", norm
 
+    # suffixed glyphs whose base glyph doesn't exist (k_ta-deva.SAN with no
+    # k_ta-deva; iMatra_reph-deva.01–.15 with no iMatra_reph-deva): the first
+    # of them stands for the unit, the others are its variants
+    heads: dict[str, str] = {}
+    for g in glyphs:
+        base = g.variant_of
+        if base and base not in real:
+            if base not in heads:
+                heads[base] = g.name
+                g.variant = g.variant_of = ""
+            else:
+                g.variant_of = heads[base]
+    if heads:
+        print(f"suffixed glyphs standing in for a missing base: {', '.join(heads.values())}",
+              file=sys.stderr)
+
     unclassified = [g.name for g in glyphs if not g.type or g.subtype == "unclassified"]
     mismatches = [(g.name, g.check) for g in glyphs if g.check.startswith("MISMATCH")]
 
