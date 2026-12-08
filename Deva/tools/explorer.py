@@ -22,12 +22,17 @@ from fontTools.ttLib import TTFont
 
 HERE = Path(__file__).resolve().parent
 DEVA = HERE.parent
-FONTS = [  # (id, label, font file, typology dir)
-    ("sans", "Sans", DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf",
-     DEVA / "typology/NotoSansDevanagari"),
-    ("serif", "Serif", DEVA / "noto/fonts/NotoSerifDevanagari-Regular.ttf",
-     DEVA / "typology/NotoSerifDevanagari"),
+FONTS = [  # (id, label, font file, typology dir, typology by glyph name?)
+    ("sans", "Noto Sans", DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf",
+     DEVA / "typology/NotoSansDevanagari", True),
+    ("serif", "Noto Serif", DEVA / "noto/fonts/NotoSerifDevanagari-Regular.ttf",
+     DEVA / "typology/NotoSerifDevanagari", True),
+    ("shobhika", "Shobhika", DEVA / "shobhika/fonts/Shobhika-Regular.otf",
+     DEVA / "typology/Shobhika", False),
+    ("siddhanta", "Siddhanta", DEVA / "siddhanta/fonts/Siddhanta.ttf",
+     DEVA / "typology/Siddhanta", False),
 ]
+REF_SHAPED = DEVA / "typology/NotoSansDevanagari/glyphs.shaped.json"
 TEMPLATE = HERE / "explorer_template.html"
 OUT = DEVA / "explorer/index.html"
 
@@ -38,15 +43,17 @@ from typology import CONSONANTS, NUKTA_LETTER, TYPES  # noqa: E402
 
 
 def outlines(tt: TTFont) -> dict[str, dict]:
+    """SVG path and bounds of every glyph, scaled to 1000 units per em, y down."""
     gs = tt.getGlyphSet()
+    k = 1000 / tt["head"].unitsPerEm
     out = {}
     for name in tt.getGlyphOrder():
         bp = BoundsPen(gs)
         gs[name].draw(bp)
         pen = SVGPathPen(gs, ntos=lambda v: str(round(v)))
-        gs[name].draw(TransformPen(pen, (1, 0, 0, -1, 0, 0)))  # y down
+        gs[name].draw(TransformPen(pen, (k, 0, 0, -k, 0, 0)))
         out[name] = {"d": pen.getCommands(),
-                     "b": [round(v) for v in bp.bounds] if bp.bounds else None}
+                     "b": [round(v * k) for v in bp.bounds] if bp.bounds else None}
     return out
 
 
@@ -124,28 +131,118 @@ def systems(names: set[str], glyphs: list[dict]) -> dict:
             "vedic": vedic}
 
 
-def font_data(fid: str, label: str, font_path: Path, typ_dir: Path) -> dict:
+def unit_sig(x: dict) -> str:
+    """A font-independent key for what a glyph depicts (from the shaping-based typology)."""
+    if not x["parts"]:
+        return ""
+    # consonants are identified by their reading (so that an encoded nukta letter and
+    # one composed by the font match); everything else by its code point
+    ps = "+".join(f"{r}:{v if r in ('cons', 'half', 'dead', 'rakar', 'reph', 'eyelash') or cp is None else cp}"
+                  for r, v, cp in x["parts"])
+    return f"{x['type']}|{x['form']}|{x['value']}|{ps}"
+
+
+def systems_by_unit(glyphs: list[dict], shapes: dict) -> dict:
+    """The Noto Sans system grids, filled with this font's glyphs for the same units."""
+    ref = json.loads(REF_SHAPED.read_text())
+    ref_sig = {x["name"]: unit_sig(x) for x in ref}
+    ref_names = {x["name"] for x in ref}
+    sans = systems(ref_names, json.loads((DEVA / "typology/NotoSansDevanagari/glyphs.json").read_text()))
+    by_sig: dict[str, str] = {}
+    for x in glyphs:
+        if not x["variant"] and x["type"] not in ("unclassified", "technical"):
+            by_sig.setdefault(unit_sig(x), x["name"])
+    variants: dict[str, list[dict]] = {}
+    for x in glyphs:
+        if x["variant_of"]:
+            variants.setdefault(x["variant_of"], []).append(x)
+
+    def m(name):
+        return by_sig.get(ref_sig.get(name)) if name else None
+
+    def width(n):
+        b = shapes[n]["b"]
+        return b[2] - b[0] if b else 0
+
+    # consonant grid: look each cell up by its reading, so that units Noto lacks still show
+    ref_val = {x["name"]: x["value"] for x in ref}
+    by_val: dict[tuple, str] = {}
+    for x in glyphs:
+        if not x["variant"] and x["type"] in ("consonant", "conjunct"):
+            by_val.setdefault((x["type"], x["form"], x["value"]), x["name"])
+    cons = []
+    for r in sans["consonants"]:
+        full = ref_val.get(r["cells"][0], "")
+        nuk = ref_val.get(r["cells"][4]) or (full[:1] + "\u0326" + full[1:] if full else "")
+        cells = []
+        for v in (full, nuk):
+            st = v[:-1] if v.endswith("a") else v
+            cells += [by_val.get(("consonant", "full", v)), by_val.get(("consonant", "half", st)),
+                      by_val.get(("conjunct", "full", st + "ra")), by_val.get(("conjunct", "half", st + "r"))]
+        cells = [cells[0], cells[1], cells[2], cells[3], cells[4], cells[5], cells[6], cells[7]]
+        cons.append({**r, "cells": cells})
+    above = []
+    for r in sans["above"]:
+        row = []
+        for ls in r["cells"]:
+            base = m(ls[0])
+            if not base:
+                row.append([None])
+                continue
+            longer = sorted((x["name"] for x in variants.get(base, []) if x["variant"].startswith("length")),
+                            key=width)
+            row.append([base] + longer)
+        above.append({"label": r["label"], "cells": row})
+    below = [{**r, "cells": [m(c) for c in r["cells"]]} for r in sans["below"]]
+    vedic = []
+    for r in sans["vedic"]:
+        base = m(r["cells"][0])
+        pos = [x["name"] for x in variants.get(base, []) if x["variant"].startswith("position")] if base else []
+        vedic.append({"label": r["label"], "cells": ([base] + pos + [None] * 5)[:6]})
+    pairs = []
+    for x in glyphs:
+        if x["type"] != "conjunct" or x["variant"]:
+            continue
+        ps = [p for p in x["parts"] if p[0] in ("half", "cons", "dead")]
+        if len(ps) != 2 or len(x["parts"]) != 2 or ps[0][0] != "half":
+            continue
+        a, b = (p[1][:-1] if p[1].endswith("a") else p[1] for p in ps)
+        pairs.append({"a": a, "b": b, "form": "half" if ps[1][0] == "half" else "full", "g": x["name"]})
+    return {"consonants": cons, "pairs": pairs, "above": above, "below": below, "vedic": vedic}
+
+
+def font_data(fid: str, label: str, font_path: Path, typ_dir: Path, by_name: bool) -> dict:
     tt = TTFont(font_path)
     glyphs = json.loads((typ_dir / "glyphs.json").read_text())
+    shaped = glyphs if not by_name else json.loads((typ_dir / "glyphs.shaped.json").read_text())
+    sig = {x["name"]: unit_sig(x) for x in shaped if not x["variant"]}
     shapes = outlines(tt)
     names = {x["name"] for x in glyphs}
     rows = []
+    n_other = 0
     for x in glyphs:
+        if x["type"] == "other-script":  # Latin, Cyrillic …: counted, not drawn
+            n_other += 1
+            continue
         sh = shapes[x["name"]]
         rows.append({
             "i": x["gid"], "n": x["name"], "t": x["type"], "s": x["subtype"], "f": x["form"],
             "v": x["value"], "c": x["composition"], "va": x["variant"], "vo": x["variant_of"],
-            "k": x["kind"], "w": x["witness"], "a": x["advance"], "b": sh["b"], "d": sh["d"],
+            "k": x["kind"], "w": x["witness"], "a": round(x["advance"] * 1000 / tt["head"].unitsPerEm),
+            "b": sh["b"], "d": sh["d"],
+            **({"u": sig[x["name"]]} if sig.get(x["name"]) and x["type"] not in ("unclassified", "technical") else {}),
         })
     name = tt["name"].getDebugName(1)
-    version = tt["name"].getDebugName(5).replace("Version ", "").split(";")[0]
+    version = tt["name"].getDebugName(5).replace("Version ", "").split(";")[0].split(" ")[0]
     return {"id": fid, "label": label, "font": f"{name} {version}", "glyphs": rows,
-            "systems": systems(names, glyphs)}
+            "other": n_other, "byName": by_name, "total": len(glyphs),
+            "systems": systems(names, glyphs) if by_name else systems_by_unit(glyphs, shapes)}
 
 
 def main() -> None:
     data = {
         "types": [{"id": t, "title": ti, "desc": de} for t, ti, de in TYPES],
+        "order": [v[0] for v in CONSONANTS.values()],  # traditional consonant order, for the pair grid
         "fonts": [font_data(*f) for f in FONTS],
     }
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

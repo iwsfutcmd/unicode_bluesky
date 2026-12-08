@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13000 1920" width="1000" height="147" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="60" x2="1240" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M473.0 -1223.0 650.0 -1400.0 827.0 -1223.0 650.0 -1047.0Z" fill="#000"/>
+<text x="650.0" y="1590" font-size="95" text-anchor="middle" fill="#333">anusvAra</text>
+<text x="650.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">anusvāra</text>
+<rect x="1320" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="1360" x2="2540" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M1783.0 -1476.0 1960.0 -1653.0 2137.0 -1476.0 1960.0 -1300.0ZM1468.0 -1550.0 1610.0 -1408.0Q1629.0 -1364.0 1658.0 -1310.5Q1687.0 -1257.0 1730.5 -1210.0Q1774.0 -1163.0 1834.5 -1131.5Q1895.0 -1100.0 1976.0 -1100.0Q2045.0 -1100.0 2098.5 -1130.5Q2152.0 -1161.0 2191.0 -1205.0Q2230.0 -1249.0 2254.5 -1298.0Q2279.0 -1347.0 2290.0 -1384.0L2348.0 -1442.0L2490.0 -1300.0Q2483.0 -1271.0 2465.5 -1230.0Q2448.0 -1189.0 2421.0 -1144.5Q2394.0 -1100.0 2358.0 -1056.5Q2322.0 -1013.0 2276.5 -978.0Q2231.0 -943.0 2176.5 -921.5Q2122.0 -900.0 2060.0 -900.0Q1972.0 -900.0 1893.5 -930.5Q1815.0 -961.0 1747.0 -1011.0Q1679.0 -1061.0 1622.5 -1124.0Q1566.0 -1187.0 1523.0 -1253.0Q1480.0 -1319.0 1451.0 -1381.5Q1422.0 -1444.0 1410.0 -1492.0Z" fill="#000"/>
+<text x="1950.0" y="1590" font-size="95" text-anchor="middle" fill="#333">anunAsika</text>
+<text x="1950.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">candrabindu</text>
+<rect x="2620" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="2660" x2="3840" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M2937.0 -1592.0 3079.0 -1450.0Q3092.0 -1418.0 3109.0 -1382.5Q3126.0 -1347.0 3150.0 -1317.5Q3174.0 -1288.0 3206.0 -1269.0Q3238.0 -1250.0 3279.0 -1250.0Q3318.0 -1250.0 3343.5 -1264.0Q3369.0 -1278.0 3385.5 -1299.0Q3402.0 -1320.0 3410.0 -1345.0Q3418.0 -1370.0 3421.0 -1392.0L3479.0 -1450.0L3621.0 -1308.0Q3615.0 -1267.0 3595.0 -1222.0Q3575.0 -1177.0 3542.0 -1138.5Q3509.0 -1100.0 3464.0 -1075.0Q3419.0 -1050.0 3363.0 -1050.0Q3307.0 -1050.0 3252.0 -1079.0Q3197.0 -1108.0 3146.0 -1153.0Q3095.0 -1198.0 3050.5 -1254.0Q3006.0 -1310.0 2970.5 -1363.5Q2935.0 -1417.0 2911.5 -1463.0Q2888.0 -1509.0 2879.0 -1534.0ZM3280.0 -1367.0 3138.0 -1509.0 3279.0 -1650.0 3421.0 -1508.0Z" fill="#000"/>
+<text x="3250.0" y="1590" font-size="95" text-anchor="middle" fill="#333">alpaanunAsika</text>
+<text x="3250.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">candrabindu</text>
+<rect x="3920" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="3960" x2="5140" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M4373.0 1427.0 4550.0 1250.0 4727.0 1427.0 4550.0 1603.0Z" fill="#000"/>
+<text x="4550.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nukta</text>
+<text x="4550.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">nukta</text>
+<rect x="5220" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="5260" x2="6440" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M5450.0 1158.0 5508.0 1100.0H5558.0Q5608.0 1100.0 5658.0 1128.5Q5708.0 1157.0 5770.5 1213.0Q5833.0 1269.0 5914.0 1353.5Q5995.0 1438.0 6108.0 1550.0L6250.0 1692.0L6192.0 1750.0L6050.0 1608.0Q5961.0 1519.0 5900.5 1460.0Q5840.0 1401.0 5795.0 1365.5Q5750.0 1330.0 5714.5 1315.0Q5679.0 1300.0 5642.0 1300.0H5592.0Z" fill="#000"/>
+<text x="5850.0" y="1590" font-size="95" text-anchor="middle" fill="#333">virAma</text>
+<text x="5850.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">virāma</text>
+<rect x="6520" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="6560" x2="7740" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M6973.0 -173.0 7150.0 -350.0 7327.0 -173.0 7150.0 3.0ZM6973.0 527.0 7150.0 350.0 7327.0 527.0 7150.0 703.0Z" fill="#000"/>
+<text x="7150.0" y="1590" font-size="95" text-anchor="middle" fill="#333">visarga</text>
+<text x="7150.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">visarga</text>
+<rect x="7820" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="7860" x2="9040" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M8273.0 -276.0 8450.0 -453.0 8627.0 -276.0 8450.0 -100.0ZM8273.0 577.0 8450.0 400.0 8627.0 577.0 8450.0 753.0Z" fill="#000"/>
+<text x="8450.0" y="1590" font-size="95" text-anchor="middle" fill="#333">visarga1</text>
+<text x="8450.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">visarga</text>
+</svg>

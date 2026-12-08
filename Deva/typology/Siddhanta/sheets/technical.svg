@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13000 1920" width="1000" height="147" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="650.0" y="1590" font-size="95" text-anchor="middle" fill="#333">.notdef</text>
+<text x="650.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">.notdef</text>
+<rect x="1320" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="1950.0" y="1590" font-size="95" text-anchor="middle" fill="#333">.null</text>
+<text x="1950.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">.null</text>
+<rect x="2620" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="3250.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nonmarkingreturn</text>
+<text x="3250.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">nonmarkingreturn</text>
+<rect x="3920" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="4550.0" y="1590" font-size="95" text-anchor="middle" fill="#333">space</text>
+<text x="4550.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">space</text>
+<rect x="5220" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="5850.0" y="1590" font-size="95" text-anchor="middle" fill="#333">uni200B</text>
+<text x="5850.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">zerowidthspace</text>
+<rect x="6520" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="6560" x2="7740" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M7097.0 -1270.0H7203.0V1453.0H7097.0Z" fill="#000"/>
+<text x="7150.0" y="1590" font-size="95" text-anchor="middle" fill="#333">afii61664</text>
+<text x="7150.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ZWNJ</text>
+<rect x="7820" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="7860" x2="9040" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M8397.0 -1083.0 8201.0 -884.0 8129.0 -955.0 8380.0 -1203.0 8129.0 -1449.0 8201.0 -1521.0 8450.0 -1270.0 8699.0 -1521.0 8771.0 -1449.0 8520.0 -1203.0 8771.0 -955.0 8699.0 -884.0 8503.0 -1083.0V1453.0H8397.0Z" fill="#000"/>
+<text x="8450.0" y="1590" font-size="95" text-anchor="middle" fill="#333">afii301</text>
+<text x="8450.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ZWJ</text>
+<rect x="9120" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="9160" x2="10340" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M9434.009339559707 117.6184122748499 9326.017344896598 9.62641761174109 9433.248832555037 -97.60507004669785 9541.240827218146 10.38692461641108ZM10071.314209472983 751.8812541694463 9963.322214809874 643.8892595063376 10070.553702468313 536.6577718478986 10178.545697131422 644.6497665110073ZM10066.751167444963 114.57638425617085 9958.759172781854 6.584389593062042 10065.990660440293 -100.6470980653769 10173.982655103402 7.344896597731804ZM9434.009339559707 754.9232821881254 9326.017344896598 646.9312875250166 9433.248832555037 539.6997998665777 9541.240827218146 647.6917945296865ZM9287.991994663109 436.27084723148766 9180.0 328.27885256837897 9287.231487658439 221.04736490994003 9395.223482321548 329.0393595730487ZM9751.901267511676 -27.638425617077928 9643.909272848567 -135.63042028018685 9751.140760507005 -242.8619079386258 9859.132755170114 -134.86991327551686ZM10212.768512341561 435.5103402268179 10104.776517678452 327.5183455637092 10212.008005336891 220.28685790527015 10320.0 328.27885256837897ZM9751.140760507005 898.6591060707138 9643.148765843896 790.667111407605 9750.380253502335 683.4356237491661 9858.372248165444 791.4276184122748Z" fill="#000"/>
+<text x="9750.0" y="1590" font-size="95" text-anchor="middle" fill="#333">uni25CC</text>
+<text x="9750.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">dottedCircle</text>
+<rect x="10420" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<text x="11050.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nonbreakingspace</text>
+<text x="11050.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">nbspace</text>
+</svg>

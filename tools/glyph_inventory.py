@@ -335,7 +335,9 @@ def build_inventory(font_path: Path, script: str) -> dict:
     rev: dict[str, list[int]] = defaultdict(list)
     for cp, g in sorted(cmap.items()):
         rev[g].append(cp)
-    encoded = {g: chr(cps[0]) for g, cps in rev.items()}
+    # Private-use code points are a font's own shortcut to a glyph, not text:
+    # they are kept in `codepoints` but never used to derive other glyphs.
+    encoded = {g: chr(c[0]) for g, cps in rev.items() if (c := [cp for cp in cps if not is_pua(cp)])}
 
     script_lower = script.lower()
     ot_script_tags = {t for t in ("DFLT", script_lower, script_lower[:3] + "2")}
@@ -418,6 +420,12 @@ def build_inventory(font_path: Path, script: str) -> dict:
             bases = sorted({gid_of[g] for g in inputs} & set(witness))
             bases = sorted((witness[b] for b in bases), key=lambda x: (len(x[0]), x[0]))
             cands = []
+            # the glyph's own static derivation, as a string: catches long
+            # clusters that the generated test set only samples
+            d = deriv.get(order[target])
+            if d:
+                cands += [(pre + d + suf, cfg) for cfg in configs
+                          for pre in [""] + prefixes for suf in ["", *suffixes[:len(k["finals"])]]]
             for w, cfg in bases:
                 for pre in [""] + prefixes:
                     for suf in [""] + suffixes:
@@ -506,11 +514,19 @@ def build_inventory(font_path: Path, script: str) -> dict:
     }
 
 
+def is_pua(cp: int | str) -> bool:
+    if isinstance(cp, str):  # "U+E001"
+        cp = int(cp[2:], 16)
+    return 0xE000 <= cp <= 0xF8FF or cp >= 0xF0000
+
+
 def kind(g: dict) -> str:
-    if g["codepoints"]:
+    if any(not is_pua(cp) for cp in g["codepoints"]):
         return "encoded"
     if g["witness"]:
         return "shaped"
+    if g["codepoints"]:
+        return "pua-only"
     if g["gsub_sources"]:
         return "gsub-unwitnessed"
     if g["used_as_component_in"]:
@@ -541,12 +557,13 @@ def summary_markdown(inv: dict) -> str:
     ]
     meaning = {
         "encoded": "mapped from a code point in `cmap`",
-        "shaped": "not encoded; produced by shaping a test string (see `witness`)",
+        "shaped": "not encoded (or only at a private-use code point); produced by shaping a test string (see `witness`)",
+        "pua-only": "reachable only through a private-use code point, not by shaping",
         "gsub-unwitnessed": "output of some GSUB rule, but no test string produced it",
         "component-only": "only used as a `glyf` component of other glyphs",
         "orphan": "not encoded, not a GSUB output, not a component",
     }
-    for k in ("encoded", "shaped", "gsub-unwitnessed", "component-only", "orphan"):
+    for k in ("encoded", "shaped", "pua-only", "gsub-unwitnessed", "component-only", "orphan"):
         lines.append(f"| {k} | {kinds.get(k, 0)} | {meaning[k]} |")
 
     lines += ["", "## GDEF glyph class", "", "| Class | Count |", "|-------|------:|"]
@@ -556,7 +573,7 @@ def summary_markdown(inv: dict) -> str:
     lines += ["", "## Non-encoded glyphs by producing GSUB feature", "",
               "A glyph can be produced by more than one feature.", "",
               "| Feature | Glyphs |", "|---------|------:|"]
-    fc = Counter(t for g in gl if not g["codepoints"] for t in g["gsub_features"])
+    fc = Counter(t for g in gl if kind(g) != "encoded" for t in g["gsub_features"])
     for t, n in sorted(fc.items()):
         lines.append(f"| `{t}` | {n} |")
 

@@ -1,6 +1,7 @@
-# Glyph inventory: Noto Sans and Noto Serif Devanagari
+# Glyph inventory: Noto Sans, Noto Serif, Shobhika, Siddhanta
 
-Generated from [`../noto/`](../noto/) by `make` in [`Deva/`](../). Do not
+Generated from [`../noto/`](../noto/), [`../shobhika/`](../shobhika/) and
+[`../siddhanta/`](../siddhanta/) by `make` in [`Deva/`](../). Do not
 edit these files by hand.
 
 | File | Contents |
@@ -11,17 +12,24 @@ edit these files by hand.
 | [`NotoSansDevanagari.fea`](NotoSansDevanagari.fea) | The font's OpenType feature code (from the Glyphs source) |
 
 The same four files exist for Noto Serif Devanagari (`NotoSerifDevanagari-Regular.*`,
-[`NotoSerifDevanagari.fea`](NotoSerifDevanagari.fea)).
+[`NotoSerifDevanagari.fea`](NotoSerifDevanagari.fea)). Shobhika
+(`Shobhika-Regular.*`) and Siddhanta (`Siddhanta.*`) have the summary, TSV
+and JSON but no `.fea`: Shobhika's feature code is in
+[`../shobhika/sources/`](../shobhika/sources/), and Siddhanta has no
+published sources.
 
 ## How each glyph is reached
 
-Each glyph gets one of five `kind`s:
+Each glyph gets one of six `kind`s:
 
-- **encoded**: some code point maps to it in `cmap`.
+- **encoded**: some code point maps to it in `cmap`. Private-use code
+  points don't count: they are a font's own shortcut, not text.
 - **shaped**: not encoded, but HarfBuzz produces it for some string. The
   `witness` column holds the shortest such string found. If the glyph
   only appears under a language system or optional feature,
   `witness_config` says which (e.g. `lang=NEP`, `+ss01`).
+- **pua-only**: reachable only through a private-use code point; no
+  generated string produces it.
 - **gsub-unwitnessed**: a GSUB rule outputs it, but no generated string
   triggered that rule.
 - **component-only**: only used as a `glyf` component of other glyphs.
@@ -33,8 +41,10 @@ SAT) and each optional feature (`ss01`). The strings are built from
 Indic_Syllabic_Category: every character alone; clusters of 1 to 4
 consonants with virama, nukta, ZWJ and ZWNJ; every dependent vowel, bindu
 and visarga on those clusters; reph forms; Vedic and other marks after
-vowel signs. A last pass takes the witness of each missing glyph's GSUB
-input and retries it with marks, a reph, or a following consonant added.
+vowel signs. A last pass takes each missing glyph's GSUB derivation, and
+the witnesses of its GSUB inputs, and retries them with marks, a reph, or
+a following consonant added. The derivation catches long clusters that the
+generated strings only sample.
 
 `gsub_derivation_glyph_order` expands a glyph's GSUB inputs recursively
 down to encoded glyphs. It follows **glyph order**, i.e. the order after
@@ -98,4 +108,25 @@ witness is the string that actually works.
   e-matra (`rclt`, lookup 177) are never reached either.
 - Exactly the same 20 language-specific glyphs as Sans. `nine-deva.NEP` is
   reached only with `ss01` here as well.
+
+## Findings so far: Shobhika (1.050)
+
+- **2,500 glyphs**, 505 of them Latin and Cyrillic. 811 encoded, 1,443
+  reached only through shaping, 95 only through a private-use code point,
+  100 GSUB outputs that no generated string reaches, 51 orphans.
+- `pres` alone produces 1,200 of the non-encoded glyphs: Shobhika draws
+  conjuncts of up to five consonants as single glyphs.
+- Most of the 100 unwitnessed glyphs are long conjuncts and mark
+  combinations whose context the test strings don't supply.
+
+## Findings so far: Siddhanta (1.000)
+
+- **1,980 glyphs**, 472 of them Latin and Cyrillic.
+- **1,237 glyphs have a private-use code point**, and **471 are reachable
+  only that way**: numbered alternates (`jha1`, `kSa1`, `nava2`, `i16`) and
+  half forms (`ardhajh1`) that no OpenType feature selects.
+- Its GSUB has only the old `deva` script tag, so HarfBuzz uses the old
+  Indic model. Many rules begin with a virāma: they build small **stacked**
+  forms that hang under the preceding consonant, so vertical Sanskrit
+  conjuncts are assembled from pieces. The typology counts 433 of them.
 

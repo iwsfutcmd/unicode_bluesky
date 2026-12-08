@@ -168,6 +168,10 @@ TYPES = [
     ("punctuation", "Punctuation and symbols",
      "Daṇḍa, abbreviation, oṃ, avagraha and other script-specific signs, plus general "
      "punctuation."),
+    ("other-script", "Other scripts",
+     "Letters and marks of other scripts (Latin, Cyrillic, …) that the font also covers."),
+    ("unclassified", "Unclassified",
+     "Glyphs that no code point, substitution rule or glyph name links to anything else."),
     ("technical", "Technical glyphs",
      "Glyphs with no written meaning: notdef, spaces, joiners, dotted circle, and an "
      "empty mark used internally by the font's rules."),
@@ -674,6 +678,8 @@ def main(argv=None) -> None:
     for g in glyphs:
         by_type[g.type].append(g)
     for t in TYPE_IDS:
+        if not by_type[t]:
+            continue
         gs = sorted(by_type[t], key=lambda g: (g.subtype, g.gid))
         (OUT / "sheets" / f"{t}.svg").write_text(sheet_svg(gs, gset, tt["head"].unitsPerEm),
                                                  encoding="utf-8")
@@ -720,6 +726,8 @@ def readme(glyphs: list[Glyph], by_type, family: str) -> str:
     ]
     for tid, title, _ in TYPES:
         gs = by_type[tid]
+        if not gs:
+            continue
         k = Counter(g.kind for g in gs)
         L.append(f"| [{title}](#{_anchor(title)}) | {len(gs)} | {k['encoded']} | {k['shaped']} | "
                  f"{k['unreachable']} | {sum(1 for g in gs if g.variant)} |")
@@ -731,6 +739,8 @@ def readme(glyphs: list[Glyph], by_type, family: str) -> str:
 
     for tid, title, desc in TYPES:
         gs = by_type[tid]
+        if not gs:
+            continue
         L += ["", f"## {title}", "", desc, "", f"![{title}](sheets/{tid}.svg)", ""]
         subs = Counter(g.subtype for g in gs)
         L += ["| Subtype | Glyphs |", "|---------|------:|"]

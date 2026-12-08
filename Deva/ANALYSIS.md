@@ -28,6 +28,7 @@ classes, and the glyphs each font produces. Values are ISO 15919.
 | 8 | Invalid text | Sequences the script never uses can be encoded; the shaper flags only some | A grammar of well-formed syllables |
 | 9 | Language tags | Ligature vs. half form, letter shapes and digits depend on a tag | Which differences are identity and which are style |
 | 10 | Font vs. script | Two fonts give a different answer for the same text | Which units are fixed by the script |
+| 11 | Conjunct repertoire | Sanskrit fonts draw up to seven times as many conjuncts, and hide some glyphs behind private-use code points | Whether conjunct shapes are units at all, or always composed |
 
 ## 1. One virama, three jobs
 
@@ -310,6 +311,45 @@ Everything on which they disagree, for the same input, is a rendering
 choice the encoding currently cannot express or constrain. The
 explorer's Compare view ([`explorer/index.html`](explorer/index.html),
 `#compare`) shows each glyph name side by side.
+
+## 11. What conjunct-heavy fonts show
+
+Adding two fonts made for Sanskrit, Shobhika and Siddhanta, changes the
+picture from §10. Their glyphs are matched to the Noto ones by written
+unit (consonants, rakār, reph, marks), not by glyph name; see
+[`typology/README.md`](typology/README.md) for how.
+
+| | Noto Sans | Noto Serif | Shobhika | Siddhanta |
+|---|--:|--:|--:|--:|
+| Devanagari glyphs | 845 | 997 | 1,995 | 1,508 |
+| Distinct units | 612 | 602 | 1,718 | 975 |
+| Conjunct units | 184 | 221 | 1,214 | 547 |
+| Ligated two-consonant pairs | 57 | 60 | 574 | 159 |
+| Most consonants in one conjunct glyph | 3 | 3 | 5 | 4 |
+| Reached only by a private-use code point | 0 | 0 | 92 | 465 |
+| Units no other font has | 12 | 2 | 1,090 | 372 |
+
+- **The fonts agree on the system, not on the conjuncts.** 335 of the
+  2,300 units appear in all four fonts, but only 76 of the 1,596 conjunct
+  units do. Every font has the same consonants, half forms, rakār, reph
+  and vowel signs; which clusters become one ligature is a design choice.
+- **The same text has two structures.** Shobhika draws a conjunct such as
+  a five-consonant cluster as one glyph. Siddhanta builds vertical
+  conjuncts from small stacked pieces that hang under the preceding
+  consonant (433 such glyphs). Noto uses half forms. All three are correct
+  renderings of the same character sequence, so the encoding cannot say
+  whether a cluster is horizontal, stacked or ligated (§1, §7).
+- **Private-use code points are a second, older encoding layer.**
+  Siddhanta has 471 glyphs, and Shobhika 95, that no Unicode text
+  reaches: alternate letter shapes, numbered conjunct variants and half
+  forms. Users who want them type private-use characters, which is the
+  same problem §9 describes for language tags, with worse consequences:
+  the text no longer means anything without that font.
+
+An encoding cannot list every conjunct a font might draw: nearly four in
+five of the conjunct units here exist in only one font. What it can fix is the
+structure underneath them (which consonants form the cluster, and where
+the vowel and the marks go), and leave the drawing to the font.
 
 ## Not part of the writing system
 

@@ -29,5 +29,11 @@ above and remains under its own license:
   such as `*/inventory/*.fea` (feature code extracted from those sources),
   are licensed under the SIL Open Font License 1.1; see the `OFL.txt` file
   in each `noto/` directory.
+- `*/shobhika/` (the Shobhika font and its sources) is licensed under the
+  SIL Open Font License 1.1; see `shobhika/OFL.txt`.
+- `*/siddhanta/` (the Siddhanta font by Mihail Bayaryn) is licensed under
+  Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported; see
+  `siddhanta/LICENSE.md`. It is included unmodified, for non-commercial
+  research. Its Latin and Cyrillic glyphs derive from DejaVu Serif.
 - `data/ucd/` (Unicode Character Database files) is licensed under the
   Unicode License v3; see https://www.unicode.org/license.txt.

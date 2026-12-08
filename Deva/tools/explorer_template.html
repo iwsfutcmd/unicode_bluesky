@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devanagari glyph typology</title>
-<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari and Noto Serif Devanagari, switchable between the two, with a glyph-by-glyph comparison of where they differ, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
+<meta name="claude:search" content="An interactive explorer of every glyph in four Devanagari fonts (Noto Sans, Noto Serif, Shobhika, Siddhanta), switchable between them, with a unit-by-unit comparison of which written units each font draws, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Display:wght@600;700&display=swap">
 <style>
@@ -14,7 +14,7 @@
    COLOUR white ground, near-black ink, vermilion rubric #d22f1d, indigo #2c3e94 for variants; night #13110f
    TYPE Noto Sans Display 700 for titles, Noto Sans text, Noto Sans Devanagari for samples
    LAYOUT title + tabs across the top; figures row, mosaic full width, two bar charts side by side; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#13110f);--ink:light-dark(#16130f,#f2eee8);--mute:light-dark(#6b645c,#a59d93);--rule:light-dark(#e6e1da,#2e2a25);--panel:light-dark(#f7f4f0,#1c1915);--red:light-dark(#d22f1d,#ff6a55);--ind:light-dark(#2c3e94,#97a8ff)}
+:root{--pua:light-dark(#9a6200,#e9b44c);color-scheme:light dark;--bg:light-dark(#fff,#13110f);--ink:light-dark(#16130f,#f2eee8);--mute:light-dark(#6b645c,#a59d93);--rule:light-dark(#e6e1da,#2e2a25);--panel:light-dark(#f7f4f0,#1c1915);--red:light-dark(#d22f1d,#ff6a55);--ind:light-dark(#2c3e94,#97a8ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -52,6 +52,7 @@ nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visibl
 .tile svg{width:100%;height:100%;display:block}
 .tile.var{color:color-mix(in srgb,var(--ind) 70%,var(--bg))}
 .tile.unr{color:var(--red)}
+.tile.pua,.card.pua svg,.pane.pua{color:var(--pua)}
 .key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:8px}
 .key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}
@@ -94,9 +95,11 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 [hidden]{display:none!important}
 @media(max-width:860px){.browse{grid-template-columns:minmax(0,1fr)}aside{position:static;order:-1}}
-.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:6px}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--pairw,124px),1fr));gap:6px}
+.cols{display:grid;gap:2px;font-size:12px;color:var(--mute);margin:10px 0 4px;max-width:420px}
+.more{margin-top:14px;font:600 15px "Noto Sans",sans-serif;padding:10px 18px;min-height:44px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
 .pair{border:1px solid var(--rule);border-radius:4px;padding:4px 4px 6px;font-size:12px;line-height:1.2;min-width:0}
-.pair .ab{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.pair .ab{display:grid;grid-template-columns:repeat(var(--nf,2),1fr);gap:2px}
 .pair .pane{height:64px;border:0;background:none;padding:0;color:var(--ink);cursor:pointer;border-radius:3px;min-width:0}
 .pair .pane svg{width:100%;height:100%;display:block}
 .pair .pane.unr{color:var(--red)}
@@ -112,13 +115,16 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 .cfigs button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
 .cfigs b{display:block;font:700 30px "Noto Sans Display",sans-serif}
 .cfigs small{color:var(--mute);font-size:13px}
-@media(max-width:600px){.pairs{grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}.pair .pane{height:54px}.mrow{grid-template-columns:minmax(0,1fr)}.tile{width:26px;height:34px}.sys .tile{width:36px;height:44px}.sys.big .tile{width:48px;height:56px}}
+.pane{position:relative}.pane i{position:absolute;inset-inline-end:2px;top:1px;font:600 10px "Noto Sans",sans-serif;font-style:normal;color:var(--ind)}
+.seg{flex-wrap:wrap}
+@media(max-width:600px){.pairs{grid-template-columns:repeat(auto-fill,minmax(calc(var(--pairw,124px) - 16px),1fr))}.pair .pane{height:54px}.mrow{grid-template-columns:minmax(0,1fr)}.tile{width:26px;height:34px}.sys .tile{width:36px;height:44px}.sys.big .tile{width:48px;height:56px}}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
   <h1><span id="h-f">Noto Sans Devanagari</span> draws <span id="h-g">845</span> glyphs for <span id="h-d">623</span> distinct written units</h1>
   <p class="lede">Every glyph in the font, sorted by what it depicts, not by how Unicode encodes it. <span id="fontname"></span>.</p>
+  <p class="lede" id="fontnote" style="font-size:15px"></p>
   <div class="navrow"><nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a><a href="#compare">Compare</a></nav>
   <div class="seg" role="group" aria-label="Font" id="seg"></div></div>
 </div></header>
@@ -126,13 +132,13 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 <main>
 <div id="v-overview" class="band"><div class="wrap">
   <div class="figs" id="figs"></div>
-  <div class="key"><span><i style="background:var(--ink)"></i>distinct unit</span><span><i style="background:color-mix(in srgb,var(--ind) 70%,var(--bg))"></i>variant of another glyph</span><span><i style="background:var(--red)"></i>no input produces it</span><span>Select any glyph for details.</span></div>
+  <div class="key"><span><i style="background:var(--ink)"></i>distinct unit</span><span><i style="background:color-mix(in srgb,var(--ind) 70%,var(--bg))"></i>variant of another glyph</span><span><i style="background:var(--red)"></i>no input produces it</span><span><i style="background:var(--pua)"></i>only a private-use code point reaches it</span><span>Select any glyph for details.</span></div>
   <div class="mosaic" id="mosaic"></div>
   <div class="two" style="margin-top:40px">
     <section><h2>Variants are mostly marks, not consonants</h2><p class="lede">Distinct units and variants per type.</p><div class="bars" id="bars-type"></div></section>
     <section><h2 id="h-var">Most variants are i-sign lengths</h2><p class="lede">Why a variant exists.</p><div class="bars" id="bars-var"></div></section>
   </div>
-  <section style="margin-top:12px"><h2>Serif draws more than it uses</h2><p class="lede">Glyphs per type in each font: those some input produces (solid) and those nothing produces (red).</p><div class="cmp" id="cmp"></div></section>
+  <section style="margin-top:12px"><h2>Conjunct-heavy fonts multiply the conjuncts, not the system</h2><p class="lede">Glyphs per type in each font (Latin and Cyrillic left out): those some input produces (solid), those only a private-use code point reaches (amber), and those nothing produces (red).</p><div class="cmp" id="cmp"></div></section>
 </div></div>
 
 <div id="v-systems" class="band" hidden><div class="wrap">
@@ -170,7 +176,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
   <div class="ctl">
     <label for="f-type">Type</label><select id="f-type"></select>
     <label for="f-var">Show</label><select id="f-var"><option value="all">all glyphs</option><option value="d">distinct units only</option><option value="v">variants only</option></select>
-    <label for="f-kind">Reached</label><select id="f-kind"><option value="">any way</option><option value="encoded">encoded</option><option value="shaped">by shaping only</option><option value="unreachable">not at all</option></select>
+    <label for="f-kind">Reached</label><select id="f-kind"><option value="">any way</option><option value="encoded">encoded</option><option value="shaped">by shaping only</option><option value="pua">only by private-use code point</option><option value="unreachable">not at all</option></select>
     <input id="f-q" type="search" placeholder="Search name, value, parts" aria-label="Search">
   </div>
   <div class="browse">
@@ -179,14 +185,16 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
   </div>
 </div></div>
 <div id="v-compare" class="band" hidden><div class="wrap">
-  <h2>Sans and Serif, glyph by glyph</h2>
-  <p class="lede">Every glyph name in either font, as a pair: <b>Sans</b> on the start side, <b>Serif</b> on the end side, at the same scale (lone marks are enlarged). Glyphs that no input produces are red; a dashed box means the font has no glyph by that name. Select a glyph to open it in Browse.</p>
+  <h2>Which written units each font draws</h2>
+  <p class="lede">One row per written unit (a consonant in one form, a conjunct, a fused cluster of marks, a sign), with each font's glyph for it, at the same scale (lone marks are enlarged). Units are matched by what the glyph depicts, worked out from each font's shaping rules, not by glyph name. A small number counts that font's extra variants of the unit. Red: no input produces it; amber: only a private-use code point does; a dashed box: the font has no glyph for that unit. Select a glyph to open it in Browse.</p>
   <div class="cfigs" id="cfigs"></div>
   <div class="ctl">
     <label for="c-type">Type</label><select id="c-type"></select>
-    <label for="c-var">Show</label><select id="c-var"><option value="all">all glyphs</option><option value="d">distinct units only</option><option value="v">variants only</option></select>
-    <input id="c-q" type="search" placeholder="Search name, value, parts" aria-label="Search pairs">
+    <label for="c-in">In</label><select id="c-in"></select>
+    <label for="c-out">Not in</label><select id="c-out"></select>
+    <input id="c-q" type="search" placeholder="Search value or parts" aria-label="Search units">
   </div>
+  <div class="pairs" style="margin-top:12px" aria-hidden="true"><div class="pair" style="border-style:dashed"><div class="ab" id="c-cols" style="font-size:11px;color:var(--mute);text-align:center;line-height:1.2"></div><span>each card, in this order</span></div></div>
   <p class="count" id="c-count"></p>
   <div id="cmp-list"></div>
 </div></div>
@@ -209,11 +217,12 @@ $("defs").innerHTML = FONTS.map((f, fi) => f.glyphs.map(g => `<path id="p${fi}_$
 const TOP = -1150, H = 1500;  // font units, y down: room for marks above and below
 function vb(g, minW = 1000) {
   if (!g.b) return `0 ${TOP} ${Math.max(g.a, minW)} ${H}`;
+  const top = Math.min(TOP, -g.b[3] - 60), bot = Math.max(TOP + H, -g.b[1] + 60);
   const w = Math.max(g.b[2] - g.b[0] + 160, minW), cx = (g.b[0] + g.b[2]) / 2;
-  return `${cx - w / 2} ${TOP} ${w} ${H}`;
+  return `${cx - w / 2} ${top} ${w} ${bot - top}`;
 }
 const pic = (g, minW) => `<svg viewBox="${vb(g, minW)}" aria-hidden="true"><use href="#p${FI}_${g.i}" fill="currentColor"/></svg>`;
-const cls = g => (g.k === "unreachable" ? "unr" : g.va ? "var" : "");
+const cls = g => (g.k === "unreachable" ? "unr" : g.k === "pua" ? "pua" : g.va ? "var" : "");
 const label = g => `${g.n}${g.v ? " — " + g.v : g.c ? " — " + g.c : ""}`;
 const tile = (name, minW) => {
   const g = byName.get(name);
@@ -221,26 +230,37 @@ const tile = (name, minW) => {
 };
 
 // ---------- Compare (independent of the selected font) ----------
-const CMP_CATS = [
-  ["differ", "Differ", "used by one font only"],
-  ["sans", "Only Sans uses", "Serif lacks it or never produces it"],
-  ["serif", "Only Serif uses", "Sans lacks it or never produces it"],
-  ["neither", "Neither uses", "drawn, but nothing produces it"],
-  ["both", "Both use", "produced in both fonts"],
-  ["all", "All pairs", ""],
-];
-const PAIRS = (() => {
-  const maps = FONTS.map(f => new Map(f.glyphs.map(g => [g.n, g])));
-  const names = [...new Set(FONTS.flatMap(f => f.glyphs.map(g => g.n)))];
-  return names.map(n => {
-    const gs = maps.map(m => m.get(n)), live = gs.map(g => !!g && g.k !== "unreachable");
-    const ref = gs[0] || gs[1];
-    const cat = live[0] && live[1] ? "both" : live[0] ? "sans" : live[1] ? "serif" : "neither";
-    return {n, gs, cat, ref, t: ref.t, ord: (gs[0] ? gs[0].i : 10000 + gs[1].i)};
-  }).sort((a, b) => TYPES.findIndex(t => t.id === a.t) - TYPES.findIndex(t => t.id === b.t) || (a.ref.s > b.ref.s) - (a.ref.s < b.ref.s) || a.ord - b.ord);
+const NF = FONTS.length;
+const UNITS = (() => {
+  const m = new Map();
+  FONTS.forEach((f, fi) => {
+    const nvar = new Map();
+    f.glyphs.forEach(g => { if (g.va && g.vo) nvar.set(g.vo, (nvar.get(g.vo) || 0) + 1); });
+    f.glyphs.forEach(g => {
+      if (!g.u || g.va) return;
+      if (!m.has(g.u)) m.set(g.u, {u: g.u, gs: Array(NF).fill(null), nv: Array(NF).fill(0), ref: g, fi});
+      const r = m.get(g.u);
+      if (!r.gs[fi]) { r.gs[fi] = g; r.nv[fi] = nvar.get(g.n) || 0; }
+    });
+  });
+  const ti = t => TYPES.findIndex(x => x.id === t);
+  return [...m.values()].map(r => ({...r, t: r.ref.t, n: r.gs.filter(Boolean).length}))
+    .sort((a, b) => ti(a.t) - ti(b.t) || (a.ref.s > b.ref.s) - (a.ref.s < b.ref.s) || a.fi - b.fi || a.ref.i - b.ref.i);
 })();
-let cmpCat = "differ";
+const CMP_CATS = [
+  ["all", `In all ${NF} fonts`, "every font draws it"],
+  ["some", "Missing from some", "at least one font has no glyph for it"],
+  ["one", "In one font only", "no other font draws it"],
+  ["any", "All units", ""],
+];
+let cmpCat = "some", cmpLimit = 240;
 $("c-type").innerHTML = `<option value="">all types</option>` + TYPES.map(t => `<option value="${t.id}">${esc(t.title)}</option>`).join("");
+$("c-in").innerHTML = `<option value="">any font</option>` + FONTS.map((f, i) => `<option value="${i}">${esc(f.label)}</option>`).join("");
+$("c-out").innerHTML = `<option value="">—</option>` + FONTS.map((f, i) => `<option value="${i}">${esc(f.label)}</option>`).join("");
+$("c-cols").innerHTML = FONTS.map(f => `<span style="margin:0;overflow-wrap:anywhere;white-space:normal;color:var(--mute)">${esc(f.label)}</span>`).join("");
+document.documentElement.style.setProperty("--nf", NF);
+document.documentElement.style.setProperty("--pairw", `${Math.max(124, NF * 52)}px`);
+const catOf = (id, r) => id === "any" || (id === "all" ? r.n === NF : id === "some" ? r.n < NF : r.n === 1);
 function pairVb(gs) {
   // One box for both glyphs, so the pair is always at the same scale.
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
@@ -255,50 +275,56 @@ function pairVb(gs) {
   const W = Math.max(w + 160, 1000);
   return `${cx - W / 2} ${top} ${W} ${bot - top}`;
 }
-function drawCompare() {
-  const inCat = p => cmpCat === "all" || p.cat === cmpCat || (cmpCat === "differ" && (p.cat === "sans" || p.cat === "serif"));
+function drawCompare(more) {
+  if (!more) cmpLimit = 240;
   $("cfigs").innerHTML = CMP_CATS.map(([id, t, d]) => {
-    const c = PAIRS.filter(p => id === "all" || p.cat === id || (id === "differ" && (p.cat === "sans" || p.cat === "serif"))).length;
+    const c = UNITS.filter(r => catOf(id, r)).length;
     return `<button data-cmp-cat="${id}" aria-pressed="${id === cmpCat}"><b>${c}</b>${esc(t)}${d ? `<br><small>${esc(d)}</small>` : ""}</button>`;
   }).join("");
-  const t = $("c-type").value, v = $("c-var").value, q = $("c-q").value.trim().toLowerCase();
-  const ps = PAIRS.filter(p => inCat(p) && (!t || p.t === t) &&
-    (v === "all" || (v === "d") === !p.gs.some(g => g && g.va)) &&
-    (!q || p.gs.some(g => g && [g.n, g.v, g.c, g.s, g.va].some(x => (x || "").toLowerCase().includes(q)))));
-  $("c-count").textContent = `${ps.length} of ${PAIRS.length} glyph names`;
-  if (!ps.length) { $("cmp-list").innerHTML = `<p>No pairs match. Pick another category, type or search.</p>`; return; }
+  const t = $("c-type").value, fin = $("c-in").value, fout = $("c-out").value, q = $("c-q").value.trim().toLowerCase();
+  const rs = UNITS.filter(r => catOf(cmpCat, r) && (!t || r.t === t) &&
+    (fin === "" || r.gs[+fin]) && (fout === "" || !r.gs[+fout]) &&
+    (!q || [r.ref.v, r.ref.c, r.ref.s].some(x => (x || "").toLowerCase().includes(q))));
+  $("c-count").textContent = `${rs.length} of ${UNITS.length} units` + (rs.length > cmpLimit ? `, showing the first ${cmpLimit}` : "");
+  if (!rs.length) { $("cmp-list").innerHTML = `<p>No units match. Pick another category, type, font or search.</p>`; return; }
+  const shown = rs.slice(0, cmpLimit);
   $("cmp-list").innerHTML = TYPES.map(ty => {
-    const tp = ps.filter(p => p.t === ty.id); if (!tp.length) return "";
-    return `<section class="cgroup"><h3>${esc(ty.title)}<small>${tp.length}</small></h3><div class="pairs">${tp.map(p => {
-      const box = p.vb || (p.vb = pairVb(p.gs));
-      const panes = p.gs.map((g, fi) => g
-        ? `<button class="pane ${g.k === "unreachable" ? "unr" : ""}" data-cmp-g="${esc(g.n)}" data-cmp-font="${fi}" title="${esc(FONTS[fi].label + ": " + label(g) + (g.k === "unreachable" ? " (no input produces it)" : ""))}" aria-label="${esc(FONTS[fi].label + ": " + label(g))}"><svg viewBox="${box}" aria-hidden="true"><use href="#p${fi}_${g.i}" fill="currentColor"/></svg></button>`
+    const tp = shown.filter(r => r.t === ty.id); if (!tp.length) return "";
+    return `<section class="cgroup"><h3>${esc(ty.title)}<small>${rs.filter(r => r.t === ty.id).length}</small></h3><div class="pairs">${tp.map(r => {
+      const box = r.vb || (r.vb = pairVb(r.gs));
+      const panes = r.gs.map((g, fi) => g
+        ? `<button class="pane ${g.k === "unreachable" ? "unr" : g.k === "pua" ? "pua" : ""}" data-cmp-g="${esc(g.n)}" data-cmp-font="${fi}" title="${esc(FONTS[fi].label + ": " + label(g) + (r.nv[fi] ? ` (+${r.nv[fi]} variants)` : ""))}" aria-label="${esc(FONTS[fi].label + ": " + label(g))}"><svg viewBox="${box}" aria-hidden="true"><use href="#p${fi}_${g.i}" fill="currentColor"/></svg>${r.nv[fi] ? `<i>+${r.nv[fi]}</i>` : ""}</button>`
         : `<div class="pane none" role="img" aria-label="${esc("Not in " + FONTS[fi].label)}"></div>`).join("");
-      return `<div class="pair d-${p.cat}"><div class="ab">${panes}</div><span>${esc(p.ref.v || "\u00a0")}</span><code title="${esc(p.n)}">${esc(p.n.replace(/-deva(?=\.|$)/, ""))}</code></div>`;
+      return `<div class="pair"><div class="ab">${panes}</div><span>${esc(r.ref.v || "\u00a0")}</span><code title="${esc(r.ref.c)}">${esc(r.ref.c)}</code></div>`;
     }).join("")}</div></section>`;
-  }).join("");
+  }).join("") + (rs.length > cmpLimit ? `<button class="more" id="c-more">Show ${Math.min(240, rs.length - cmpLimit)} more</button>` : "");
 }
-["c-type", "c-var"].forEach(id => $(id).addEventListener("change", drawCompare));
-$("c-q").addEventListener("input", drawCompare);
-
+["c-type", "c-in", "c-out"].forEach(id => $(id).addEventListener("change", () => drawCompare()));
+$("c-q").addEventListener("input", () => drawCompare());
 function render() {
 F = FONTS[FI]; G = F.glyphs; byName = new Map(G.map(g => [g.n, g])); S = F.systems;
 $("seg").innerHTML = FONTS.map((f, i) => `<button data-font="${i}" aria-pressed="${i === FI}">${esc(f.label)}</button>`).join("");
-$("h-f").textContent = F.font.replace(/ [\d.]+$/, "");
+$("h-f").textContent = F.font.replace(/ [\d.]+$/, "").replace(/ Regular$/, "");
+$("fontnote").textContent = (F.byName ? "Glyphs classified by their names, which follow Noto's naming scheme. " :
+  "This font names its glyphs its own way, so each glyph is classified from shaping evidence: the code point or substitution rule that produces it. ") +
+  (F.other ? `${F.other} Latin, Cyrillic and other non-Devanagari glyphs are counted but not shown.` : "");
 // ---------- Overview ----------
 const n = G.length, nv = G.filter(g => g.va).length;
 $("h-g").textContent = n; $("h-d").textContent = n - nv; $("fontname").textContent = F.font;
 const enc = G.filter(g => g.k === "encoded").length, unr = G.filter(g => g.k === "unreachable").length;
-$("figs").innerHTML = [[n, "glyphs in the font"], [n - nv, "distinct units"], [nv, "variants of another glyph"],
-  [enc, "have their own code point"], [n - enc - unr, "only appear through shaping", "red"], [unr, "can't be produced at all"]]
+const pua = G.filter(g => g.k === "pua").length;
+$("figs").innerHTML = [[n, "glyphs shown"], [n - nv, "distinct units"], [nv, "variants of another glyph"],
+  [enc, "have their own code point"], [n - enc - unr - pua, "only appear through shaping", "red"],
+  ...(pua ? [[pua, "only reached by a private-use code point"]] : []), [unr, "can't be produced at all"]]
   .map(([v, l, c]) => `<div><div class="fig-n ${c || ""}">${v}</div><div class="fig-l">${l}</div></div>`).join("");
 const byType = t => G.filter(g => g.t === t).sort((a, b) => (a.s > b.s) - (a.s < b.s) || a.i - b.i);
 $("mosaic").innerHTML = TYPES.map(t => {
   const gs = byType(t.id);
+  if (!gs.length) return "";
   return `<div class="mrow"><div><b>${esc(t.title)}</b><small>${gs.length} glyphs, ${gs.filter(g => !g.va).length} distinct</small></div><div class="tiles">${gs.map(g => tile(g.n)).join("")}</div></div>`;
 }).join("");
 const maxT = Math.max(...TYPES.map(t => byType(t.id).length));
-$("bars-type").innerHTML = TYPES.map(t => {
+$("bars-type").innerHTML = TYPES.filter(t => byType(t.id).length).map(t => {
   const gs = byType(t.id), v = gs.filter(g => g.va).length, d = gs.length - v;
   return `<span>${esc(t.title)}</span><div class="bar" title="${d} distinct, ${v} variants"><span style="width:${100 * d / maxT}%;background:var(--ink)"></span><span style="width:${100 * v / maxT}%;background:var(--ind)"></span></div><span class="num">${d} + ${v}</span>`;
 }).join("");
@@ -309,12 +335,13 @@ $("h-var").textContent = rs[0][0] === "length" ? "Most variants are i-sign lengt
 $("bars-var").innerHTML = rs.map(([r, c]) => `<span>${esc(r)}</span><div class="bar"><span style="width:${100 * c / maxR}%;background:var(--ind)"></span></div><span class="num">${c}</span>`).join("");
 
 const maxC = Math.max(...FONTS.flatMap(f => TYPES.map(t => f.glyphs.filter(g => g.t === t.id).length)));
-$("cmp").innerHTML = TYPES.map(t => FONTS.map((f, i) => {
-  const gs = f.glyphs.filter(g => g.t === t.id), u = gs.filter(g => g.k === "unreachable").length, r = gs.length - u;
-  return `<span>${i ? "" : esc(t.title)}</span><div class="bar" title="${esc(f.label)}: ${r} produced, ${u} unreachable"><span style="width:${100 * r / maxC}%;background:${i ? "var(--ind)" : "var(--ink)"}"></span><span style="width:${100 * u / maxC}%;background:var(--red)"></span></div><span class="num">${esc(f.label)} ${gs.length}</span>`;
+$("cmp").innerHTML = TYPES.filter(t => FONTS.some(f => f.glyphs.some(g => g.t === t.id))).map(t => FONTS.map((f, i) => {
+  const gs = f.glyphs.filter(g => g.t === t.id), u = gs.filter(g => g.k === "unreachable").length,
+    pu = gs.filter(g => g.k === "pua").length, r = gs.length - u - pu;
+  return `<span>${i ? "" : esc(t.title)}</span><div class="bar" title="${esc(f.label)}: ${r} produced, ${pu} private-use only, ${u} unreachable"><span style="width:${100 * r / maxC}%;background:${i === FI ? "var(--ink)" : "var(--ind)"}"></span><span style="width:${100 * pu / maxC}%;background:var(--pua)"></span><span style="width:${100 * u / maxC}%;background:var(--red)"></span></div><span class="num">${esc(f.label)} ${gs.length}</span>`;
 }).join("")).join('<span class="sp"></span>');
 drawSystems(); drawGrid();
-if (!byName.has(selected)) selected = "k_ss_ra-deva";
+if (!byName.has(selected)) selected = (G.find(g => g.t === "conjunct" && g.v === "kṣra" && !g.va) || G.find(g => g.t === "conjunct") || G[0]).n;
 showDetail(selected);
 }
 
@@ -328,7 +355,9 @@ function drawSystems() {
     S.consonants.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c)).join("")}</tr>`).join("") + "</tbody>";
 }
 {
-  const firsts = [...new Set(S.pairs.map(p => p.a))], seconds = [...new Set(S.pairs.map(p => p.b))];
+  const oi = x => { const i = D.order.indexOf(x); return i < 0 ? 999 : i; };
+  const byOrder = xs => [...new Set(xs)].sort((a, b) => oi(a) - oi(b) || (a > b) - (a < b));
+  const firsts = byOrder(S.pairs.map(p => p.a)), seconds = byOrder(S.pairs.map(p => p.b));
   const at = new Map(S.pairs.map(p => [p.a + "|" + p.b, p]));
   $("n-pairs").textContent = new Set(S.pairs.map(p => p.a + "|" + p.b)).size;
   $("t-pairs").innerHTML = `<thead><tr><th></th>${seconds.map(b => `<th>${esc(b)}</th>`).join("")}</tr></thead><tbody>` +
@@ -388,7 +417,7 @@ function showDetail(name) {
     <dt>Type</dt><dd>${esc(t.title)}</dd><dt>Subtype</dt><dd>${esc(g.s)}</dd>
     ${g.v ? `<dt>Value</dt><dd>${esc(g.v)}</dd>` : ""}<dt>Parts</dt><dd>${esc(g.c)}</dd>
     ${g.va ? `<dt>Variant</dt><dd>${esc(g.va)}${g.vo ? ` of <code>${esc(g.vo)}</code>` : ""}</dd>` : ""}
-    <dt>Reached</dt><dd>${esc({encoded: "has its own code point", shaped: "only through shaping", unreachable: "no input produces it"}[g.k])}</dd>
+    <dt>Reached</dt><dd>${esc({encoded: "has its own code point", shaped: "only through shaping", pua: "only through a private-use code point", unreachable: "no input produces it"}[g.k])}</dd>
     ${g.w && g.t !== "technical" ? `<dt>Example</dt><dd class="deva">${esc(g.w)}</dd>` : ""}
     <dt>Advance</dt><dd>${g.a} units <span style="color:var(--red)">(dashed line)</span></dd></dl>
     ${otherFont(g)}
@@ -396,12 +425,16 @@ function showDetail(name) {
   document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-pressed", c.dataset.g === name));
 }
 function otherFont(g) {
-  return FONTS.map((f, fi) => {
+  // the same written unit in the other fonts (variants: the unit of their base glyph)
+  const base = g.va && g.vo ? byName.get(g.vo) : g, u = base && base.u;
+  const cells = FONTS.map((f, fi) => {
     if (fi === FI) return "";
-    const o = f.glyphs.find(x => x.n === g.n);
-    if (!o) return `<p class="count">Not in ${esc(f.label)}.</p>`;
-    return `<p class="count">In ${esc(f.label)}${o.k === "unreachable" ? " (no input produces it there)" : ""}</p><button class="tile" data-font-switch="${fi}" data-g="${esc(o.n)}" style="width:88px;height:96px;color:${o.k === "unreachable" ? "var(--red)" : "var(--ink)"}" title="Switch to ${esc(f.label)}"><svg viewBox="${vb(o)}" aria-hidden="true"><use href="#p${fi}_${o.i}" fill="currentColor"/></svg></button>`;
-  }).join("");
+    const o = u ? f.glyphs.find(x => x.u === u && !x.va) : f.glyphs.find(x => x.n === g.n);
+    if (!o) return `<div class="pane none" role="img" aria-label="${esc("Not in " + f.label)}" title="${esc("Not in " + f.label)}"></div>`;
+    return `<button class="pane ${o.k === "unreachable" ? "unr" : o.k === "pua" ? "pua" : ""}" data-font-switch="${fi}" data-g="${esc(o.n)}" title="${esc(f.label + ": " + o.n + " (switch to this font)")}"><svg viewBox="${vb(o)}" aria-hidden="true"><use href="#p${fi}_${o.i}" fill="currentColor"/></svg></button>`;
+  });
+  const labels = FONTS.map((f, fi) => fi === FI ? "" : `<span>${esc(f.label)}</span>`).join("");
+  return `<p class="count">The same unit in the other fonts</p><div class="pair" style="border:0;padding:0"><div class="ab" style="--nf:${NF - 1}">${cells.join("")}</div><div class="cols" style="grid-template-columns:repeat(${NF - 1},1fr);margin:2px 0 10px">${labels}</div></div>`;
 }
 ["f-type", "f-var", "f-kind"].forEach(id => $(id).addEventListener("change", drawGrid));
 $("f-q").addEventListener("input", drawGrid);
@@ -415,6 +448,7 @@ function route() {
   document.querySelectorAll("nav a").forEach(a => { if (a.getAttribute("href") !== "#" + v) a.removeAttribute("aria-current"); else a.setAttribute("aria-current", "page"); });
 }
 document.addEventListener("click", e => {
+  if (e.target.closest("#c-more")) { cmpLimit += 240; drawCompare(true); return; }
   const cc = e.target.closest("[data-cmp-cat]");
   if (cc) { cmpCat = cc.dataset.cmpCat; drawCompare(); return; }
   const cp = e.target.closest("[data-cmp-g]");

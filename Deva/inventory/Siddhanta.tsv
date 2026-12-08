@@ -1,0 +1,1981 @@
+gid	name	kind	gdef_class	codepoints	unicode_name	insc	advance	gsub_features	witness	witness_codepoints	witness_config	witness_count	gsub_derivation_glyph_order
+0	.notdef	component-only					0					0	
+1	.null	orphan					0					0	
+2	nonmarkingreturn	orphan					0					0	
+3	space	encoded		U+0020	SPACE	Other	1300		क्‍	U+0915 U+094D U+200D		5125	U+0020
+4	uni200B	encoded		U+200B	ZERO WIDTH SPACE	Other	0					0	U+200B
+5	afii61664	encoded		U+200C	ZERO WIDTH NON-JOINER	Non_Joiner	550					0	U+200C
+6	afii301	encoded	mark	U+200D	ZERO WIDTH JOINER	Joiner	550					0	U+200D
+7	uni25CC	encoded		U+25CC	DOTTED CIRCLE	Consonant_Placeholder	1601		ऀ	U+0900		2999	U+25CC
+8	OM	encoded	base	U+0950	DEVANAGARI OM	Other	2900		ॐ	U+0950		1	U+0950
+9	svastika	encoded	base	U+0FD5 U+F120	RIGHT-FACING SVASTI SIGN; 	Other; Other	3000					0	U+0FD5
+10	svastika1	encoded	base	U+0FD6 U+F121	LEFT-FACING SVASTI SIGN; 	Other; Other	3000					0	U+0FD6
+11	svastika2	encoded	base	U+0FD7 U+F122	RIGHT-FACING SVASTI SIGN WITH DOTS; 	Other; Other	3000					0	U+0FD7
+12	svastika3	encoded	base	U+0FD8 U+F123	LEFT-FACING SVASTI SIGN WITH DOTS; 	Other; Other	3000					0	U+0FD8
+13	cakram	encoded	base	U+2638 U+F127	WHEEL OF DHARMA; 	Other; Other	2600					0	U+2638
+14	puSpa	encoded	base	U+2740	WHITE FLORETTE	Other	2200					0	U+2740
+15	zUnyam	encoded	base	U+0966	DEVANAGARI DIGIT ZERO	Number	1600		०	U+0966		1	U+0966
+16	ekam	encoded	base	U+0967	DEVANAGARI DIGIT ONE	Number	1400		१	U+0967		1	U+0967
+17	dve	encoded	base	U+0968	DEVANAGARI DIGIT TWO	Number	1700		२	U+0968		1	U+0968
+18	trINi	encoded	base	U+0969	DEVANAGARI DIGIT THREE	Number	1700		३	U+0969		1	U+0969
+19	catvAri	encoded	base	U+096A	DEVANAGARI DIGIT FOUR	Number	1700		४	U+096A		1	U+096A
+20	paYca	encoded	base	U+096B U+F115	DEVANAGARI DIGIT FIVE; 	Number; Other	1750		५	U+096B		1	U+096B
+21	SaT	encoded	base	U+096C	DEVANAGARI DIGIT SIX	Number	1600		६	U+096C		1	U+096C
+22	sapta	encoded	base	U+096D	DEVANAGARI DIGIT SEVEN	Number	2200		७	U+096D		1	U+096D
+23	aSTau	encoded	base	U+096E	DEVANAGARI DIGIT EIGHT	Number	1600		८	U+096E		1	U+096E
+24	nava	encoded	base	U+096F	DEVANAGARI DIGIT NINE	Number	1600		९	U+096F		1	U+096F
+25	ekam1	pua-only	base	U+F112		Other	1450					0	
+26	catvAri1	pua-only	base	U+F113		Other	1650					0	
+27	paYca1	pua-only	base	U+F114		Other	1600					0	
+28	SaT1	pua-only	base	U+F116		Other	1550					0	
+29	aSTau1	pua-only	base	U+F117		Other	2300					0	
+30	nava1	pua-only	base	U+F118		Other	1500					0	
+31	nava2	pua-only	base	U+F119		Other	1600					0	
+32	nava3	pua-only	base	U+F11A		Other	1750					0	
+33	saMkSepa	encoded	base	U+0970	DEVANAGARI ABBREVIATION SIGN	Other	1400		॰	U+0970		1	U+0970
+34	spacingdot	encoded	base	U+0971	DEVANAGARI SIGN HIGH SPACING DOT	Other	1150		ॱ	U+0971		1	U+0971
+35	zirorekhA	encoded	base	U+A8FB	DEVANAGARI HEADSTROKE	Other	2050		ꣻ	U+A8FB		1	U+A8FB
+36	dev_caret	encoded	base	U+A8FA U+F12B	DEVANAGARI CARET; 	Other; Other	0		꣺	U+A8FA		1	U+A8FA
+37	sAma_nizzvAsa	encoded	base	U+1CD3 U+F1DE	VEDIC SIGN NIHSHVASA; 	Other; Other	1550		᳓	U+1CD3		1	U+1CD3
+38	pRSThamAtrA	encoded	base	U+094E	DEVANAGARI VOWEL SIGN PRISHTHAMATRA E	Vowel_Dependent	750		ॎ	U+094E		21582	U+094E
+39	puSpikA	encoded	base	U+A8F8 U+F126	DEVANAGARI SIGN PUSHPIKA; 	Other; Other	2300		꣸	U+A8F8		1	U+A8F8
+40	gap_filler	encoded	base	U+A8F9	DEVANAGARI GAP FILLER	Other	2100		꣹	U+A8F9		1	U+A8F9
+41	daNDa	encoded	base	U+0964 U+A830	DEVANAGARI DANDA; NORTH INDIC FRACTION ONE QUARTER	Other; Other	1100		।	U+0964		2	U+0964
+42	dvidaNDa	encoded	base	U+0965 U+A831	DEVANAGARI DOUBLE DANDA; NORTH INDIC FRACTION ONE HALF	Other; Other	1600		॥	U+0965		2	U+0965
+43	avagraha	encoded	base	U+093D	DEVANAGARI SIGN AVAGRAHA	Avagraha	1500		ऽ	U+093D		1	U+093D
+44	visarga	encoded	mark	U+0903 U+E003 U+F130	DEVANAGARI SIGN VISARGA; ; 	Visarga; Other; Other	700	psts	ः	U+0903		20554	U+0903
+45	anusvAra	encoded	mark	U+0902 U+F150	DEVANAGARI SIGN ANUSVARA; 	Bindu; Other	0		ं	U+0902		17470	U+0902
+46	svarita	encoded	mark	U+0951 U+E007 U+F175	DEVANAGARI STRESS SIGN UDATTA; ; 	Cantillation_Mark; Other; Other	0	psts	॑	U+0951		3811	U+0951
+47	yajur_dvisvarita	encoded	mark	U+1CDA U+E002 U+E008 U+F176	VEDIC TONE DOUBLE SVARITA; ; ; 	Cantillation_Mark; Other; Other; Other	0	psts	᳚	U+1CDA		3811	U+1CDA
+48	yajur_trisvarita	encoded	mark	U+1CDB U+F177	VEDIC TONE TRIPLE SVARITA; 	Cantillation_Mark; Other	600	psts	᳛	U+1CDB		3811	U+1CDB
+49	rk_kashmiri_svarita	encoded	mark	U+1CE0	VEDIC TONE RIGVEDIC KASHMIRI INDEPENDENT SVARITA	Cantillation_Mark	0	psts	᳠	U+1CE0		3811	U+1CE0
+50	devgravis	encoded	mark	U+0953	DEVANAGARI GRAVE ACCENT	Other	0	psts	॓	U+0953		0	U+0953
+51	devacutus	encoded	mark	U+0954	DEVANAGARI ACUTE ACCENT	Other	0	psts	॔	U+0954		0	U+0954
+52	anunAsika	encoded	mark	U+0901 U+F151	DEVANAGARI SIGN CANDRABINDU; 	Bindu; Other	0		ँ	U+0901		3143	U+0901
+53	alpaanunAsika	shaped	mark	U+F300		Other	0	psts	ऄँ	U+0904 U+0901		14327	U+0901
+54	adhomukhacandrabindu	encoded	mark	U+0900	DEVANAGARI SIGN INVERTED CANDRABINDU	Bindu	0		ऀ	U+0900		3143	U+0900
+55	alpaadhocandrabindu	shaped	mark	U+F301		Other	0	psts	ऄऀ	U+0904 U+0900		14327	U+0900
+56	candra	encoded	mark	U+0945	DEVANAGARI VOWEL SIGN CANDRA E	Vowel_Dependent	0	psts	ऍ	U+090D		28908	U+0945
+57	alpacandra	shaped	mark	U+F302		Other	0	psts	ईॅ	U+0908 U+0945		1713	U+0945
+58	alpacandra1	shaped	mark	U+F303		Other	0	psts	र्कॅऀ	U+0930 U+094D U+0915 U+0945 U+0900		648	U+0945
+59	pRSThamAtrAe	encoded	mark	U+0955 U+F180	DEVANAGARI VOWEL SIGN CANDRA LONG E; 	Vowel_Dependent; Other	0		ॕ	U+0955		19918	U+0955
+60	alpapRSTha	shaped	mark	U+F304		Other	0	psts	ईॕ	U+0908 U+0955		1202	U+0955
+61	alpapRSTha1	shaped	mark	U+F305		Other	0	psts	र्कॕऀ	U+0930 U+094D U+0915 U+0955 U+0900		462	U+0955
+62	emAtrA	encoded	mark	U+0947	DEVANAGARI VOWEL SIGN E	Vowel_Dependent	0	psts	ऐ	U+0910		31192	U+0947
+63	aimAtrA	encoded	mark	U+0948	DEVANAGARI VOWEL SIGN AI	Vowel_Dependent	0	psts	औ	U+0914		31115	U+0948
+64	EmAtrA	encoded	mark	U+0946	DEVANAGARI VOWEL SIGN SHORT E	Vowel_Dependent	0	psts	ऄ	U+0904		31269	U+0946
+65	repha	shaped	mark	U+F306		Other	0	psts rphf	रृ	U+0930 U+0943		18432	U+0908
+66	rephaanusvAra	shaped	mark	U+F307		Other	0	psts	ईं	U+0908 U+0902		3434	U+0908 U+0902
+67	rephaanunAsika	shaped	mark	U+F308		Other	0	psts	ईँ	U+0908 U+0901		3434	U+0908 U+0901
+68	rephaadhoanunAsika	shaped	mark	U+F309		Other	0	psts	ईऀ	U+0908 U+0900		3434	U+0908 U+0900
+69	anudAtta	encoded	mark	U+0952 U+E009 U+F1A2	DEVANAGARI STRESS SIGN ANUDATTA; ; 	Cantillation_Mark; Other; Other	0	psts	॒	U+0952		3811	U+0952
+70	virAma	encoded	mark	U+094D	DEVANAGARI SIGN VIRAMA	Virama	0	pres	्	U+094D		86797	U+094D
+71	nukta	encoded	mark	U+093C	DEVANAGARI SIGN NUKTA	Nukta	0	akhn pres	ऩ	U+0929		90834	U+093C
+72	umAtrA	encoded	mark	U+0941	DEVANAGARI VOWEL SIGN U	Vowel_Dependent	0		ु	U+0941		2672	U+0941
+73	UmAtrA	encoded	mark	U+0942	DEVANAGARI VOWEL SIGN UU	Vowel_Dependent	0		ू	U+0942		8497	U+0942
+74	RmAtrA	encoded	mark	U+0943	DEVANAGARI VOWEL SIGN VOCALIC R	Vowel_Dependent	0		ृ	U+0943		8203	U+0943
+75	RRmAtrA	encoded	mark	U+0944	DEVANAGARI VOWEL SIGN VOCALIC RR	Vowel_Dependent	0		ॄ	U+0944		8210	U+0944
+76	LmAtrA	encoded	mark	U+0962	DEVANAGARI VOWEL SIGN VOCALIC L	Vowel_Dependent	0		ॢ	U+0962		8364	U+0962
+77	LLmAtrA	encoded	mark	U+0963	DEVANAGARI VOWEL SIGN VOCALIC LL	Vowel_Dependent	0		ॣ	U+0963		8371	U+0963
+78	vattu	shaped	mark	U+F30A		Other	0	blwf pres	ङ्र	U+0919 U+094D U+0930		14696	U+094D
+79	vattu1	pua-only	mark	U+F30B		Other	0					0	U+094D
+80	AmAtrA	encoded	base	U+093E	DEVANAGARI VOWEL SIGN AA	Vowel_Dependent	750	psts	आ	U+0906		66612	U+093E
+81	i1	pua-only	mark	U+F30C		Other	800	pres				0	U+093F
+82	i2	shaped	mark	U+F30D		Other	800	pres	रि	U+0930 U+093F		483	U+093F
+83	i3	shaped	mark	U+F30E		Other	800	pres	ट्कि	U+091F U+094D U+0915 U+093F		672	U+093F
+84	i4	shaped	mark	U+F30F		Other	800	pres	ङि	U+0919 U+093F		941	U+093F
+85	i5	shaped	mark	U+F310		Other	800	pres	टि	U+091F U+093F		1546	U+093F
+86	i6	shaped	mark	U+F311		Other	800	pres	कि	U+0915 U+093F		2334	U+093F
+87	imAtrA	encoded	mark	U+093F	DEVANAGARI VOWEL SIGN I	Vowel_Dependent	800		ि	U+093F		918	U+093F
+88	i8	shaped	mark	U+F312		Other	800	pres	घि	U+0918 U+093F		486	U+093F
+89	i9	shaped	mark	U+F313		Other	800	pres	गि	U+0917 U+093F		1721	U+093F
+90	i10	shaped	mark	U+F314		Other	800	pres	चि	U+091A U+093F		1071	U+093F
+91	i11	shaped	mark	U+F315		Other	800	pres	च्ञि	U+091A U+094D U+091E U+093F		28	U+093F
+92	i12	shaped	mark	U+F316		Other	800	pres	छि	U+091B U+093F		754	U+093F
+93	i13	shaped	mark	U+F317		Other	800	pres	शि	U+0936 U+093F		719	U+093F
+94	i14	shaped	mark	U+F318		Other	800	pres	ञ्चि	U+091E U+094D U+091A U+093F		35	U+093F
+95	i15	shaped	mark	U+F319		Other	800	pres	सि	U+0938 U+093F		176	U+093F
+96	i16	pua-only	mark	U+F31A		Other	800	pres				0	U+093F
+97	i17	shaped	mark	U+F31B		Other	800	pres	ञि	U+091E U+093F		236	U+093F
+98	i18	shaped	mark	U+F31C		Other	800	pres	ञ्रि	U+091E U+094D U+0930 U+093F		141	U+093F
+99	i19	shaped	mark	U+F31D		Other	800	pres	जि	U+091C U+093F		222	U+093F
+100	i20	shaped	mark	U+F31E		Other	800	pres	ब्जि	U+092C U+094D U+091C U+093F		14	U+093F
+101	i21	shaped	mark	U+F31F		Other	750	pres	खि	U+0916 U+093F		8500	U+093F
+102	i22	shaped	mark	U+F320		Other	750	pres	क्थि	U+0915 U+094D U+0925 U+093F		588	U+093F
+103	ImAtrA	encoded	base	U+0940	DEVANAGARI VOWEL SIGN II	Vowel_Dependent	750		ी	U+0940		6237	U+0940
+104	I2	shaped	base	U+F321		Other	750	psts	दी	U+0926 U+0940		533	U+0940
+105	I3	shaped	base	U+F322		Other	750	psts	री	U+0930 U+0940		277	U+0940
+106	I4	shaped	base	U+F323		Other	750	psts	टी	U+091F U+0940		817	U+0940
+107	I5	shaped	base	U+F324		Other	750	psts	छी	U+091B U+0940		202	U+0940
+108	I6	shaped	base	U+F325		Other	750	psts	ठी	U+0920 U+0940		222	U+0940
+109	I7	shaped	base	U+F326		Other	750	psts	ली	U+0932 U+0940		379	U+0940
+110	I8	shaped	base	U+F327		Other	750	psts	ङ्की	U+0919 U+094D U+0915 U+0940		32	U+0940
+111	I9	shaped	base	U+F328		Other	750	psts	ङी	U+0919 U+0940		200	U+0940
+112	I10	shaped	base	U+F329		Other	750	psts	क्ङी	U+0915 U+094D U+0919 U+0940		1	U+0940
+113	I11	shaped	base	U+F32A		Other	750	psts	की	U+0915 U+0940		562	U+0940
+114	I12	shaped	base	U+F32B		Other	750	psts	क्की	U+0915 U+094D U+0915 U+0940		1	U+0940
+115	I13	pua-only	base	U+F32C		Other	750	psts				0	U+0940
+116	candraAmAtrA	encoded	base	U+0949	DEVANAGARI VOWEL SIGN CANDRA O	Vowel_Dependent	750					0	U+0949
+117	OmAtrA	encoded	base	U+094A	DEVANAGARI VOWEL SIGN SHORT O	Vowel_Dependent	750					0	U+094A
+118	omAtrA	encoded	base	U+094B	DEVANAGARI VOWEL SIGN O	Vowel_Dependent	750					0	U+094B
+119	aumAtrA	encoded	base	U+094C	DEVANAGARI VOWEL SIGN AU	Vowel_Dependent	750					0	U+094C
+120	akAra	encoded	base	U+0905	DEVANAGARI LETTER A	Vowel_Independent	2250	psts	ऄ	U+0904		1027	U+0905
+121	candraa	encoded	base	U+0972	DEVANAGARI LETTER CANDRA A	Vowel_Independent	2250					0	U+0972
+122	aE	encoded	base	U+0904	DEVANAGARI LETTER SHORT A	Vowel_Independent	2250					0	U+0904
+123	AkAra	encoded	base	U+0906	DEVANAGARI LETTER AA	Vowel_Independent	3000					0	U+0906
+124	candraA	encoded	base	U+0911	DEVANAGARI LETTER CANDRA O	Vowel_Independent	3000					0	U+0911
+125	OkAra	encoded	base	U+0912	DEVANAGARI LETTER SHORT O	Vowel_Independent	3000					0	U+0912
+126	okAra	encoded	base	U+0913	DEVANAGARI LETTER O	Vowel_Independent	3000					0	U+0913
+127	aukAra	encoded	base	U+0914	DEVANAGARI LETTER AU	Vowel_Independent	3000					0	U+0914
+128	ikAra	encoded	base	U+0907	DEVANAGARI LETTER I	Vowel_Independent	1650	psts	इ	U+0907		91	U+0907
+129	IkAra	encoded	base	U+0908	DEVANAGARI LETTER II	Vowel_Independent	1650		ई	U+0908		67	U+0908
+130	ukAra	encoded	base	U+0909	DEVANAGARI LETTER U	Vowel_Independent	1650		उ	U+0909		79	U+0909
+131	UkAra	encoded	base	U+090A	DEVANAGARI LETTER UU	Vowel_Independent	2350		ऊ	U+090A		79	U+090A
+132	RkAra	encoded	base	U+090B	DEVANAGARI LETTER VOCALIC R	Vowel_Independent	2400	psts	ऋ	U+090B		185	U+090B
+133	RRkAra	encoded	base	U+0960	DEVANAGARI LETTER VOCALIC RR	Vowel_Independent	2400	psts	ॠ	U+0960		185	U+0960
+134	LkAra	encoded	base	U+090C	DEVANAGARI LETTER VOCALIC L	Vowel_Independent	2100	psts	ऌ	U+090C		185	U+090C
+135	LLkAra	encoded	base	U+0961	DEVANAGARI LETTER VOCALIC LL	Vowel_Independent	2150	psts	ॡ	U+0961		185	U+0961
+136	ekAra	encoded	base	U+090F	DEVANAGARI LETTER E	Vowel_Independent	1500	psts	ऍ	U+090D		316	U+090F
+137	candrae	encoded	base	U+090D	DEVANAGARI LETTER CANDRA E	Vowel_Independent	1500					0	U+090D
+138	EkAra	encoded	base	U+090E	DEVANAGARI LETTER SHORT E	Vowel_Independent	1500					0	U+090E
+139	aikAra	encoded	base	U+0910	DEVANAGARI LETTER AI	Vowel_Independent	1500					0	U+0910
+140	akAra1	pua-only	base	U+F100 U+F101 U+F102	; ; 	Other; Other; Other	2150	psts				0	
+141	candraa1	pua-only	base	U+F32D		Other	2150					0	
+142	aE1	pua-only	base	U+F32E		Other	2150					0	
+143	AkAra1	pua-only	base	U+F32F		Other	2900					0	
+144	candraA1	pua-only	base	U+F330		Other	2900					0	
+145	OkAra1	pua-only	base	U+F331		Other	2900					0	
+146	okAra1	pua-only	base	U+F332		Other	2900					0	
+147	aukAra1	pua-only	base	U+F333		Other	2900					0	
+148	RkAra1	pua-only	base	U+F103		Other	2400	psts				0	U+0943
+149	RRkAra1	pua-only	base	U+F105		Other	2400	psts				0	U+0944
+150	RkAra2	pua-only	base	U+F104		Other	2450	psts				0	U+090B
+151	ka	encoded	base	U+0915	DEVANAGARI LETTER KA	Consonant	2200	akhn pres	क	U+0915		75955	U+0915
+152	nuktaka	encoded	base	U+0958	DEVANAGARI LETTER QA	Consonant	2200	akhn pres				0	U+0958
+153	kha	encoded	base	U+0916	DEVANAGARI LETTER KHA	Consonant	2400	akhn pres	ख	U+0916		18015	U+0916
+154	nuktakha	encoded	base	U+0959	DEVANAGARI LETTER KHHA	Consonant	2400	akhn pres				0	U+0959
+155	ga	encoded	base	U+0917	DEVANAGARI LETTER GA	Consonant	1750	akhn pres	ग	U+0917		14099	U+0917
+156	nuktaga	encoded	base	U+095A	DEVANAGARI LETTER GHHA	Consonant	1750	akhn pres				0	U+095A
+157	gha	encoded	base	U+0918	DEVANAGARI LETTER GHA	Consonant	1700	akhn pres	घ	U+0918		7091	U+0918
+158	Ga	encoded	base	U+0919	DEVANAGARI LETTER NGA	Consonant	1900	akhn pres	ङ	U+0919		12640	U+0919
+159	ca	encoded	base	U+091A	DEVANAGARI LETTER CA	Consonant	1800	akhn pres	च	U+091A		4187	U+091A
+160	cha	encoded	base	U+091B	DEVANAGARI LETTER CHA	Consonant	2100	akhn pres	छ	U+091B		6576	U+091B
+161	cha1	shaped	base	U+F334		Other	2100	akhn pres	छ्	U+091B U+094D		5591	U+091B
+162	cha2	pua-only	base	U+F335		Other	2200	akhn pres				0	
+163	ja	encoded	base	U+091C	DEVANAGARI LETTER JA	Consonant	2250	akhn pres	ज	U+091C		7963	U+091C
+164	nuktaja	encoded	base	U+095B	DEVANAGARI LETTER ZA	Consonant	2250	akhn pres				0	U+095B
+165	jha	encoded	base	U+091D	DEVANAGARI LETTER JHA	Consonant	2400	akhn pres	झ	U+091D		7105	U+091D
+166	jha1	pua-only	base	U+F107		Other	2350	akhn pres				0	
+167	jha2	pua-only	base	U+F108 U+F109	; 	Other; Other	2150	akhn pres				0	U+091D
+168	Ya	encoded	base	U+091E	DEVANAGARI LETTER NYA	Consonant	2150	akhn pres	ञ	U+091E		6646	U+091E
+169	Ta	encoded	base	U+091F	DEVANAGARI LETTER TTA	Consonant	1700	akhn pres	ट	U+091F		12491	U+091F
+170	Tha	encoded	base	U+0920	DEVANAGARI LETTER TTHA	Consonant	1750	akhn pres	ठ	U+0920		12491	U+0920
+171	Da	encoded	base	U+0921	DEVANAGARI LETTER DDA	Consonant	1650	akhn pres	ड	U+0921		14464	U+0921
+172	nuktaDa	encoded	base	U+095C	DEVANAGARI LETTER DDDHA	Consonant	1650	akhn pres				0	U+095C
+173	Dha	encoded	base	U+0922	DEVANAGARI LETTER DDHA	Consonant	1700	akhn pres	ढ	U+0922		14471	U+0922
+174	nuktaDha	encoded	base	U+095D	DEVANAGARI LETTER RHA	Consonant	1700	akhn pres				0	U+095D
+175	Na	encoded	base	U+0923	DEVANAGARI LETTER NNA	Consonant	1900	akhn pres	ण	U+0923		6983	U+0923
+176	Na1	pua-only	base	U+F10A		Other	2100	akhn pres				0	
+177	ta	encoded	base	U+0924	DEVANAGARI LETTER TA	Consonant	1650	akhn pres	त	U+0924		6639	U+0924
+178	tha	encoded	base	U+0925	DEVANAGARI LETTER THA	Consonant	1800	akhn pres	थ	U+0925		7084	U+0925
+179	da	encoded	base	U+0926	DEVANAGARI LETTER DA	Consonant	1550	akhn pres	द	U+0926		11390	U+0926
+180	dha	encoded	base	U+0927	DEVANAGARI LETTER DHA	Consonant	1700	akhn pres	ध	U+0927		7091	U+0927
+181	dha1	pua-only	base	U+F10B		Other	1850	akhn pres				0	
+182	na	encoded	base	U+0928	DEVANAGARI LETTER NA	Consonant	1650	akhn pres	न	U+0928		5613	U+0928
+183	nuktana	encoded	base	U+0929	DEVANAGARI LETTER NNNA	Consonant	1650	akhn pres				0	U+0929
+184	pa	encoded	base	U+092A	DEVANAGARI LETTER PA	Consonant	1600	akhn pres	प	U+092A		7098	U+092A
+185	pha	encoded	base	U+092B	DEVANAGARI LETTER PHA	Consonant	2200	akhn pres	फ	U+092B		8631	U+092B
+186	nuktapha	encoded	base	U+095E	DEVANAGARI LETTER FA	Consonant	2200	akhn pres				0	U+095E
+187	ba	encoded	base	U+092C	DEVANAGARI LETTER BA	Consonant	1600	akhn pres	ब	U+092C		6983	U+092C
+188	bha	encoded	base	U+092D	DEVANAGARI LETTER BHA	Consonant	1800	akhn pres	भ	U+092D		4295	U+092D
+189	bha1	pua-only	base	U+F10C U+F10D	; 	Other; Other	1850	akhn pres				0	
+190	ma	encoded	base	U+092E	DEVANAGARI LETTER MA	Consonant	1800	akhn pres	म	U+092E		3711	U+092E
+191	ya	encoded	base	U+092F	DEVANAGARI LETTER YA	Consonant	1750	akhn pres	य	U+092F		7550	U+092F
+192	nuktaya	encoded	base	U+095F	DEVANAGARI LETTER YYA	Consonant	1750	akhn pres				0	U+095F
+193	ra	encoded	base	U+0930	DEVANAGARI LETTER RA	Consonant	1300	akhn pres	र	U+0930		8097	U+0930
+194	nuktara	encoded	base	U+0931	DEVANAGARI LETTER RRA	Consonant	1300	akhn pres				0	U+0931
+195	la	encoded	base	U+0932	DEVANAGARI LETTER LA	Consonant	2100	akhn pres	ल	U+0932		5452	U+0932
+196	la1	pua-only	base	U+F10E		Other	2200	akhn pres				0	
+197	La	encoded	base	U+0933	DEVANAGARI LETTER LLA	Consonant	2200	akhn pres	ळ	U+0933		7059	U+0933
+198	nuktaLa	encoded	base	U+0934	DEVANAGARI LETTER LLLA	Consonant	2200	akhn pres				0	U+0934
+199	va	encoded	base	U+0935	DEVANAGARI LETTER VA	Consonant	1600	akhn pres	व	U+0935		6240	U+0935
+200	za	encoded	base	U+0936	DEVANAGARI LETTER SHA	Consonant	1950	akhn pres	श	U+0936		6912	U+0936
+201	za1	pua-only	base	U+F110 U+F111	; 	Other; Other	1950	akhn pres				0	
+202	za2	pua-only	base	U+F336		Other	1900	akhn pres				0	U+0936
+203	Sa	encoded	base	U+0937	DEVANAGARI LETTER SSA	Consonant	1600	akhn pres	ष	U+0937		6990	U+0937
+204	sa	encoded	base	U+0938	DEVANAGARI LETTER SA	Consonant	2050	akhn pres	स	U+0938		7084	U+0938
+205	ha	encoded	base	U+0939	DEVANAGARI LETTER HA	Consonant	1550	akhn pres	ह	U+0939		6546	U+0939
+206	kSa	shaped	base	U+F337		Other	2050	akhn pres	क्ष	U+0915 U+094D U+0937		108	U+0915 U+094D U+0937
+207	kSa1	pua-only	base	U+F106		Other	1950	akhn pres				0	
+208	jYa	shaped	base	U+F338		Other	1850	akhn pres psts	क्ज्ञ	U+0915 U+094D U+091C U+094D U+091E		23	U+091C U+094D U+091E
+209	jYa1	shaped	base	U+F339		Other	1900	akhn pres	ज्ञ	U+091C U+094D U+091E		85	U+091C U+094D U+091E
+210	zha	encoded	base	U+0979	DEVANAGARI LETTER ZHA	Consonant	1950		ॹ	U+0979		9154	U+0979
+211	yya	encoded	base	U+097A	DEVANAGARI LETTER HEAVY YA	Consonant	1750		ॺ	U+097A		9154	U+097A
+212	GGA	encoded	base	U+097B	DEVANAGARI LETTER GGA	Consonant	1750		ॻ	U+097B		20544	U+097B
+213	JJA	encoded	base	U+097C	DEVANAGARI LETTER JJA	Consonant	1950		ॼ	U+097C		20544	U+097C
+214	glottalstop	encoded	base	U+097D	DEVANAGARI LETTER GLOTTAL STOP	Consonant	1750		ॽ	U+097D		20544	U+097D
+215	DDA	encoded	base	U+097E	DEVANAGARI LETTER DDDA	Consonant	1600		ॾ	U+097E		20544	U+097E
+216	BBA	encoded	base	U+097F	DEVANAGARI LETTER BBA	Consonant	1600		ॿ	U+097F		20544	U+097F
+217	ardhak	shaped	base	U+F33A		Other	1550	half pres	क्ख	U+0915 U+094D U+0916		8015	U+0915 U+094D
+218	ardhakh	shaped	base	U+F33B		Other	1700	half pres	ख्क	U+0916 U+094D U+0915		11296	U+0916 U+094D
+219	ardhag	shaped	base	U+F33C		Other	1000	half pres	ग्क	U+0917 U+094D U+0915		11282	U+0917 U+094D
+220	ardhagh	shaped	base	U+F33D		Other	1000	half pres	घ्क	U+0918 U+094D U+0915		11165	U+0918 U+094D
+221	ardhac	shaped	base	U+F33E		Other	1100	half pres	च्क	U+091A U+094D U+0915		7941	U+091A U+094D
+222	ardhaj	shaped	base	U+F33F		Other	1550	half pres	ज्क	U+091C U+094D U+0915		10403	U+091C U+094D
+223	ardhajh	shaped	base	U+F340		Other	1650	half pres	झ्क	U+091D U+094D U+0915		11165	U+091D U+094D
+224	ardhajh1	pua-only	base	U+F341		Other	1700	half pres				0	
+225	ardhajh2	pua-only	base	U+F342		Other	1550	half pres				0	U+091D U+094D
+226	ardhaY	shaped	base	U+F343		Other	1400	half pres	ञ्क	U+091E U+094D U+0915		10276	U+091E U+094D
+227	ardhaN	shaped	base	U+F344		Other	1150	half pres	ण्क	U+0923 U+094D U+0915		11048	U+0923 U+094D
+228	ardhaN1	pua-only	base	U+F345		Other	1400	half pres				0	
+229	ardhat	shaped	base	U+F346		Other	900	half pres	त्क	U+0924 U+094D U+0915		10573	U+0924 U+094D
+230	ardhath	shaped	base	U+F347		Other	1100	half pres	थ्क	U+0925 U+094D U+0915		11165	U+0925 U+094D
+231	ardhadh	shaped	base	U+F348		Other	1000	half pres	ध्क	U+0927 U+094D U+0915		11165	U+0927 U+094D
+232	ardhadh1	pua-only	base	U+F349		Other	1150	half pres				0	
+233	ardhan	shaped	base	U+F34A		Other	900	half pres	न्क	U+0928 U+094D U+0915		7950	U+0928 U+094D
+234	ardhap	shaped	base	U+F34B		Other	900	half pres	प्क	U+092A U+094D U+0915		10347	U+092A U+094D
+235	ardhaph	shaped	base	U+F34C		Other	1550	half pres	फ्क	U+092B U+094D U+0915		10975	U+092B U+094D
+236	ardhab	shaped	base	U+F34D		Other	900	half pres	ब्क	U+092C U+094D U+0915		10606	U+092C U+094D
+237	ardhabh	shaped	base	U+F34E		Other	1050	half pres	भ्क	U+092D U+094D U+0915		11058	U+092D U+094D
+238	ardhabh1	pua-only	base	U+F34F		Other	1100	half pres				0	
+239	ardham	shaped	base	U+F350		Other	1050	half pres	म्क	U+092E U+094D U+0915		11056	U+092E U+094D
+240	ardhay	shaped	base	U+F351		Other	1050	half pres	य्क	U+092F U+094D U+0915		9731	U+092F U+094D
+241	ardhar	shaped	base	U+F352		Other	900	akhn half pres psts	ऱ्क	U+0931 U+094D U+0915		560	U+090B
+242	ardhal	shaped	base	U+F353		Other	1500	half pres	ल्क	U+0932 U+094D U+0915		10822	U+0932 U+094D
+243	ardhal1	pua-only	base	U+F354		Other	1500	half pres				0	
+244	ardhaL	shaped	base	U+F355		Other	1750	half pres	ळ्क	U+0933 U+094D U+0915		11525	U+0933 U+094D
+245	ardhav	shaped	base	U+F356		Other	900	half pres	व्क	U+0935 U+094D U+0915		10603	U+0935 U+094D
+246	ardhaz	shaped	base	U+F357		Other	1200	half pres	श्क	U+0936 U+094D U+0915		10604	U+0936 U+094D
+247	ardhaz1	pua-only	base	U+F358		Other	1200	half pres				0	
+248	ardhaz2	pua-only	base	U+F359		Other	1200	pres				0	U+0936 U+094D
+249	ardhaS	shaped	base	U+F35A		Other	900	half pres	ष्क	U+0937 U+094D U+0915		9937	U+0937 U+094D
+250	ardhas	shaped	base	U+F35B		Other	1300	half pres	स्क	U+0938 U+094D U+0915		10601	U+0938 U+094D
+251	ardhah	shaped	base	U+F35C		Other	1350	half pres	ह्क	U+0939 U+094D U+0915		10381	U+0939 U+094D
+252	ardhakS	shaped	base	U+F35D		Other	1300	half pres	क्ष्क	U+0915 U+094D U+0937 U+094D U+0915		119	U+0915 U+094D U+0937 U+094D
+253	ardhakS1	pua-only	base	U+F35E		Other	1250	half pres				0	
+254	ardhajY	shaped	base	U+F35F		Other	1100	half pres psts	क्ज्ञ्क	U+0915 U+094D U+091C U+094D U+091E U+094D U+0915		23	U+091C U+094D U+091E U+094D
+255	ardhajY1	shaped	base	U+F360		Other	1200	half pres	ज्ञ्क	U+091C U+094D U+091E U+094D U+0915		96	U+091C U+094D U+091E U+094D
+256	ardhazh	shaped	base	U+F361		Other	1350	half	ॹ्क	U+0979 U+094D U+0915		11551	U+0979 U+094D
+257	ardhayy	shaped	base	U+F362		Other	1050	half	ॺ्क	U+097A U+094D U+0915		11551	U+097A U+094D
+258	kra	shaped	base	U+F363		Other	2200	akhn pres vatu	क्र	U+0915 U+094D U+0930		1265	U+0915 U+094D
+259	khra	shaped	base	U+F364		Other	2400	akhn pres vatu	ख्र	U+0916 U+094D U+0930		1288	U+0916 U+094D
+260	gra	shaped	base	U+F365		Other	1750	akhn pres vatu	ग्र	U+0917 U+094D U+0930		1288	U+0917 U+094D
+261	ghra	shaped	base	U+F366		Other	1700	akhn pres vatu	घ्र	U+0918 U+094D U+0930		1287	U+0918 U+094D
+262	cra	shaped	base	U+F367		Other	1800	akhn pres vatu	च्र	U+091A U+094D U+0930		1264	U+091A U+094D
+263	jra	shaped	base	U+F368		Other	1950	akhn pres vatu	ज्र	U+091C U+094D U+0930		1265	U+091C U+094D
+264	jhra	shaped	base	U+F369		Other	2600	akhn pres vatu	झ्र	U+091D U+094D U+0930		1287	U+091D U+094D
+265	jhra1	pua-only	base	U+F36A		Other	2350	akhn pres vatu				0	
+266	Yra	shaped	base	U+F36B		Other	2200	akhn pres vatu	ञ्र	U+091E U+094D U+0930		1286	U+091E U+094D
+267	Nra	shaped	base	U+F36C		Other	1900	akhn pres vatu	ण्र	U+0923 U+094D U+0930		1287	U+0923 U+094D
+268	Nra1	pua-only	base	U+F36D		Other	2150	akhn pres vatu				0	
+269	tra	shaped	base	U+F36E		Other	1650	akhn pres vatu	त्र	U+0924 U+094D U+0930		1264	U+0924 U+094D
+270	thra	shaped	base	U+F36F		Other	1800	akhn pres vatu	थ्र	U+0925 U+094D U+0930		1287	U+0925 U+094D
+271	dra	shaped	base	U+F370		Other	1550	akhn pres vatu	द्र	U+0926 U+094D U+0930		1401	U+0926
+272	dhra	shaped	base	U+F371		Other	1700	akhn pres vatu	ध्र	U+0927 U+094D U+0930		1287	U+0927 U+094D
+273	dhra1	pua-only	base	U+F372		Other	1850	akhn pres vatu				0	
+274	nra	shaped	base	U+F373		Other	1750	akhn pres vatu	न्र	U+0928 U+094D U+0930		1287	U+0928 U+094D
+275	pra	shaped	base	U+F374		Other	1600	akhn pres vatu	प्र	U+092A U+094D U+0930		1287	U+092A U+094D
+276	phra	shaped	base	U+F375		Other	2200	akhn pres vatu	फ्र	U+092B U+094D U+0930		1288	U+092B U+094D
+277	bra	shaped	base	U+F376		Other	1600	akhn pres vatu	ब्र	U+092C U+094D U+0930		1287	U+092C U+094D
+278	bhra	shaped	base	U+F377		Other	1800	akhn pres vatu	भ्र	U+092D U+094D U+0930		1287	U+092D U+094D
+279	bhra1	pua-only	base	U+F378		Other	1850	akhn pres vatu				0	
+280	mra	shaped	base	U+F379		Other	1800	akhn pres vatu	म्र	U+092E U+094D U+0930		1287	U+092E U+094D
+281	yra	shaped	base	U+F37A		Other	1750	akhn pres vatu	य्र	U+092F U+094D U+0930		1295	U+092F U+094D
+282	lra	shaped	base	U+F37B		Other	2200	akhn pres vatu	ल्र	U+0932 U+094D U+0930		1287	U+0932 U+094D
+283	vra	shaped	base	U+F37C		Other	1600	akhn pres vatu	व्र	U+0935 U+094D U+0930		1287	U+0935 U+094D
+284	zra	shaped	base	U+F37D		Other	1950	akhn pres vatu	श्र	U+0936 U+094D U+0930		1287	U+0936 U+094D
+285	Sra	shaped	base	U+F37E		Other	1600	akhn pres vatu	ष्र	U+0937 U+094D U+0930		1286	U+0937 U+094D
+286	sra	shaped	base	U+F37F		Other	2150	akhn pres vatu	स्र	U+0938 U+094D U+0930		1287	U+0938 U+094D
+287	hra	shaped	base	U+F380		Other	1700	akhn pres vatu	ह्र	U+0939 U+094D U+0930		1287	U+0939 U+094D
+288	hra1	pua-only	base	U+F381		Other	1600	akhn pres				0	U+0939 U+094D
+289	kSra	shaped	base	U+F382		Other	2250	akhn pres vatu	क्ष्र	U+0915 U+094D U+0937 U+094D U+0930		1	U+0915 U+094D U+0937 U+094D
+290	kSra1	pua-only	base	U+F383		Other	1800	akhn pres vatu				0	
+291	jYra	pua-only	base	U+F384		Other	1700	akhn pres vatu				0	U+091C U+094D U+091E U+094D
+292	jYra1	shaped	base	U+F385		Other	1750	akhn pres vatu	ज्ञ्र	U+091C U+094D U+091E U+094D U+0930		1	U+091C U+094D U+091E U+094D
+293	ardhakr	shaped	base	U+F386		Other	1550	pres vatu	क्र्क	U+0915 U+094D U+0930 U+094D U+0915		100	U+0915 U+094D U+094D
+294	ardhakhr	shaped	base	U+F387		Other	1700	pres vatu	ख्र्क	U+0916 U+094D U+0930 U+094D U+0915		124	U+0916 U+094D U+094D
+295	ardhagr	shaped	base	U+F388		Other	1050	pres vatu	ग्र्ख	U+0917 U+094D U+0930 U+094D U+0916		66	U+0917 U+094D U+094D
+296	ardhaghr	shaped	base	U+F389		Other	1000	pres vatu	घ्र्ख	U+0918 U+094D U+0930 U+094D U+0916		66	U+0918 U+094D U+094D
+297	ardhacr	shaped	base	U+F38A		Other	1100	pres vatu	च्र्क	U+091A U+094D U+0930 U+094D U+0915		100	U+091A U+094D U+094D
+298	ardhajr	shaped	base	U+F38B		Other	1700	pres vatu	ज्र्ख	U+091C U+094D U+0930 U+094D U+0916		66	U+091C U+094D U+094D
+299	ardhajhr	shaped	base	U+F38C		Other	1800	pres vatu	झ्र्ख	U+091D U+094D U+0930 U+094D U+0916		66	U+091D U+094D U+094D
+300	ardhajhr1	pua-only	base	U+F38D		Other	1700	pres vatu				0	
+301	ardhaYr	shaped	base	U+F38E		Other	1500	pres vatu	ञ्र्ख	U+091E U+094D U+0930 U+094D U+0916		66	U+091E U+094D U+094D
+302	ardhaNr	shaped	base	U+F38F		Other	1200	pres vatu	ण्र्ख	U+0923 U+094D U+0930 U+094D U+0916		66	U+0923 U+094D U+094D
+303	ardhaNr1	pua-only	base	U+F390		Other	1450	pres vatu				0	
+304	ardhatr	shaped	base	U+F391		Other	900	pres vatu	त्र्क	U+0924 U+094D U+0930 U+094D U+0915		100	U+0924 U+094D U+094D
+305	ardhathr	shaped	base	U+F392		Other	1100	pres vatu	थ्र्ख	U+0925 U+094D U+0930 U+094D U+0916		66	U+0925 U+094D U+094D
+306	ardhadhr	shaped	base	U+F393		Other	1000	pres vatu	ध्र्ख	U+0927 U+094D U+0930 U+094D U+0916		66	U+0927 U+094D U+094D
+307	ardhadhr1	pua-only	base	U+F394		Other	1200	pres vatu				0	
+308	ardhanr	shaped	base	U+F395		Other	1000	pres vatu	न्र्क	U+0928 U+094D U+0930 U+094D U+0915		123	U+0928 U+094D U+094D
+309	ardhapr	shaped	base	U+F396		Other	900	pres vatu	प्र्क	U+092A U+094D U+0930 U+094D U+0915		123	U+092A U+094D U+094D
+310	ardhaphr	shaped	base	U+F397		Other	1600	pres vatu	फ्र्क	U+092B U+094D U+0930 U+094D U+0915		124	U+092B U+094D U+094D
+311	ardhabr	shaped	base	U+F398		Other	900	pres vatu	ब्र्क	U+092C U+094D U+0930 U+094D U+0915		123	U+092C U+094D U+094D
+312	ardhabhr	shaped	base	U+F399		Other	1100	pres vatu	भ्र्क	U+092D U+094D U+0930 U+094D U+0915		123	U+092D U+094D U+094D
+313	ardhabhr1	pua-only	base	U+F39A		Other	1150	pres vatu				0	
+314	ardhamr	shaped	base	U+F39B		Other	1100	pres vatu	म्र्क	U+092E U+094D U+0930 U+094D U+0915		123	U+092E U+094D U+094D
+315	ardhayr	shaped	base	U+F39C		Other	1050	pres vatu	य्र्ख	U+092F U+094D U+0930 U+094D U+0916		66	U+092F U+094D U+094D
+316	ardhalr	shaped	base	U+F39D		Other	1500	pres vatu	ल्र्क	U+0932 U+094D U+0930 U+094D U+0915		123	U+0932 U+094D U+094D
+317	ardhavr	shaped	base	U+F39E		Other	900	pres vatu	व्र्क	U+0935 U+094D U+0930 U+094D U+0915		123	U+0935 U+094D U+094D
+318	ardhazr	shaped	base	U+F39F		Other	1200	pres vatu	श्र्क	U+0936 U+094D U+0930 U+094D U+0915		123	U+0936 U+094D U+094D
+319	ardhaSr	shaped	base	U+F3A0		Other	900	pres vatu	ष्र्क	U+0937 U+094D U+0930 U+094D U+0915		122	U+0937 U+094D U+094D
+320	ardhasr	shaped	base	U+F3A1		Other	1450	pres vatu	स्र्क	U+0938 U+094D U+0930 U+094D U+0915		123	U+0938 U+094D U+094D
+321	ardhahr	shaped	base	U+F3A2		Other	1350	pres vatu	ह्र्क	U+0939 U+094D U+0930 U+094D U+0915		122	U+0939 U+094D U+094D
+322	ardhahr1	pua-only	base	U+F3A3		Other	1400	pres				0	U+0939 U+094D U+094D
+323	ardhakSr	pua-only	base	U+F3A4		Other	1550	pres vatu				0	U+0915 U+094D U+0937 U+094D U+094D
+324	ardhakSr1	pua-only	base	U+F3A5		Other	1550	pres vatu				0	
+325	ardhajYr	pua-only	base	U+F3A6		Other	1350	pres psts vatu				0	U+091C U+094D U+091E U+094D U+094D
+326	ardhajYr1	pua-only	base	U+F3A7		Other	1400	pres vatu				0	U+091C U+094D U+091E U+094D U+094D
+327	ardhagn1	shaped	base	U+F3A8		Other	900	pres	ग्न्क	U+0917 U+094D U+0928 U+094D U+0915		54	U+0917 U+094D U+0928 U+094D
+328	ardhagr1	shaped	base	U+F3A9		Other	1000	pres	ग्र्क	U+0917 U+094D U+0930 U+094D U+0915		58	U+0917 U+094D U+094D
+329	ardhaghn1	shaped	base	U+F3AA		Other	950	pres	घ्न्क	U+0918 U+094D U+0928 U+094D U+0915		54	U+0918 U+094D U+0928 U+094D
+330	ardhaghr1	shaped	base	U+F3AB		Other	950	pres	घ्र्क	U+0918 U+094D U+0930 U+094D U+0915		57	U+0918 U+094D U+094D
+331	ardhacr1	pua-only	base	U+F3AC		Other	1150					0	
+332	ardhajr1	shaped	base	U+F3AD		Other	1550	pres	ज्र्क	U+091C U+094D U+0930 U+094D U+0915		56	U+091C U+094D U+094D
+333	ardhajhr11	shaped	base	U+F3AE		Other	1650	pres	झ्र्क	U+091D U+094D U+0930 U+094D U+0915		57	U+091D U+094D U+094D
+334	ardhaYr1	shaped	base	U+F3AF		Other	1400	pres	ञ्र्क	U+091E U+094D U+0930 U+094D U+0915		56	U+091E U+094D U+094D
+335	ardhaNn11	shaped	base	U+F3B0		Other	1200	pres	ण्न्क	U+0923 U+094D U+0928 U+094D U+0915		53	U+0923 U+094D U+0928 U+094D
+336	ardhaNr11	shaped	base	U+F3B1		Other	1150	pres	ण्र्क	U+0923 U+094D U+0930 U+094D U+0915		57	U+0923 U+094D U+094D
+337	ardhathn1	shaped	base	U+F3B2		Other	1100	pres	थ्न्क	U+0925 U+094D U+0928 U+094D U+0915		54	U+0925 U+094D U+0928 U+094D
+338	ardhathr1	shaped	base	U+F3B3		Other	1100	pres	थ्र्क	U+0925 U+094D U+0930 U+094D U+0915		57	U+0925 U+094D U+094D
+339	ardhadhn2	shaped	base	U+F3B4		Other	950	pres	ध्न्क	U+0927 U+094D U+0928 U+094D U+0915		54	U+0927 U+094D U+0928 U+094D
+340	ardhadhn12	pua-only	base	U+F3B5		Other	1150	pres				0	
+341	ardhadhr2	shaped	base	U+F3B6		Other	950	pres	ध्र्क	U+0927 U+094D U+0930 U+094D U+0915		57	U+0927 U+094D U+094D
+342	ardhadhr12	pua-only	base	U+F3B7		Other	1150	pres				0	
+343	ardhabr1	pua-only	base	U+F3B8		Other	900					0	
+344	ardhayr1	shaped	base	U+F3B9		Other	1050	pres	य्र्क	U+092F U+094D U+0930 U+094D U+0915		58	U+092F U+094D U+094D
+345	ardhavr1	pua-only	base	U+F3BA		Other	950					0	
+346	ardhakSr11	shaped	base	U+F3BB		Other	1450	pres	क्ष्र्क	U+0915 U+094D U+0937 U+094D U+0930 U+094D U+0915		1	U+0915 U+094D U+0937 U+094D U+094D
+347	ardhakSr12	pua-only	base	U+F3BC		Other	1300	pres				0	
+348	ardhajYr11	pua-only	base	U+F3BD		Other	1150	pres psts				0	U+091C U+094D U+091E U+094D U+094D
+349	ardhajYr12	shaped	base	U+F3BE		Other	1200	pres	ज्ञ्र्क	U+091C U+094D U+091E U+094D U+0930 U+094D U+0915		1	U+091C U+094D U+091E U+094D U+094D
+350	paraca	shaped	base	U+F3BF		Other	1650	psts	ख्च	U+0916 U+094D U+091A		2252	U+091A
+351	paracca	shaped	base	U+F3C0		Other	2550	psts	क्च्च	U+0915 U+094D U+091A U+094D U+091A		23	U+091A U+094D U+091A
+352	paraccra	pua-only	base	U+F3C1		Other	2550	psts				0	U+091A U+094D U+091A U+094D
+353	paracra	shaped	base	U+F3C2		Other	1650	psts	क्च्र	U+0915 U+094D U+091A U+094D U+0930		22	U+091A U+094D
+354	paracna	shaped	base	U+F3C3		Other	1650	psts	क्च्न	U+0915 U+094D U+091A U+094D U+0928		23	U+091A U+094D U+0928
+355	parabha	shaped	base	U+F3C4		Other	1800	psts	क्भ	U+0915 U+094D U+092D		2803	U+092D
+356	parabha1	pua-only	base	U+F3C5		Other	1850	psts				0	
+357	parama	shaped	base	U+F3C6		Other	1800	psts	ख्म	U+0916 U+094D U+092E		2311	U+092E
+358	paraLa	shaped	base	U+F3C7		Other	2300	psts	क्ळ	U+0915 U+094D U+0933		2765	U+0933
+359	paraza1	pua-only	base	U+F3C8		Other	1950	psts				0	
+360	parakta	shaped	base	U+F3C9		Other	2150	psts	क्क्त	U+0915 U+094D U+0915 U+094D U+0924		23	U+0915 U+094D U+0924
+361	paraktya	pua-only	base	U+F3CA		Other	3000	psts				0	U+0915 U+094D U+0924 U+094D U+092F
+362	paraktra	pua-only	base	U+F3CB		Other	2200	psts				0	U+0915 U+094D U+0924 U+094D
+363	paraktrya	pua-only	base	U+F3CC		Other	3050	psts				0	U+0915 U+094D U+0924 U+094D U+094D U+092F
+364	paraktna	pua-only	base	U+F3CD		Other	2250	psts				0	U+0915 U+094D U+0924 U+094D U+0928
+365	paraktnya	pua-only	base	U+F3CE		Other	3100	psts				0	U+0915 U+094D U+0924 U+094D U+0928 U+094D U+092F
+366	paraktva	pua-only	base	U+F3CF		Other	2300	psts				0	U+0915 U+094D U+0924 U+094D U+0935
+367	paraktvya	pua-only	base	U+F3D0		Other	3150	psts				0	U+0915 U+094D U+0924 U+094D U+0935 U+094D U+092F
+368	parakra	shaped	base	U+F3D1		Other	2200	psts	ख्क्र	U+0916 U+094D U+0915 U+094D U+0930		22	U+0915 U+094D
+369	parakrya	pua-only	base	U+F3D2		Other	3100	psts				0	U+0915 U+094D U+094D U+092F
+370	parajja	pua-only	base	U+F3D3		Other	3150					0	
+371	parajra	shaped	base	U+F3D4		Other	1900	psts	क्ज्र	U+0915 U+094D U+091C U+094D U+0930		21	U+091C U+094D
+372	parajna	shaped	base	U+F3D5		Other	1900	psts	क्ज्न	U+0915 U+094D U+091C U+094D U+0928		23	U+091C U+094D U+0928
+373	paratta	shaped	base	U+F3D6		Other	1800	psts	क्त्त	U+0915 U+094D U+0924 U+094D U+0924		23	U+0924 U+094D U+0924
+374	parattna	pua-only	base	U+F3D7		Other	1800	psts				0	U+0924 U+094D U+0924 U+094D U+0928
+375	parattra	pua-only	base	U+F3D8		Other	1850	psts				0	U+0924 U+094D U+0924 U+094D
+376	parattva	pua-only	base	U+F3D9		Other	1850	psts				0	U+0924 U+094D U+0924 U+094D U+0935
+377	paratra	shaped	base	U+F3DA		Other	1700	psts	ख्त्र	U+0916 U+094D U+0924 U+094D U+0930		18	U+0924 U+094D
+378	paradbya	pua-only	base	U+F3DB		Other	2450	psts				0	U+0926 U+094D U+092C U+094D U+092F
+379	paradbha	shaped	base	U+F3DC		Other	1550	psts	क्द्भ	U+0915 U+094D U+0926 U+094D U+092D		23	U+0926 U+094D U+092D
+380	paradbha1	pua-only	base	U+F3DD		Other	1550	psts				0	
+381	paradbhya	pua-only	base	U+F3DE		Other	2450	psts				0	U+0926 U+094D U+092D U+094D U+092F
+382	paradbhya1	pua-only	base	U+F3DF		Other	2450	psts				0	
+383	paradbhra	pua-only	base	U+F3E0		Other	1550	psts				0	U+0926 U+094D U+092D U+094D
+384	paradbhra1	pua-only	base	U+F3E1		Other	1550	psts				0	
+385	paradnya	pua-only	base	U+F3E2		Other	2000	psts				0	U+0926 U+094D U+0928 U+094D U+092F
+386	paradma	shaped	base	U+F3E3		Other	2150	psts	क्द्म	U+0915 U+094D U+0926 U+094D U+092E		23	U+0926 U+094D U+092E
+387	paradya	shaped	base	U+F3E4		Other	2000	psts	क्द्य	U+0915 U+094D U+0926 U+094D U+092F		23	U+0926 U+094D U+092F
+388	paradrya	pua-only	base	U+F3E5		Other	2000	psts				0	U+0926 U+094D U+092F
+389	paradvya	pua-only	base	U+F3E6		Other	2450	psts				0	U+0926 U+094D U+0935 U+094D U+092F
+390	paranna	shaped	base	U+F3E7		Other	1750	psts	क्न्न	U+0915 U+094D U+0928 U+094D U+0928		23	U+0928 U+094D U+0928
+391	paraptra	pua-only	base	U+F3E8		Other	1550	psts				0	U+092A U+094D U+0924 U+094D
+392	ardhaparac	shaped	base	U+F3E9		Other	950	psts	ख्च्क	U+0916 U+094D U+091A U+094D U+0915		2313	U+091A U+094D
+393	ardhaparacc	shaped	base	U+F3EA		Other	1850	psts	ख्च्च्क	U+0916 U+094D U+091A U+094D U+091A U+094D U+0915		19	U+091A U+094D U+091A U+094D
+394	ardhaparacr	shaped	base	U+F3EB		Other	950	psts	क्च्र्क	U+0915 U+094D U+091A U+094D U+0930 U+094D U+0915		23	U+091A U+094D U+094D
+395	ardhaparacn	shaped	base	U+F3EC		Other	950	psts	ख्च्न्क	U+0916 U+094D U+091A U+094D U+0928 U+094D U+0915		19	U+091A U+094D U+0928 U+094D
+396	ardhaparaz1	pua-only	base	U+F3ED		Other	1200	psts				0	
+397	ardhaparakt	shaped	base	U+F3EE		Other	1600	psts	क्क्त्क	U+0915 U+094D U+0915 U+094D U+0924 U+094D U+0915		23	U+0915 U+094D U+0924 U+094D
+398	ardhaparaktr	pua-only	base	U+F3EF		Other	1650	psts				0	U+0915 U+094D U+0924 U+094D U+094D
+399	ardhaparaktn	pua-only	base	U+F3F0		Other	1700	psts				0	U+0915 U+094D U+0924 U+094D U+0928 U+094D
+400	ardhaparaktv	pua-only	base	U+F3F1		Other	1750	psts				0	U+0915 U+094D U+0924 U+094D U+0935 U+094D
+401	ardhaparakr	shaped	base	U+F3F2		Other	1550	psts	क्क्र्क	U+0915 U+094D U+0915 U+094D U+0930 U+094D U+0915		23	U+0915 U+094D U+094D
+402	ardhaparatt	shaped	base	U+F3F3		Other	1100	psts	ख्त्त्क	U+0916 U+094D U+0924 U+094D U+0924 U+094D U+0915		19	U+0924 U+094D U+0924 U+094D
+403	ardhaparattn	pua-only	base	U+F3F4		Other	1100	psts				0	U+0924 U+094D U+0924 U+094D U+0928 U+094D
+404	ardhaparattr	pua-only	base	U+F3F5		Other	1100	psts				0	U+0924 U+094D U+0924 U+094D U+094D
+405	ardhaparatr	shaped	base	U+F3F6		Other	950	psts	ख्त्र्क	U+0916 U+094D U+0924 U+094D U+0930 U+094D U+0915		18	U+0924 U+094D U+094D
+406	ardhaparann	shaped	base	U+F3F7		Other	1000	psts	ळ्न्न्क	U+0933 U+094D U+0928 U+094D U+0928 U+094D U+0915		1	U+0928 U+094D U+0928 U+094D
+407	ardhaparaptr	pua-only	base	U+F3F8		Other	800	psts				0	U+092A U+094D U+0924 U+094D U+094D
+408	kka	shaped	base	U+F3F9		Other	2200	pres	क्क	U+0915 U+094D U+0915		1554	U+0915 U+094D U+0915
+409	kkna	shaped	base	U+F3FA		Other	2200	pres	क्क्न	U+0915 U+094D U+0915 U+094D U+0928		1	U+0915 U+094D U+0915 U+094D U+0928
+410	kkra	shaped	base	U+F3FB		Other	2200	pres	क्क्र	U+0915 U+094D U+0915 U+094D U+0930		1	U+0915 U+094D U+0915 U+094D
+411	kGa	shaped	base	U+F3FC		Other	2100	pres	क्ङ	U+0915 U+094D U+0919		148	U+0915 U+094D U+0919
+412	kca	shaped	base	U+F3FD		Other	2250	pres	क्च	U+0915 U+094D U+091A		92	U+0915 U+094D U+091A
+413	kcya	shaped	base	U+F3FE		Other	3050	pres	क्च्य	U+0915 U+094D U+091A U+094D U+092F		1	U+0915 U+094D U+091A U+094D U+092F
+414	kta	shaped	base	U+F3FF		Other	2400	pres	क्त	U+0915 U+094D U+0924		85	U+0915 U+094D U+0924
+415	ktya	shaped	base	U+F400		Other	3250	pres	क्त्य	U+0915 U+094D U+0924 U+094D U+092F		1	U+0915 U+094D U+0924 U+094D U+092F
+416	ktna	shaped	base	U+F401		Other	2500	pres	क्त्न	U+0915 U+094D U+0924 U+094D U+0928		1	U+0915 U+094D U+0924 U+094D U+0928
+417	ktnya	shaped	base	U+F402		Other	3400	pres	क्त्न्य	U+0915 U+094D U+0924 U+094D U+0928 U+094D U+092F		0	U+0915 U+094D U+0924 U+094D U+0928 U+094D U+092F
+418	ktra	shaped	base	U+F403		Other	2300	pres	क्त्र	U+0915 U+094D U+0924 U+094D U+0930		1	U+0915 U+094D U+0924 U+094D
+419	ktrya	pua-only	base	U+F404		Other	3200	pres				0	U+0915 U+094D U+0924 U+094D U+094D U+092F
+420	ktva	shaped	base	U+F405		Other	2650	pres	क्त्व	U+0915 U+094D U+0924 U+094D U+0935		1	U+0915 U+094D U+0924 U+094D U+0935
+421	ktvya	shaped	base	U+F406		Other	3500	pres	क्त्व्य	U+0915 U+094D U+0924 U+094D U+0935 U+094D U+092F		0	U+0915 U+094D U+0924 U+094D U+0935 U+094D U+092F
+422	kna	shaped	base	U+F407		Other	2200	pres	क्न	U+0915 U+094D U+0928		107	U+0915 U+094D U+0928
+423	knya	shaped	base	U+F408		Other	3100	pres	क्न्य	U+0915 U+094D U+0928 U+094D U+092F		1	U+0915 U+094D U+0928 U+094D U+092F
+424	kma	shaped	base	U+F409		Other	3100	pres	क्म	U+0915 U+094D U+092E		108	U+0915 U+094D U+092E
+425	kmya	shaped	base	U+F40A		Other	3900	pres	क्म्य	U+0915 U+094D U+092E U+094D U+092F		1	U+0915 U+094D U+092E U+094D U+092F
+426	kya	shaped	base	U+F40B		Other	3100	pres	क्य	U+0915 U+094D U+092F		108	U+0915 U+094D U+092F
+427	krya	shaped	base	U+F40C		Other	3100	pres	क्र्य	U+0915 U+094D U+0930 U+094D U+092F		1	U+0915 U+094D U+094D U+092F
+428	kla	shaped	base	U+F40D		Other	2200	pres	क्ल	U+0915 U+094D U+0932		108	U+0915 U+094D U+0932
+429	kla1	pua-only	base	U+F40E		Other	2100	pres				0	
+430	klya	shaped	base	U+F40F		Other	3000	pres	क्ल्य	U+0915 U+094D U+0932 U+094D U+092F		1	U+0915 U+094D U+0932 U+094D U+092F
+431	klya1	pua-only	base	U+F410		Other	2950					0	
+432	kva	shaped	base	U+F411		Other	2150	pres	क्व	U+0915 U+094D U+0935		108	U+0915 U+094D U+0935
+433	kvya	shaped	base	U+F412		Other	2950	pres	क्व्य	U+0915 U+094D U+0935 U+094D U+092F		1	U+0915 U+094D U+0935 U+094D U+092F
+434	khna	shaped	base	U+F413		Other	2400	pres	ख्न	U+0916 U+094D U+0928		115	U+0916 U+094D U+0928
+435	gna	shaped	base	U+F414		Other	1750	pres	ग्न	U+0917 U+094D U+0928		108	U+0917 U+094D U+0928
+436	gla	pua-only	base	U+F415		Other	1800					0	U+0917 U+094D U+0932
+437	gla1	pua-only	base	U+F416		Other	1700					0	
+438	ghna	shaped	base	U+F417		Other	1700	pres	घ्न	U+0918 U+094D U+0928		108	U+0918 U+094D U+0928
+439	ghla	pua-only	base	U+F418		Other	1750					0	U+0918 U+094D U+0932
+440	ghla1	pua-only	base	U+F419		Other	1650					0	
+441	cca	shaped	base	U+F41A		Other	1800	pres	च्च	U+091A U+094D U+091A		85	U+091A U+094D U+091A
+442	ccma	shaped	base	U+F41B		Other	2950	pres	च्च्म	U+091A U+094D U+091A U+094D U+092E		1	U+091A U+094D U+091A U+094D U+092E
+443	ccya	shaped	base	U+F41C		Other	2800	pres	च्च्य	U+091A U+094D U+091A U+094D U+092F		1	U+091A U+094D U+091A U+094D U+092F
+444	ccra	shaped	base	U+F41D		Other	1800	pres	च्च्र	U+091A U+094D U+091A U+094D U+0930		1	U+091A U+094D U+091A U+094D
+445	ccva	shaped	base	U+F41E		Other	2700	pres	च्च्व	U+091A U+094D U+091A U+094D U+0935		1	U+091A U+094D U+091A U+094D U+0935
+446	cYa	shaped	base	U+F41F		Other	1850	pres	च्ञ	U+091A U+094D U+091E		115	U+091A U+094D U+091E
+447	cYya	shaped	base	U+F420		Other	2800	pres	च्ञ्य	U+091A U+094D U+091E U+094D U+092F		1	U+091A U+094D U+091E U+094D U+092F
+448	cYva	shaped	base	U+F421		Other	2700	pres	च्ञ्व	U+091A U+094D U+091E U+094D U+0935		1	U+091A U+094D U+091E U+094D U+0935
+449	cna	shaped	base	U+F422		Other	1800	pres	च्न	U+091A U+094D U+0928		92	U+091A U+094D U+0928
+450	cla	shaped	base	U+F423		Other	1850	pres	च्ल	U+091A U+094D U+0932		85	U+091A U+094D U+0932
+451	cla1	pua-only	base	U+F424		Other	1700	pres				0	
+452	cva	shaped	base	U+F425		Other	1700	pres	च्व	U+091A U+094D U+0935		84	U+091A U+094D U+0935
+453	cvya	shaped	base	U+F426		Other	2800	pres	च्व्य	U+091A U+094D U+0935 U+094D U+092F		1	U+091A U+094D U+0935 U+094D U+092F
+454	chya1	shaped	base	U+F427		Other	3050	pres	छ्य	U+091B U+094D U+092F		108	U+091B U+094D U+092F
+455	chya2	pua-only	base	U+F428		Other	3050	pres				0	
+456	jja	shaped	base	U+F429		Other	1850	pres	ज्ज	U+091C U+094D U+091C		115	U+091C U+094D U+091C
+457	jjma	shaped	base	U+F42A		Other	2900	pres	ज्ज्म	U+091C U+094D U+091C U+094D U+092E		1	U+091C U+094D U+091C U+094D U+092E
+458	jjya	shaped	base	U+F42B		Other	2800	pres	ज्ज्य	U+091C U+094D U+091C U+094D U+092F		1	U+091C U+094D U+091C U+094D U+092F
+459	jjra	shaped	base	U+F42C		Other	3250	pres	ज्ज्र	U+091C U+094D U+091C U+094D U+0930		1	U+091C U+094D U+091C U+094D
+460	jjva	shaped	base	U+F42D		Other	2750	pres	ज्ज्व	U+091C U+094D U+091C U+094D U+0935		1	U+091C U+094D U+091C U+094D U+0935
+461	jna	shaped	base	U+F42E		Other	1950	pres	ज्न	U+091C U+094D U+0928		92	U+091C U+094D U+0928
+462	jhna	shaped	base	U+F42F		Other	2550	pres	झ्न	U+091D U+094D U+0928		115	U+091D U+094D U+0928
+463	jhna1	pua-only	base	U+F430		Other	2350	pres				0	
+464	jhva1	pua-only	base	U+F431		Other	2500					0	
+465	jhya2	pua-only	base	U+F432		Other	3000	pres				0	U+091D U+094D U+092F
+466	Yca	shaped	base	U+F433		Other	2000	pres	ञ्च	U+091E U+094D U+091A		114	U+091E U+094D U+091A
+467	Ycma	shaped	base	U+F434		Other	2950	pres	ञ्च्म	U+091E U+094D U+091A U+094D U+092E		1	U+091E U+094D U+091A U+094D U+092E
+468	Ycya	shaped	base	U+F435		Other	2900	pres	ञ्च्य	U+091E U+094D U+091A U+094D U+092F		1	U+091E U+094D U+091A U+094D U+092F
+469	Ycva	shaped	base	U+F436		Other	2800	pres	ञ्च्व	U+091E U+094D U+091A U+094D U+0935		1	U+091E U+094D U+091A U+094D U+0935
+470	Yja	shaped	base	U+F437		Other	2000	pres	ञ्ज	U+091E U+094D U+091C		114	U+091E U+094D U+091C
+471	Yjma	shaped	base	U+F438		Other	2950	pres	ञ्ज्म	U+091E U+094D U+091C U+094D U+092E		1	U+091E U+094D U+091C U+094D U+092E
+472	Yjya	shaped	base	U+F439		Other	2900	pres	ञ्ज्य	U+091E U+094D U+091C U+094D U+092F		1	U+091E U+094D U+091C U+094D U+092F
+473	Yjva	shaped	base	U+F43A		Other	2800	pres	ञ्ज्व	U+091E U+094D U+091C U+094D U+0935		1	U+091E U+094D U+091C U+094D U+0935
+474	YYa	shaped	base	U+F43B		Other	2000	pres	ञ्ञ	U+091E U+094D U+091E		114	U+091E U+094D U+091E
+475	YYya	shaped	base	U+F43C		Other	2900	pres	ञ्ञ्य	U+091E U+094D U+091E U+094D U+092F		1	U+091E U+094D U+091E U+094D U+092F
+476	YYva	shaped	base	U+F43D		Other	2800	pres	ञ्ञ्व	U+091E U+094D U+091E U+094D U+0935		1	U+091E U+094D U+091E U+094D U+0935
+477	Yna	shaped	base	U+F43E		Other	2250	pres	ञ्न	U+091E U+094D U+0928		107	U+091E U+094D U+0928
+478	Nna	shaped	base	U+F43F		Other	1900	pres	ण्न	U+0923 U+094D U+0928		108	U+0923 U+094D U+0928
+479	Nla	pua-only	base	U+F440		Other	2000					0	U+0923 U+094D U+0932
+480	Nla1	pua-only	base	U+F441		Other	1900					0	
+481	NNa1	pua-only	base	U+F442		Other	2100	pres				0	
+482	Nna1	pua-only	base	U+F443		Other	2150	pres				0	
+483	tta	shaped	base	U+F444		Other	1850	pres	त्त	U+0924 U+094D U+0924		85	U+0924 U+094D U+0924
+484	ttna	shaped	base	U+F445		Other	1900	pres	त्त्न	U+0924 U+094D U+0924 U+094D U+0928		1	U+0924 U+094D U+0924 U+094D U+0928
+485	ttra	shaped	base	U+F446		Other	1800	pres	त्त्र	U+0924 U+094D U+0924 U+094D U+0930		1	U+0924 U+094D U+0924 U+094D
+486	ttva	pua-only	base	U+F447		Other	2050					0	U+0924 U+094D U+0924 U+094D U+0935
+487	ttvya	pua-only	base	U+F448		Other	2900					0	U+0924 U+094D U+0924 U+094D U+0935 U+094D U+092F
+488	tna	shaped	base	U+F449		Other	1800	pres	त्न	U+0924 U+094D U+0928		112	U+0924 U+094D U+0928
+489	tva	pua-only	base	U+F44A		Other	1850					0	U+0924 U+094D U+0935
+490	tvya	pua-only	base	U+F44B		Other	2700					0	U+0924 U+094D U+0935 U+094D U+092F
+491	thna	shaped	base	U+F44C		Other	1800	pres	थ्न	U+0925 U+094D U+0928		115	U+0925 U+094D U+0928
+492	thla	pua-only	base	U+F44D		Other	1900					0	U+0925 U+094D U+0932
+493	thla1	pua-only	base	U+F44E		Other	1800					0	
+494	dga	shaped	base	U+F44F		Other	1600	pres	द्ग	U+0926 U+094D U+0917		116	U+0926 U+094D U+0917
+495	dgna	shaped	base	U+F450		Other	1600	pres	द्ग्न	U+0926 U+094D U+0917 U+094D U+0928		1	U+0926 U+094D U+0917 U+094D U+0928
+496	dgya	shaped	base	U+F451		Other	2450	pres	द्ग्य	U+0926 U+094D U+0917 U+094D U+092F		1	U+0926 U+094D U+0917 U+094D U+092F
+497	dgra	shaped	base	U+F452		Other	1600	pres	द्ग्र	U+0926 U+094D U+0917 U+094D U+0930		1	U+0926 U+094D U+0917 U+094D
+498	dgla	shaped	base	U+F453		Other	1700	pres	द्ग्ल	U+0926 U+094D U+0917 U+094D U+0932		1	U+0926 U+094D U+0917 U+094D U+0932
+499	dgva	shaped	base	U+F454		Other	1650	pres	द्ग्व	U+0926 U+094D U+0917 U+094D U+0935		1	U+0926 U+094D U+0917 U+094D U+0935
+500	dgha	shaped	base	U+F455		Other	1950	pres	द्घ	U+0926 U+094D U+0918		117	U+0926 U+094D U+0918
+501	dghna	shaped	base	U+F456		Other	1950	pres	द्घ्न	U+0926 U+094D U+0918 U+094D U+0928		1	U+0926 U+094D U+0918 U+094D U+0928
+502	dghya	shaped	base	U+F457		Other	2800	pres	द्घ्य	U+0926 U+094D U+0918 U+094D U+092F		1	U+0926 U+094D U+0918 U+094D U+092F
+503	dghra	shaped	base	U+F458		Other	1950	pres	द्घ्र	U+0926 U+094D U+0918 U+094D U+0930		1	U+0926 U+094D U+0918 U+094D
+504	dghva	shaped	base	U+F459		Other	2150	pres	द्घ्व	U+0926 U+094D U+0918 U+094D U+0935		1	U+0926 U+094D U+0918 U+094D U+0935
+505	dda	shaped	base	U+F45A		Other	1550	pres	द्द	U+0926 U+094D U+0926		213	U+0926 U+094D U+0926
+506	ddga	shaped	base	U+F45B		Other	1550	pres	द्द्ग	U+0926 U+094D U+0926 U+094D U+0917		1	U+0926 U+094D U+0926 U+094D U+0917
+507	ddgha	shaped	base	U+F45C		Other	1800	pres	द्द्घ	U+0926 U+094D U+0926 U+094D U+0918		1	U+0926 U+094D U+0926 U+094D U+0918
+508	ddba	shaped	base	U+F45D		Other	1550	pres	द्द्ब	U+0926 U+094D U+0926 U+094D U+092C		1	U+0926 U+094D U+0926 U+094D U+092C
+509	ddbha	shaped	base	U+F45E		Other	1800	pres	द्द्भ	U+0926 U+094D U+0926 U+094D U+092D		1	U+0926 U+094D U+0926 U+094D U+092D
+510	ddbha1	pua-only	base	U+F45F		Other	1800	pres				0	
+511	dddha	shaped	base	U+F460		Other	1800	pres	द्द्ध	U+0926 U+094D U+0926 U+094D U+0927		1	U+0926 U+094D U+0926 U+094D U+0927
+512	dddha1	pua-only	base	U+F461		Other	1800	pres				0	
+513	ddya	shaped	base	U+F462		Other	2300	pres	द्द्य	U+0926 U+094D U+0926 U+094D U+092F		1	U+0926 U+094D U+0926 U+094D U+092F
+514	ddra	shaped	base	U+F463		Other	1500	pres	द्द्र	U+0926 U+094D U+0926 U+094D U+0930		2	U+0926 U+094D U+0926
+515	ddrya	pua-only	base	U+F464		Other	2300	pres				0	U+0926 U+094D U+0926 U+094D U+092F
+516	ddrva	pua-only	base	U+F465		Other	1650	pres				0	U+0926 U+094D U+0926 U+094D U+0935
+517	ddva	shaped	base	U+F466		Other	1550	pres	द्द्व	U+0926 U+094D U+0926 U+094D U+0935		1	U+0926 U+094D U+0926 U+094D U+0935
+518	ddvya	shaped	base	U+F467		Other	2300	pres	द्द्व्य	U+0926 U+094D U+0926 U+094D U+0935 U+094D U+092F		0	U+0926 U+094D U+0926 U+094D U+0935 U+094D U+092F
+519	ddvra	pua-only	base	U+F468		Other	1550	pres				0	U+0926 U+094D U+0926 U+094D U+0935 U+094D
+520	ddha	shaped	base	U+F469		Other	1950	pres	द्ध	U+0926 U+094D U+0927		116	U+0926 U+094D U+0927
+521	ddha1	pua-only	base	U+F46A		Other	2050	pres				0	
+522	ddhna	shaped	base	U+F46B		Other	1950	pres	द्ध्न	U+0926 U+094D U+0927 U+094D U+0928		1	U+0926 U+094D U+0927 U+094D U+0928
+523	ddhna1	pua-only	base	U+F46C		Other	2050	pres				0	
+524	ddhma	shaped	base	U+F46D		Other	2750	pres	द्ध्म	U+0926 U+094D U+0927 U+094D U+092E		1	U+0926 U+094D U+0927 U+094D U+092E
+525	ddhma1	pua-only	base	U+F46E		Other	2850	pres				0	
+526	ddhya	shaped	base	U+F46F		Other	2600	pres	द्ध्य	U+0926 U+094D U+0927 U+094D U+092F		1	U+0926 U+094D U+0927 U+094D U+092F
+527	ddhya1	pua-only	base	U+F470		Other	2650	pres				0	
+528	ddhya2	pua-only	base	U+F471		Other	2800					0	
+529	ddhya21	pua-only	base	U+F472		Other	2900					0	
+530	ddhra	shaped	base	U+F473		Other	1950	pres	द्ध्र	U+0926 U+094D U+0927 U+094D U+0930		1	U+0926 U+094D U+0927 U+094D
+531	ddhra1	pua-only	base	U+F474		Other	2050	pres				0	
+532	ddhva	shaped	base	U+F475		Other	2200	pres	द्ध्व	U+0926 U+094D U+0927 U+094D U+0935		1	U+0926 U+094D U+0927 U+094D U+0935
+533	ddhva1	pua-only	base	U+F476		Other	2300	pres				0	
+534	dna	shaped	base	U+F477		Other	1550	pres	द्न	U+0926 U+094D U+0928		118	U+0926 U+094D U+0928
+535	dnya	shaped	base	U+F478		Other	2100	pres	द्न्य	U+0926 U+094D U+0928 U+094D U+092F		1	U+0926 U+094D U+0928 U+094D U+092F
+536	dnra	shaped	base	U+F479		Other	1600	pres	द्न्र	U+0926 U+094D U+0928 U+094D U+0930		1	U+0926 U+094D U+0928 U+094D
+537	dnva	shaped	base	U+F47A		Other	1600	pres psts	द्न्व	U+0926 U+094D U+0928 U+094D U+0935		1	U+0926 U+094D U+0928 U+094D U+0935
+538	dnva1	pua-only	base	U+F47B		Other	1850					0	U+0926 U+094D U+0928 U+094D U+0935
+539	dba	shaped	base	U+F47C		Other	1600	pres	द्ब	U+0926 U+094D U+092C		117	U+0926 U+094D U+092C
+540	dbya	shaped	base	U+F47D		Other	2300	pres	द्ब्य	U+0926 U+094D U+092C U+094D U+092F		1	U+0926 U+094D U+092C U+094D U+092F
+541	dbra	shaped	base	U+F47E		Other	1600	pres	द्ब्र	U+0926 U+094D U+092C U+094D U+0930		1	U+0926 U+094D U+092C U+094D
+542	dbla	shaped	base	U+F47F		Other	1600	pres	द्ब्ल	U+0926 U+094D U+092C U+094D U+0932		1	U+0926 U+094D U+092C U+094D U+0932
+543	dbha	shaped	base	U+F480		Other	1900	pres	द्भ	U+0926 U+094D U+092D		93	U+0926 U+094D U+092D
+544	dbha1	pua-only	base	U+F481		Other	1900	pres				0	
+545	dbhya	shaped	base	U+F482		Other	2550	pres	द्भ्य	U+0926 U+094D U+092D U+094D U+092F		1	U+0926 U+094D U+092D U+094D U+092F
+546	dbhya1	pua-only	base	U+F483		Other	2550	pres				0	
+547	dbhra	shaped	base	U+F484		Other	1900	pres	द्भ्र	U+0926 U+094D U+092D U+094D U+0930		1	U+0926 U+094D U+092D U+094D
+548	dbhra1	pua-only	base	U+F485		Other	1900	pres				0	
+549	dbhla	shaped	base	U+F486		Other	2250	pres	द्भ्ल	U+0926 U+094D U+092D U+094D U+0932		1	U+0926 U+094D U+092D U+094D U+0932
+550	dbhla1	pua-only	base	U+F487		Other	2250	pres				0	
+551	dbhva	shaped	base	U+F488		Other	2250	pres psts	द्भ्व	U+0926 U+094D U+092D U+094D U+0935		1	U+0926 U+094D U+092D U+094D U+0935
+552	dbhva1	pua-only	base	U+F489		Other	2250	pres psts				0	
+553	dbhva2	pua-only	base	U+F48A		Other	2400					0	U+0926 U+094D U+092D U+094D U+0935
+554	dbhva21	pua-only	base	U+F48B		Other	2400					0	
+555	dma	shaped	base	U+F48C		Other	2150	pres	द्म	U+0926 U+094D U+092E		85	U+0926 U+094D U+092E
+556	dmya	shaped	base	U+F48D		Other	2950	pres	द्म्य	U+0926 U+094D U+092E U+094D U+092F		1	U+0926 U+094D U+092E U+094D U+092F
+557	dya	shaped	base	U+F48E		Other	2000	pres	द्य	U+0926 U+094D U+092F		85	U+0926 U+094D U+092F
+558	drya	shaped	base	U+F48F		Other	2050	pres	द्र्य	U+0926 U+094D U+0930 U+094D U+092F		1	U+0926 U+094D U+092F
+559	drva	shaped	base	U+F490		Other	1700	pres psts	द्र्व	U+0926 U+094D U+0930 U+094D U+0935		1	U+0926 U+094D U+0935
+560	drva1	pua-only	base	U+F491		Other	1850					0	U+0926 U+094D U+0935
+561	dla	shaped	base	U+F492		Other	1550	pres	द्ल	U+0926 U+094D U+0932		113	U+0926 U+094D U+0932
+562	dva	shaped	base	U+F493		Other	1600	pres	द्व	U+0926 U+094D U+0935		111	U+0926 U+094D U+0935
+563	dvya	shaped	base	U+F494		Other	2300	pres	द्व्य	U+0926 U+094D U+0935 U+094D U+092F		1	U+0926 U+094D U+0935 U+094D U+092F
+564	dvra	shaped	base	U+F495		Other	1600	pres	द्व्र	U+0926 U+094D U+0935 U+094D U+0930		1	U+0926 U+094D U+0935 U+094D
+565	dvla	shaped	base	U+F496		Other	1600	pres	द्व्ल	U+0926 U+094D U+0935 U+094D U+0932		1	U+0926 U+094D U+0935 U+094D U+0932
+566	dhna	shaped	base	U+F497		Other	1700	pres	ध्न	U+0927 U+094D U+0928		108	U+0927 U+094D U+0928
+567	dhna1	pua-only	base	U+F498		Other	1850	pres				0	
+568	dhla	pua-only	base	U+F499		Other	1750					0	U+0927 U+094D U+0932
+569	dhla1	pua-only	base	U+F49A		Other	1650					0	
+570	dhla2	pua-only	base	U+F49B		Other	1850					0	
+571	dhla21	pua-only	base	U+F49C		Other	1750					0	
+572	nca	shaped	base	U+F49D		Other	1900	pres	न्च	U+0928 U+094D U+091A		115	U+0928 U+094D U+091A
+573	ncya	shaped	base	U+F49E		Other	2850	pres	न्च्य	U+0928 U+094D U+091A U+094D U+092F		1	U+0928 U+094D U+091A U+094D U+092F
+574	ncva	shaped	base	U+F49F		Other	2750	pres	न्च्व	U+0928 U+094D U+091A U+094D U+0935		1	U+0928 U+094D U+091A U+094D U+0935
+575	nja	shaped	base	U+F4A0		Other	1900	pres	न्ज	U+0928 U+094D U+091C		115	U+0928 U+094D U+091C
+576	njya	shaped	base	U+F4A1		Other	2850	pres	न्ज्य	U+0928 U+094D U+091C U+094D U+092F		1	U+0928 U+094D U+091C U+094D U+092F
+577	njva	shaped	base	U+F4A2		Other	2750	pres	न्ज्व	U+0928 U+094D U+091C U+094D U+0935		1	U+0928 U+094D U+091C U+094D U+0935
+578	nYa	shaped	base	U+F4A3		Other	1900	pres	न्ञ	U+0928 U+094D U+091E		115	U+0928 U+094D U+091E
+579	nta	pua-only	base	U+F4A4		Other	2250					0	U+0928 U+094D U+0924
+580	ntva	pua-only	base	U+F4A5		Other	2400					0	U+0928 U+094D U+0924 U+094D U+0935
+581	ntvya	pua-only	base	U+F4A6		Other	3300					0	U+0928 U+094D U+0924 U+094D U+0935 U+094D U+092F
+582	ntra	shaped	base	U+F4A7		Other	2000	pres	न्त्र	U+0928 U+094D U+0924 U+094D U+0930		1	U+0928 U+094D U+0924 U+094D
+583	nddha1	pua-only	base	U+F4A8		Other	2700	pres				0	
+584	nddhya1	shaped	base	U+F4A9		Other	3550	pres	न्द्ध्य	U+0928 U+094D U+0926 U+094D U+0927 U+094D U+092F		0	U+0928 U+094D U+0926 U+094D U+0927 U+094D U+092F
+585	nddhra1	pua-only	base	U+F4AA		Other	2700	pres				0	
+586	nna	shaped	base	U+F4AB		Other	1800	pres	न्न	U+0928 U+094D U+0928		92	U+0928 U+094D U+0928
+587	nnra	shaped	base	U+F4AC		Other	2000	pres	न्न्र	U+0928 U+094D U+0928 U+094D U+0930		1	U+0928 U+094D U+0928 U+094D
+588	nla	pua-only	base	U+F4AD		Other	1750					0	U+0928 U+094D U+0932
+589	nla1	pua-only	base	U+F4AE		Other	1650					0	
+590	pTa	shaped	base	U+F4AF		Other	1700	akhn pres	प्ट	U+092A U+094D U+091F		154	U+092A U+094D U+091F
+591	pTha	shaped	base	U+F4B0		Other	1700	akhn pres	प्ठ	U+092A U+094D U+0920		154	U+092A U+094D U+0920
+592	pta	shaped	base	U+F4B1		Other	1650	pres	प्त	U+092A U+094D U+0924		108	U+092A U+094D U+0924
+593	ptna	shaped	base	U+F4B2		Other	1750	pres	प्त्न	U+092A U+094D U+0924 U+094D U+0928		1	U+092A U+094D U+0924 U+094D U+0928
+594	ptra	shaped	base	U+F4B3		Other	1650	pres	प्त्र	U+092A U+094D U+0924 U+094D U+0930		1	U+092A U+094D U+0924 U+094D
+595	pna	shaped	base	U+F4B4		Other	1600	pres	प्न	U+092A U+094D U+0928		108	U+092A U+094D U+0928
+596	pla	shaped	base	U+F4B5		Other	1650	pres	प्ल	U+092A U+094D U+0932		108	U+092A U+094D U+0932
+597	pla1	pua-only	base	U+F4B6		Other	1550	pres				0	
+598	pva	pua-only	base	U+F4B7		Other	1550					0	U+092A U+094D U+0935
+599	phna	shaped	base	U+F4B8		Other	2200	pres	फ्न	U+092B U+094D U+0928		115	U+092B U+094D U+0928
+600	phma	shaped	base	U+F4B9		Other	3100	pres	फ्म	U+092B U+094D U+092E		108	U+092B U+094D U+092E
+601	phya	shaped	base	U+F4BA		Other	3100	pres	फ्य	U+092B U+094D U+092F		108	U+092B U+094D U+092F
+602	phla	shaped	base	U+F4BB		Other	2150	pres	फ्ल	U+092B U+094D U+0932		108	U+092B U+094D U+0932
+603	phla1	pua-only	base	U+F4BC		Other	2100	pres				0	
+604	phva	pua-only	base	U+F4BD		Other	2150					0	U+092B U+094D U+0935
+605	bja	shaped	base	U+F4BE		Other	2300	pres	ब्ज	U+092C U+094D U+091C		115	U+092C U+094D U+091C
+606	bjra	shaped	base	U+F4BF		Other	2500	pres	ब्ज्र	U+092C U+094D U+091C U+094D U+0930		1	U+092C U+094D U+091C U+094D
+607	bba	shaped	base	U+F4C0		Other	1550	pres	ब्ब	U+092C U+094D U+092C		115	U+092C U+094D U+092C
+608	bna	shaped	base	U+F4C1		Other	1600	pres	ब्न	U+092C U+094D U+0928		108	U+092C U+094D U+0928
+609	bla	shaped	base	U+F4C2		Other	1700	pres	ब्ल	U+092C U+094D U+0932		108	U+092C U+094D U+0932
+610	bla1	pua-only	base	U+F4C3		Other	1550	pres				0	
+611	bva	shaped	base	U+F4C4		Other	1550	pres	ब्व	U+092C U+094D U+0935		108	U+092C U+094D U+0935
+612	bhna	shaped	base	U+F4C5		Other	1800	pres	भ्न	U+092D U+094D U+0928		115	U+092D U+094D U+0928
+613	bhna1	pua-only	base	U+F4C6		Other	1850	pres				0	
+614	bhla	shaped	base	U+F4C7		Other	1850	pres	भ्ल	U+092D U+094D U+0932		108	U+092D U+094D U+0932
+615	bhla2	pua-only	base	U+F4C8		Other	1750	pres				0	
+616	bhla1	pua-only	base	U+F4C9		Other	1900	pres				0	
+617	bhla21	pua-only	base	U+F4CA		Other	1750	pres				0	
+618	mna	shaped	base	U+F4CB		Other	1800	pres	म्न	U+092E U+094D U+0928		108	U+092E U+094D U+0928
+619	bhva	pua-only	base	U+F4CC		Other	1900					0	U+092D U+094D U+0935
+620	bhva1	pua-only	base	U+F4CD		Other	1950					0	
+621	mba	pua-only	base	U+F4CE		Other	1900					0	U+092E U+094D U+092C
+622	mla	shaped	base	U+F4CF		Other	1850	pres	म्ल	U+092E U+094D U+0932		108	U+092E U+094D U+0932
+623	mla1	pua-only	base	U+F4D0		Other	1800	pres				0	
+624	mva	pua-only	base	U+F4D1		Other	1900					0	U+092E U+094D U+0935
+625	yna	shaped	base	U+F4D2		Other	1750	pres	य्न	U+092F U+094D U+0928		115	U+092F U+094D U+0928
+626	lna	shaped	base	U+F4D3		Other	2200	pres	ल्न	U+0932 U+094D U+0928		115	U+0932 U+094D U+0928
+627	lla	shaped	base	U+F4D4		Other	1900	pres	ल्ल	U+0932 U+094D U+0932		109	U+0932 U+094D U+0932
+628	lla1	pua-only	base	U+F4D5		Other	1900	pres				0	
+629	lla2	pua-only	base	U+F4D6		Other	2250					0	
+630	Lna	shaped	base	U+F4D7		Other	2300	pres	ळ्न	U+0933 U+094D U+0928		120	U+0933 U+094D U+0928
+631	vja	shaped	base	U+F4D8		Other	2300	pres	व्ज	U+0935 U+094D U+091C		115	U+0935 U+094D U+091C
+632	vna	shaped	base	U+F4D9		Other	1600	pres	व्न	U+0935 U+094D U+0928		108	U+0935 U+094D U+0928
+633	vla	shaped	base	U+F4DA		Other	1700	pres	व्ल	U+0935 U+094D U+0932		108	U+0935 U+094D U+0932
+634	vla1	pua-only	base	U+F4DB		Other	1550	pres				0	
+635	vva	shaped	base	U+F4DC		Other	1550	pres	व्व	U+0935 U+094D U+0935		108	U+0935 U+094D U+0935
+636	zca	shaped	base	U+F4DD		Other	2000	pres	श्च	U+0936 U+094D U+091A		108	U+0936 U+094D U+091A
+637	zcya	shaped	base	U+F4DE		Other	2950	pres	श्च्य	U+0936 U+094D U+091A U+094D U+092F		1	U+0936 U+094D U+091A U+094D U+092F
+638	zcva	shaped	base	U+F4DF		Other	2850	pres	श्च्व	U+0936 U+094D U+091A U+094D U+0935		1	U+0936 U+094D U+091A U+094D U+0935
+639	zna	shaped	base	U+F4E0		Other	1950	pres	श्न	U+0936 U+094D U+0928		108	U+0936 U+094D U+0928
+640	zla	shaped	base	U+F4E1		Other	2150	pres	श्ल	U+0936 U+094D U+0932		108	U+0936 U+094D U+0932
+641	zla1	pua-only	base	U+F4E2		Other	2150	pres				0	
+642	zlya	shaped	base	U+F4E3		Other	3050	pres	श्ल्य	U+0936 U+094D U+0932 U+094D U+092F		1	U+0936 U+094D U+0932 U+094D U+092F
+643	zlva	shaped	base	U+F4E4		Other	3000	pres	श्ल्व	U+0936 U+094D U+0932 U+094D U+0935		1	U+0936 U+094D U+0932 U+094D U+0935
+644	zva	shaped	base	U+F4E5		Other	2200	pres	श्व	U+0936 U+094D U+0935		108	U+0936 U+094D U+0935
+645	zvya	shaped	base	U+F4E6		Other	3100	pres	श्व्य	U+0936 U+094D U+0935 U+094D U+092F		1	U+0936 U+094D U+0935 U+094D U+092F
+646	STa	shaped	base	U+F4E7		Other	1700	akhn pres	ष्ट	U+0937 U+094D U+091F		146	U+0937 U+094D U+091F
+647	STha	shaped	base	U+F4E8		Other	1700	akhn pres	ष्ठ	U+0937 U+094D U+0920		146	U+0937 U+094D U+0920
+648	Sta	shaped	base	U+F4E9		Other	1650	pres	ष्त	U+0937 U+094D U+0924		107	U+0937 U+094D U+0924
+649	Sna	shaped	base	U+F4EA		Other	1600	pres	ष्न	U+0937 U+094D U+0928		107	U+0937 U+094D U+0928
+650	Sla	shaped	base	U+F4EB		Other	1650	pres	ष्ल	U+0937 U+094D U+0932		107	U+0937 U+094D U+0932
+651	Sla1	pua-only	base	U+F4EC		Other	1550	pres				0	
+652	Sva	pua-only	base	U+F4ED		Other	1550					0	U+0937 U+094D U+0935
+653	sca	shaped	base	U+F4EE		Other	2400	pres	स्च	U+0938 U+094D U+091A		115	U+0938 U+094D U+091A
+654	scya	shaped	base	U+F4EF		Other	3350	pres	स्च्य	U+0938 U+094D U+091A U+094D U+092F		1	U+0938 U+094D U+091A U+094D U+092F
+655	scva	shaped	base	U+F4F0		Other	3250	pres	स्च्व	U+0938 U+094D U+091A U+094D U+0935		1	U+0938 U+094D U+091A U+094D U+0935
+656	sja	shaped	base	U+F4F1		Other	2600	pres	स्ज	U+0938 U+094D U+091C		115	U+0938 U+094D U+091C
+657	sjya	shaped	base	U+F4F2		Other	3500	pres	स्ज्य	U+0938 U+094D U+091C U+094D U+092F		1	U+0938 U+094D U+091C U+094D U+092F
+658	sjva	shaped	base	U+F4F3		Other	3400	pres	स्ज्व	U+0938 U+094D U+091C U+094D U+0935		1	U+0938 U+094D U+091C U+094D U+0935
+659	stra	shaped	base	U+F4F4		Other	2200	pres	स्त्र	U+0938 U+094D U+0924 U+094D U+0930		1	U+0938 U+094D U+0924 U+094D
+660	sna	shaped	base	U+F4F5		Other	2150	pres	स्न	U+0938 U+094D U+0928		108	U+0938 U+094D U+0928
+661	hNa	shaped	base	U+F4F6		Other	1700	pres	ह्ण	U+0939 U+094D U+0923		118	U+0939 U+094D U+0923
+662	hNa1	pua-only	base	U+F4F7		Other	1750	pres				0	
+663	hna	shaped	base	U+F4F8		Other	1700	pres	ह्न	U+0939 U+094D U+0928		111	U+0939 U+094D U+0928
+664	hna1	pua-only	base	U+F4F9		Other	1600					0	U+0939 U+094D U+0928
+665	hnya1	pua-only	base	U+F4FA		Other	2200					0	U+0939 U+094D U+0928 U+094D U+092F
+666	hma	shaped	base	U+F4FB		Other	2200	pres	ह्म	U+0939 U+094D U+092E		108	U+0939 U+094D U+092E
+667	hmya	shaped	base	U+F4FC		Other	3000	pres	ह्म्य	U+0939 U+094D U+092E U+094D U+092F		1	U+0939 U+094D U+092E U+094D U+092F
+668	hya	shaped	base	U+F4FD		Other	2150	pres	ह्य	U+0939 U+094D U+092F		108	U+0939 U+094D U+092F
+669	hrya	shaped	base	U+F4FE		Other	3250	pres	ह्र्य	U+0939 U+094D U+0930 U+094D U+092F		1	U+0939 U+094D U+094D U+092F
+670	hrya1	pua-only	base	U+F4FF		Other	2200					0	U+0939 U+094D U+094D U+092F
+671	hla	shaped	base	U+F500		Other	1750	pres	ह्ल	U+0939 U+094D U+0932		111	U+0939 U+094D U+0932
+672	hla1	pua-only	base	U+F501		Other	1700					0	U+0939 U+094D U+0932
+673	hlya1	pua-only	base	U+F502		Other	2350					0	U+0939 U+094D U+0932 U+094D U+092F
+674	hLa	shaped	base	U+F503		Other	1750	pres	ह्ळ	U+0939 U+094D U+0933		119	U+0939 U+094D U+0933
+675	hva	shaped	base	U+F504		Other	1700	pres	ह्व	U+0939 U+094D U+0935		110	U+0939 U+094D U+0935
+676	hva1	pua-only	base	U+F505		Other	1600					0	U+0939 U+094D U+0935
+677	hvya1	pua-only	base	U+F506		Other	2200					0	U+0939 U+094D U+0935 U+094D U+092F
+678	kSna	shaped	base	U+F507		Other	2300	pres	क्ष्न	U+0915 U+094D U+0937 U+094D U+0928		1	U+0915 U+094D U+0937 U+094D U+0928
+679	kSna1	pua-only	base	U+F508		Other	1800	pres				0	
+680	jYna	pua-only	base	U+F509		Other	1700	pres				0	U+091C U+094D U+091E U+094D U+0928
+681	jYna1	shaped	base	U+F50A		Other	1750	pres	ज्ञ्न	U+091C U+094D U+091E U+094D U+0928		1	U+091C U+094D U+091E U+094D U+0928
+682	ardhakc	shaped	base	U+F50B		Other	1700	pres	क्च्क	U+0915 U+094D U+091A U+094D U+0915		94	U+0915 U+094D U+091A U+094D
+683	ardhakt	shaped	base	U+F50C		Other	1800	pres	क्त्क	U+0915 U+094D U+0924 U+094D U+0915		92	U+0915 U+094D U+0924 U+094D
+684	ardhaktn	shaped	base	U+F50D		Other	1900	pres	क्त्न्क	U+0915 U+094D U+0924 U+094D U+0928 U+094D U+0915		1	U+0915 U+094D U+0924 U+094D U+0928 U+094D
+685	ardhaktr	shaped	base	U+F50E		Other	1700	pres	क्त्र्क	U+0915 U+094D U+0924 U+094D U+0930 U+094D U+0915		1	U+0915 U+094D U+0924 U+094D U+094D
+686	ardhaktv	shaped	base	U+F50F		Other	2050	pres	क्त्व्क	U+0915 U+094D U+0924 U+094D U+0935 U+094D U+0915		1	U+0915 U+094D U+0924 U+094D U+0935 U+094D
+687	ardhakn	shaped	base	U+F510		Other	1550	pres	क्न्क	U+0915 U+094D U+0928 U+094D U+0915		116	U+0915 U+094D U+0928 U+094D
+688	ardhakl	shaped	base	U+F511		Other	1700	pres	क्ल्क	U+0915 U+094D U+0932 U+094D U+0915		118	U+0915 U+094D U+0932 U+094D
+689	ardhakl1	pua-only	base	U+F512		Other	1650	pres				0	
+690	ardhakv	shaped	base	U+F513		Other	1600	pres	क्व्क	U+0915 U+094D U+0935 U+094D U+0915		116	U+0915 U+094D U+0935 U+094D
+691	ardhakhn	shaped	base	U+F514		Other	1700	pres	ख्न्क	U+0916 U+094D U+0928 U+094D U+0915		117	U+0916 U+094D U+0928 U+094D
+692	ardhagn	shaped	base	U+F515		Other	1050	pres	ग्न्ख	U+0917 U+094D U+0928 U+094D U+0916		63	U+0917 U+094D U+0928 U+094D
+693	ardhaghn	shaped	base	U+F516		Other	1000	pres	घ्न्ख	U+0918 U+094D U+0928 U+094D U+0916		63	U+0918 U+094D U+0928 U+094D
+694	ardhacc	shaped	base	U+F517		Other	2000	pres	च्च्क	U+091A U+094D U+091A U+094D U+0915		91	U+091A U+094D U+091A U+094D
+695	ardhacn	shaped	base	U+F518		Other	1100	pres	च्न्क	U+091A U+094D U+0928 U+094D U+0915		93	U+091A U+094D U+0928 U+094D
+696	ardhajj	shaped	base	U+F519		Other	2400	pres	ज्ज्क	U+091C U+094D U+091C U+094D U+0915		109	U+091C U+094D U+091C U+094D
+697	ardhajjr	shaped	base	U+F51A		Other	2550	pres	ज्ज्र्क	U+091C U+094D U+091C U+094D U+0930 U+094D U+0915		1	U+091C U+094D U+091C U+094D U+094D
+698	ardhajn	shaped	base	U+F51B		Other	1750	pres	ज्न्क	U+091C U+094D U+0928 U+094D U+0915		112	U+091C U+094D U+0928 U+094D
+699	ardhajhn	shaped	base	U+F51C		Other	1850	pres	झ्न्क	U+091D U+094D U+0928 U+094D U+0915		117	U+091D U+094D U+0928 U+094D
+700	ardhajhn1	pua-only	base	U+F51D		Other	1700	pres				0	
+701	ardhaYc	shaped	base	U+F51E		Other	1300	pres	ञ्च्क	U+091E U+094D U+091A U+094D U+0915		112	U+091E U+094D U+091A U+094D
+702	ardhaYj	shaped	base	U+F51F		Other	1300	pres	ञ्ज्क	U+091E U+094D U+091C U+094D U+0915		111	U+091E U+094D U+091C U+094D
+703	ardhaYY	shaped	base	U+F520		Other	1300	pres	ञ्ञ्क	U+091E U+094D U+091E U+094D U+0915		112	U+091E U+094D U+091E U+094D
+704	ardhaYn	shaped	base	U+F521		Other	1550	pres	ञ्न्क	U+091E U+094D U+0928 U+094D U+0915		114	U+091E U+094D U+0928 U+094D
+705	ardhaNn	shaped	base	U+F522		Other	1200	pres	ण्न्ख	U+0923 U+094D U+0928 U+094D U+0916		63	U+0923 U+094D U+0928 U+094D
+706	ardhaNn1	pua-only	base	U+F523		Other	1450	pres				0	
+707	ardhatt	shaped	base	U+F524		Other	1150	pres	त्त्क	U+0924 U+094D U+0924 U+094D U+0915		95	U+0924 U+094D U+0924 U+094D
+708	ardhattn	shaped	base	U+F525		Other	1250	pres	त्त्न्क	U+0924 U+094D U+0924 U+094D U+0928 U+094D U+0915		1	U+0924 U+094D U+0924 U+094D U+0928 U+094D
+709	ardhattr	shaped	base	U+F526		Other	1050	pres	त्त्र्क	U+0924 U+094D U+0924 U+094D U+0930 U+094D U+0915		1	U+0924 U+094D U+0924 U+094D U+094D
+710	ardhatn	shaped	base	U+F527		Other	1050	pres	त्न्क	U+0924 U+094D U+0928 U+094D U+0915		113	U+0924 U+094D U+0928 U+094D
+711	ardhathn	shaped	base	U+F528		Other	1100	pres	थ्न्ख	U+0925 U+094D U+0928 U+094D U+0916		63	U+0925 U+094D U+0928 U+094D
+712	ardhady	shaped	base	U+F529		Other	1300	pres	द्य्क	U+0926 U+094D U+092F U+094D U+0915		110	U+0926 U+094D U+092F U+094D
+713	ardhadhn	shaped	base	U+F52A		Other	1000	pres	ध्न्ख	U+0927 U+094D U+0928 U+094D U+0916		63	U+0927 U+094D U+0928 U+094D
+714	ardhadhn1	pua-only	base	U+F52B		Other	1200	pres				0	
+715	ardhanc	shaped	base	U+F52C		Other	1200	pres	न्च्क	U+0928 U+094D U+091A U+094D U+0915		91	U+0928 U+094D U+091A U+094D
+716	ardhanj	shaped	base	U+F52D		Other	1200	pres	न्ज्क	U+0928 U+094D U+091C U+094D U+0915		90	U+0928 U+094D U+091C U+094D
+717	ardhanY	shaped	base	U+F52E		Other	1200	pres	न्ञ्क	U+0928 U+094D U+091E U+094D U+0915		92	U+0928 U+094D U+091E U+094D
+718	ardhant	pua-only	base	U+F52F		Other	1500					0	U+0928 U+094D U+0924 U+094D
+719	ardhantr	shaped	base	U+F530		Other	1250	pres	न्त्र्क	U+0928 U+094D U+0924 U+094D U+0930 U+094D U+0915		1	U+0928 U+094D U+0924 U+094D U+094D
+720	ardhann	shaped	base	U+F531		Other	1050	pres	न्न्क	U+0928 U+094D U+0928 U+094D U+0915		91	U+0928 U+094D U+0928 U+094D
+721	ardhannr	shaped	base	U+F532		Other	1250	pres	न्न्र्क	U+0928 U+094D U+0928 U+094D U+0930 U+094D U+0915		1	U+0928 U+094D U+0928 U+094D U+094D
+722	ardhapt	shaped	base	U+F533		Other	900	pres	प्त्क	U+092A U+094D U+0924 U+094D U+0915		118	U+092A U+094D U+0924 U+094D
+723	ardhaptr	shaped	base	U+F534		Other	950	pres	प्त्र्क	U+092A U+094D U+0924 U+094D U+0930 U+094D U+0915		1	U+092A U+094D U+0924 U+094D U+094D
+724	ardhaptn	shaped	base	U+F535		Other	1000	pres	प्त्न्क	U+092A U+094D U+0924 U+094D U+0928 U+094D U+0915		1	U+092A U+094D U+0924 U+094D U+0928 U+094D
+725	ardhapn	shaped	base	U+F536		Other	900	pres	प्न्क	U+092A U+094D U+0928 U+094D U+0915		117	U+092A U+094D U+0928 U+094D
+726	ardhaphn	shaped	base	U+F537		Other	1550	pres	फ्न्क	U+092B U+094D U+0928 U+094D U+0915		117	U+092B U+094D U+0928 U+094D
+727	ardhabj	shaped	base	U+F538		Other	1600	pres	ब्ज्क	U+092C U+094D U+091C U+094D U+0915		117	U+092C U+094D U+091C U+094D
+728	ardhabjr	shaped	base	U+F539		Other	1800	pres	ब्ज्र्क	U+092C U+094D U+091C U+094D U+0930 U+094D U+0915		1	U+092C U+094D U+091C U+094D U+094D
+729	ardhabn	shaped	base	U+F53A		Other	900	pres	ब्न्क	U+092C U+094D U+0928 U+094D U+0915		117	U+092C U+094D U+0928 U+094D
+730	ardhabhn	shaped	base	U+F53B		Other	1100	pres	भ्न्क	U+092D U+094D U+0928 U+094D U+0915		117	U+092D U+094D U+0928 U+094D
+731	ardhabhn1	pua-only	base	U+F53C		Other	1150	pres				0	
+732	ardhamn	shaped	base	U+F53D		Other	1100	pres	म्न्क	U+092E U+094D U+0928 U+094D U+0915		117	U+092E U+094D U+0928 U+094D
+733	ardhayn	shaped	base	U+F53E		Other	1050	pres	य्न्क	U+092F U+094D U+0928 U+094D U+0915		116	U+092F U+094D U+0928 U+094D
+734	ardhaln	shaped	base	U+F53F		Other	1500	pres	ल्न्क	U+0932 U+094D U+0928 U+094D U+0915		115	U+0932 U+094D U+0928 U+094D
+735	ardhall2	pua-only	base	U+F540		Other	1550	pres				0	
+736	ardhavj	shaped	base	U+F541		Other	1600	pres	व्ज्क	U+0935 U+094D U+091C U+094D U+0915		116	U+0935 U+094D U+091C U+094D
+737	ardhavn	shaped	base	U+F542		Other	900	pres	व्न्क	U+0935 U+094D U+0928 U+094D U+0915		116	U+0935 U+094D U+0928 U+094D
+738	ardhazc	shaped	base	U+F543		Other	1450	pres	श्च्क	U+0936 U+094D U+091A U+094D U+0915		115	U+0936 U+094D U+091A U+094D
+739	ardhazn	shaped	base	U+F544		Other	1200	pres	श्न्क	U+0936 U+094D U+0928 U+094D U+0915		117	U+0936 U+094D U+0928 U+094D
+740	ardhazl	shaped	base	U+F545		Other	1350	pres	श्ल्क	U+0936 U+094D U+0932 U+094D U+0915		117	U+0936 U+094D U+0932 U+094D
+741	ardhaSt	shaped	base	U+F546		Other	900	pres	ष्त्क	U+0937 U+094D U+0924 U+094D U+0915		118	U+0937 U+094D U+0924 U+094D
+742	ardhaSn	shaped	base	U+F547		Other	900	pres	ष्न्क	U+0937 U+094D U+0928 U+094D U+0915		116	U+0937 U+094D U+0928 U+094D
+743	ardhastr	shaped	base	U+F548		Other	1500	pres	स्त्र्क	U+0938 U+094D U+0924 U+094D U+0930 U+094D U+0915		1	U+0938 U+094D U+0924 U+094D U+094D
+744	ardhasn	shaped	base	U+F549		Other	1450	pres	स्न्क	U+0938 U+094D U+0928 U+094D U+0915		117	U+0938 U+094D U+0928 U+094D
+745	ardhahN	shaped	base	U+F54A		Other	1450	pres	ह्ण्क	U+0939 U+094D U+0923 U+094D U+0915		117	U+0939 U+094D U+0923 U+094D
+746	ardhahN1	pua-only	base	U+F54B		Other	1550	pres				0	
+747	ardhahn	shaped	base	U+F54C		Other	1350	pres	ह्न्क	U+0939 U+094D U+0928 U+094D U+0915		114	U+0939 U+094D U+0928 U+094D
+748	ardhahn1	pua-only	base	U+F54D		Other	1400					0	U+0939 U+094D U+0928 U+094D
+749	ardhahl1	pua-only	base	U+F54E		Other	1500					0	U+0939 U+094D U+0932 U+094D
+750	ardhahv1	pua-only	base	U+F54F		Other	1400					0	U+0939 U+094D U+0935 U+094D
+751	ardhakSn	shaped	base	U+F550		Other	1550	pres	क्ष्न्क	U+0915 U+094D U+0937 U+094D U+0928 U+094D U+0915		1	U+0915 U+094D U+0937 U+094D U+0928 U+094D
+752	ardhakSn1	pua-only	base	U+F551		Other	1550	pres				0	
+753	ardhajYn	pua-only	base	U+F552		Other	1350	pres psts				0	U+091C U+094D U+091E U+094D U+0928 U+094D
+754	ardhajYn1	shaped	base	U+F553		Other	1450	pres	ज्ञ्न्क	U+091C U+094D U+091E U+094D U+0928 U+094D U+0915		1	U+091C U+094D U+091E U+094D U+0928 U+094D
+755	ru	shaped	base	U+F554		Other	1750	blws	रु	U+0930 U+0941		106	U+0930 U+0941
+756	rU	shaped	base	U+F555		Other	2250	blws	रू	U+0930 U+0942		106	U+0930 U+0942
+757	kL	shaped	base	U+F556		Other	2200	blws	कॢ	U+0915 U+0962		120	U+0915 U+0962
+758	kLL	shaped	base	U+F557		Other	2200	blws	कॣ	U+0915 U+0963		120	U+0915 U+0963
+759	chu	shaped	base	U+F558		Other	2100	blws	छु	U+091B U+0941		93	U+091B U+0941
+760	chU	shaped	base	U+F559		Other	2100	blws	छू	U+091B U+0942		93	U+091B U+0942
+761	chR	shaped	base	U+F55A		Other	2100	blws	छृ	U+091B U+0943		93	U+091B U+0943
+762	chRR	shaped	base	U+F55B		Other	2100	blws	छॄ	U+091B U+0944		93	U+091B U+0944
+763	chL	shaped	base	U+F55C		Other	2100	blws	छॢ	U+091B U+0962		93	U+091B U+0962
+764	chLL	shaped	base	U+F55D		Other	2100	blws	छॣ	U+091B U+0963		93	U+091B U+0963
+765	dR	shaped	base	U+F55E		Other	1600	blws	दृ	U+0926 U+0943		93	U+0926 U+0943
+766	dRR	shaped	base	U+F55F		Other	1550	blws	दॄ	U+0926 U+0944		93	U+0926 U+0944
+767	lR	shaped	base	U+F560		Other	2250	blws	लृ	U+0932 U+0943		81	U+0932 U+0943
+768	lRR	shaped	base	U+F561		Other	2350	blws	लॄ	U+0932 U+0944		81	U+0932 U+0944
+769	zR	shaped	base	U+F562		Other	2050	blws	शृ	U+0936 U+0943		93	U+0936 U+0943
+770	zRR	shaped	base	U+F563		Other	2100	blws	शॄ	U+0936 U+0944		93	U+0936 U+0944
+771	hu	shaped	base	U+F564		Other	1550	blws	हु	U+0939 U+0941		93	U+0939 U+0941
+772	hU	shaped	base	U+F565		Other	1550	blws	हू	U+0939 U+0942		93	U+0939 U+0942
+773	hR	shaped	base	U+F566		Other	1550	blws	हृ	U+0939 U+0943		93	U+0939 U+0943
+774	hRR	shaped	base	U+F567		Other	1550	blws	हॄ	U+0939 U+0944		93	U+0939 U+0944
+775	hL	shaped	base	U+F568		Other	1750	blws	हॢ	U+0939 U+0962		93	U+0939 U+0962
+776	hLL	shaped	base	U+F569		Other	1750	blws	हॣ	U+0939 U+0963		93	U+0939 U+0963
+777	hvR	shaped	base	U+F56A		Other	1700	blws	ह्वृ	U+0939 U+094D U+0935 U+0943		1	U+0939 U+094D U+0935 U+0943
+778	hu1	pua-only	base	U+F56B		Other	1550					0	U+0939 U+0941
+779	hU1	pua-only	base	U+F56C		Other	1550					0	U+0939 U+0942
+780	hvR1	pua-only	base	U+F56D		Other	1600	blws				0	U+0939 U+094D U+0935 U+0943
+781	ardhaG1	pua-only	base	U+F56E		Other	2100					0	U+0919 U+094D
+782	paraya	shaped	base	U+F56F		Other	1550	pres	ट्य	U+091F U+094D U+092F		210	U+094D U+092F
+783	paraya1	shaped	base	U+F570		Other	1550	pres	द्ल्य	U+0926 U+094D U+0932 U+094D U+092F		6	U+094D U+092F
+784	paraya11	pua-only	base	U+F571		Other	1700	pres				0	U+094D U+092F
+785	paraya2	shaped	base	U+F572		Other	1550	pres	ट्ट्य	U+091F U+094D U+091F U+094D U+092F		8	U+094D U+092F
+786	paraya3	shaped	base	U+F573		Other	1550	pres	ॾ्य	U+097E U+094D U+092F		102	U+094D U+092F
+787	paraya31	pua-only	base	U+F574		Other	1850	pres				0	U+094D U+092F
+788	paraya4	shaped	base	U+F575		Other	1600	pres	ॻ्य	U+097B U+094D U+092F		307	U+094D U+092F
+789	paraMa	shaped	base	U+F576		Other	1550	pres	ॽ्म	U+097D U+094D U+092E		103	U+094D U+092E
+790	paraMa1	shaped	base	U+F577		Other	1550	pres	द्ग्म	U+0926 U+094D U+0917 U+094D U+092E		12	U+094D U+092E
+791	paraMa11	pua-only	base	U+F578		Other	1700	pres				0	U+094D U+092E
+792	paraMa2	shaped	base	U+F579		Other	1550	pres	ट्ङ्म	U+091F U+094D U+0919 U+094D U+092E		32	U+094D U+092E
+793	paraMa3	shaped	base	U+F57A		Other	1550	pres	ॾ्म	U+097E U+094D U+092E		118	U+094D U+092E
+794	paraMa31	shaped	base	U+F57B		Other	1850	pres	ङ्ङ्म	U+0919 U+094D U+0919 U+094D U+092E		8	U+094D U+092E
+795	paraMa4	shaped	base	U+F57C		Other	1600	pres	ॻ्म	U+097B U+094D U+092E		307	U+094D U+092E
+796	ardhaparay	shaped	base	U+F57D		Other	900	pres	ट्य्क	U+091F U+094D U+092F U+094D U+0915		228	U+094D U+092F U+094D
+797	ardhaparay1	shaped	base	U+F57E		Other	900	pres	छ्य्क	U+091B U+094D U+092F U+094D U+0915		121	U+094D U+092F U+094D
+798	ardhaparay11	pua-only	base	U+F57F		Other	1050	pres				0	U+094D U+092F U+094D
+799	ardhaparay2	shaped	base	U+F580		Other	900	pres	ट्क्य्क	U+091F U+094D U+0915 U+094D U+092F U+094D U+0915		61	U+094D U+092F U+094D
+800	ardhaparay3	shaped	base	U+F581		Other	850	pres	ॾ्य्क	U+097E U+094D U+092F U+094D U+0915		119	U+094D U+092F U+094D
+801	ardhaparay31	pua-only	base	U+F582		Other	1150	pres				0	U+094D U+092F U+094D
+802	ardhaparay4	shaped	base	U+F583		Other	950	pres	ॻ्य्क	U+097B U+094D U+092F U+094D U+0915		358	U+094D U+092F U+094D
+803	parayav1	shaped	base	U+F584		Other	700	pres	ङ्य	U+0919 U+094D U+092F		454	U+094D U+092F
+804	parayav2	shaped	base	U+F585		Other	950	pres	प्ट्य	U+092A U+094D U+091F U+094D U+092F		4	U+094D U+092F
+805	parayav3	shaped	base	U+F586		Other	950	pres	ङ्ङ्य	U+0919 U+094D U+0919 U+094D U+092F		4	U+094D U+092F
+806	parayav4	shaped	base	U+F587		Other	950	pres	छ्ङ्य	U+091B U+094D U+0919 U+094D U+092F		10	U+094D U+092F
+807	ardhaparayav1	shaped	base	U+F588		Other	0	pres	ङ्य्क	U+0919 U+094D U+092F U+094D U+0915		603	U+094D U+092F U+094D
+808	ardhaparayav2	shaped	base	U+F589		Other	250	pres	प्ट्य्क	U+092A U+094D U+091F U+094D U+092F U+094D U+0915		4	U+094D U+092F U+094D
+809	paramav	pua-only	base	U+F58A		Other	750					0	U+094D U+092E
+810	paramnav	pua-only	base	U+F58B		Other	750					0	U+094D U+092E U+094D U+0928
+811	paramrav	pua-only	base	U+F58C		Other	750					0	U+094D U+092E U+094D
+812	paramlav	pua-only	base	U+F58D		Other	1100					0	U+094D U+092E U+094D U+0932
+813	paraama	shaped	base	U+F58E		Other	1000	pres	ङ्ख्म	U+0919 U+094D U+0916 U+094D U+092E		167	U+094D U+092E
+814	paraaya	shaped	base	U+F58F		Other	1000	pres	ङ्ख्य	U+0919 U+094D U+0916 U+094D U+092F		166	U+094D U+092F
+815	paraala	shaped	base	U+F590		Other	950	pres	ङ्घ्ल	U+0919 U+094D U+0918 U+094D U+0932		74	U+094D U+0932
+816	paraala1	pua-only	base	U+F591		Other	1000	pres				0	
+817	paraava	shaped	base	U+F592		Other	950	pres	ङ्ञ्व	U+0919 U+094D U+091E U+094D U+0935		7	U+094D U+0935
+818	paraavra	pua-only	base	U+F593		Other	950	pres				0	U+094D U+0935 U+094D
+819	akya	shaped	base	U+F594		Other	1000	pres	ङ्क्य	U+0919 U+094D U+0915 U+094D U+092F		7	U+094D U+0915 U+094D U+092F
+820	akma	shaped	base	U+F595		Other	1100	pres	ङ्क्म	U+0919 U+094D U+0915 U+094D U+092E		7	U+094D U+0915 U+094D U+092E
+821	aktya	pua-only	base	U+F596		Other	1000	pres				0	U+094D U+0915 U+094D U+0924 U+094D U+092F
+822	aktrya	pua-only	base	U+F597		Other	1000	pres				0	U+094D U+0915 U+094D U+0924 U+094D U+094D U+092F
+823	aktvya	pua-only	base	U+F598		Other	1000	pres				0	U+094D U+0915 U+094D U+0924 U+094D U+0935 U+094D U+092F
+824	akrya	pua-only	base	U+F599		Other	1000	pres				0	U+094D U+0915 U+094D U+094D U+092F
+825	akrya1	pua-only	base	U+F59A		Other	1000					0	
+826	akvya	pua-only	base	U+F59B		Other	1000	pres				0	U+094D U+0915 U+094D U+0935 U+094D U+092F
+827	achya	shaped	base	U+F59C		Other	1000	pres	ङ्छ्य	U+0919 U+094D U+091B U+094D U+092F		7	U+094D U+091B U+094D U+092F
+828	achya2	pua-only	base	U+F59D		Other	1000	pres				0	
+829	achvya	pua-only	base	U+F59E		Other	950	pres				0	U+094D U+091B U+094D U+0935 U+094D U+092F
+830	uGa	shaped	base	U+F59F		Other	1900	half pres	ङ्क	U+0919 U+094D U+0915		6412	U+0919
+831	ucha	shaped	base	U+F5A0		Other	1800	half pres	छ्क	U+091B U+094D U+0915		6427	U+091B
+832	ucha2	pua-only	base	U+F5A1		Other	1800	half pres				0	
+833	uTa	shaped	base	U+F5A2		Other	1600	half pres	ट्क	U+091F U+094D U+0915		6261	U+091F
+834	uTha	shaped	base	U+F5A3		Other	1550	half pres	ठ्क	U+0920 U+094D U+0915		6261	U+0920
+835	uDa	shaped	base	U+F5A4		Other	1600	half pres	ड्क	U+0921 U+094D U+0915		6431	U+0919
+836	uDha	shaped	base	U+F5A5		Other	1500	half pres	ढ्क	U+0922 U+094D U+0915		6429	U+0922
+837	uda	shaped	base	U+F5A6		Other	1550	half pres	द्क	U+0926 U+094D U+0915		4790	U+0926
+838	upTa	shaped	base	U+F5A7		Other	1650	half pres	प्ट्क	U+092A U+094D U+091F U+094D U+0915		83	U+092A U+094D U+091F
+839	upTha	shaped	base	U+F5A8		Other	1650	half pres	प्ठ्क	U+092A U+094D U+0920 U+094D U+0915		83	U+092A U+094D U+0920
+840	uSTa	shaped	base	U+F5A9		Other	1650	half pres	ष्ट्क	U+0937 U+094D U+091F U+094D U+0915		75	U+0937 U+094D U+091F
+841	uSTha	shaped	base	U+F5AA		Other	1650	half pres	ष्ठ्क	U+0937 U+094D U+0920 U+094D U+0915		75	U+0937 U+094D U+0920
+842	uGa1	shaped	base	U+F5AB		Other	2050	pres	ङ्क्ख	U+0919 U+094D U+0915 U+094D U+0916		29	U+0919
+843	ucha1	shaped	base	U+F5AC		Other	2000	pres	छ्क्ख	U+091B U+094D U+0915 U+094D U+0916		30	U+091B
+844	ucha21	pua-only	base	U+F5AD		Other	2000	pres				0	
+845	uTa1	shaped	base	U+F5AE		Other	1800	pres	ट्क्ख	U+091F U+094D U+0915 U+094D U+0916		29	U+091F
+846	uTha1	shaped	base	U+F5AF		Other	1750	pres	ठ्क्ख	U+0920 U+094D U+0915 U+094D U+0916		30	U+0920
+847	uDa1	shaped	base	U+F5B0		Other	1750	pres	ड्क्ख	U+0921 U+094D U+0915 U+094D U+0916		29	U+0919
+848	uDha1	shaped	base	U+F5B1		Other	1700	pres	ढ्क्ख	U+0922 U+094D U+0915 U+094D U+0916		30	U+0922
+849	uda1	shaped	base	U+F5B2		Other	1750	pres vatu	द्क्ख	U+0926 U+094D U+0915 U+094D U+0916		25	U+0926
+850	upTa1	shaped	base	U+F5B3		Other	1850	pres	प्ट्स्क	U+092A U+094D U+091F U+094D U+0938 U+094D U+0915		1	U+092A U+094D U+091F
+851	upTha1	shaped	base	U+F5B4		Other	1850	pres	प्ठ्स्क	U+092A U+094D U+0920 U+094D U+0938 U+094D U+0915		1	U+092A U+094D U+0920
+852	uSTa1	shaped	base	U+F5B5		Other	1850	pres	ष्ट्स्क	U+0937 U+094D U+091F U+094D U+0938 U+094D U+0915		1	U+0937 U+094D U+091F
+853	uSTha1	shaped	base	U+F5B6		Other	1850	pres	ष्ठ्स्क	U+0937 U+094D U+0920 U+094D U+0938 U+094D U+0915		1	U+0937 U+094D U+0920
+854	uGa2	shaped	base	U+F5B7		Other	2200	pres	ङ्क्छ	U+0919 U+094D U+0915 U+094D U+091B		4	U+0919
+855	uDa2	shaped	base	U+F5B8		Other	1900	pres	ड्त्स्क	U+0921 U+094D U+0924 U+094D U+0938 U+094D U+0915		1	U+0919
+856	uTa2	shaped	base	U+F5B9		Other	1900	pres	ट्त्स्क	U+091F U+094D U+0924 U+094D U+0938 U+094D U+0915		1	U+091F
+857	aka	shaped	mark	U+F5BA		Other	600	pres	ङ्क	U+0919 U+094D U+0915		11199	U+094D U+0915
+858	akka	shaped	mark	U+F5BB		Other	600	pres	ङ्क्क	U+0919 U+094D U+0915 U+094D U+0915		294	U+094D U+0915 U+094D U+0915
+859	akkra	pua-only	mark	U+F5BC		Other	600	pres				0	U+094D U+0915 U+094D U+0915 U+094D
+860	akkha	shaped	mark	U+F5BD		Other	600	pres	ङ्क्ख	U+0919 U+094D U+0915 U+094D U+0916		7	U+094D U+0915 U+094D U+0916
+861	akGa	shaped	mark	U+F5BE		Other	600	pres	ङ्क्ङ	U+0919 U+094D U+0915 U+094D U+0919		14	U+094D U+0915 U+094D U+0919
+862	akcha	shaped	mark	U+F5BF		Other	600	pres	ङ्क्छ	U+0919 U+094D U+0915 U+094D U+091B		2	U+094D U+0915 U+094D U+091B
+863	akchna	pua-only	mark	U+F5C0		Other	600	pres				0	U+094D U+0915 U+094D U+091B U+094D U+0928
+864	akchrva	pua-only	mark	U+F5C1		Other	600	pres				0	U+094D U+0915 U+094D U+091B U+094D U+094D U+0935
+865	akchla	pua-only	mark	U+F5C2		Other	600	pres				0	U+094D U+0915 U+094D U+091B U+094D U+0932
+866	akchla1	pua-only	mark	U+F5C3		Other	600	pres				0	
+867	akchva	pua-only	mark	U+F5C4		Other	600	pres				0	U+094D U+0915 U+094D U+091B U+094D U+0935
+868	akta	shaped	mark	U+F5C5		Other	600	pres	ङ्क्त	U+0919 U+094D U+0915 U+094D U+0924		7	U+094D U+0915 U+094D U+0924
+869	aktra	pua-only	mark	U+F5C6		Other	600	pres				0	U+094D U+0915 U+094D U+0924 U+094D
+870	aktva	pua-only	mark	U+F5C7		Other	600	pres				0	U+094D U+0915 U+094D U+0924 U+094D U+0935
+871	aktha	shaped	mark	U+F5C8		Other	600	pres	ङ्क्थ	U+0919 U+094D U+0915 U+094D U+0925		7	U+094D U+0915 U+094D U+0925
+872	akna	shaped	mark	U+F5C9		Other	600	pres	ङ्क्न	U+0919 U+094D U+0915 U+094D U+0928		7	U+094D U+0915 U+094D U+0928
+873	akra	shaped	mark	U+F5CA		Other	600	pres	ङ्क्र	U+0919 U+094D U+0915 U+094D U+0930		7	U+094D U+0915 U+094D
+874	akra1	pua-only	mark	U+F5CB		Other	600					0	
+875	akla	shaped	mark	U+F5CC		Other	600	pres	ङ्क्ल	U+0919 U+094D U+0915 U+094D U+0932		7	U+094D U+0915 U+094D U+0932
+876	akla1	pua-only	mark	U+F5CD		Other	600	pres				0	
+877	akva	shaped	mark	U+F5CE		Other	600	pres	ङ्क्व	U+0919 U+094D U+0915 U+094D U+0935		7	U+094D U+0915 U+094D U+0935
+878	akza	shaped	mark	U+F5CF		Other	600	pres	ङ्क्श	U+0919 U+094D U+0915 U+094D U+0936		7	U+094D U+0915 U+094D U+0936
+879	akza1	pua-only	mark	U+F5D0		Other	600	pres				0	
+880	akza2	pua-only	mark	U+F5D1		Other	600					0	
+881	akzca	pua-only	mark	U+F5D2		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D U+091A
+882	akzna	pua-only	mark	U+F5D3		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D U+0928
+883	akzra	pua-only	mark	U+F5D4		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D
+884	akzla	pua-only	mark	U+F5D5		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D U+0932
+885	akzla1	pua-only	mark	U+F5D6		Other	600	pres				0	
+886	akzva	pua-only	mark	U+F5D7		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D U+0935
+887	aksa	shaped	mark	U+F5D8		Other	600	pres	ङ्क्स	U+0919 U+094D U+0915 U+094D U+0938		7	U+094D U+0915 U+094D U+0938
+888	akska	shaped	mark	U+F5D9		Other	600	pres	ङ्क्स्क	U+0919 U+094D U+0915 U+094D U+0938 U+094D U+0915		1	U+094D U+0915 U+094D U+0938 U+094D U+0915
+889	akskha	pua-only	mark	U+F5DA		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0916
+890	aksta	pua-only	mark	U+F5DB		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0924
+891	akstra	pua-only	mark	U+F5DC		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0924 U+094D
+892	akstha	pua-only	mark	U+F5DD		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0925
+893	aksna	pua-only	mark	U+F5DE		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0928
+894	akspa	pua-only	mark	U+F5DF		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+092A
+895	akspra	pua-only	mark	U+F5E0		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+092A U+094D
+896	akspha	pua-only	mark	U+F5E1		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+092B
+897	aksra	pua-only	mark	U+F5E2		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D
+898	aksrva	pua-only	mark	U+F5E3		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+094D U+0935
+899	aksva	pua-only	mark	U+F5E4		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0935
+900	aksvra	pua-only	mark	U+F5E5		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0935 U+094D
+901	akha	shaped	mark	U+F5E6		Other	600	pres	ङ्ख	U+0919 U+094D U+0916		763	U+094D U+0916
+902	akhra	shaped	mark	U+F5E7		Other	600	pres	ङ्ख्र	U+0919 U+094D U+0916 U+094D U+0930		7	U+094D U+0916 U+094D
+903	akhla	shaped	mark	U+F5E8		Other	600	pres	ङ्ख्ल	U+0919 U+094D U+0916 U+094D U+0932		7	U+094D U+0916 U+094D U+0932
+904	akhla1	pua-only	mark	U+F5E9		Other	600	pres				0	
+905	akhva	shaped	mark	U+F5EA		Other	600	pres	ङ्ख्व	U+0919 U+094D U+0916 U+094D U+0935		7	U+094D U+0916 U+094D U+0935
+906	aga	shaped	mark	U+F5EB		Other	600	pres	ङ्ग	U+0919 U+094D U+0917		654	U+094D U+0917
+907	aggha	shaped	mark	U+F5EC		Other	600	pres	ङ्ग्घ	U+0919 U+094D U+0917 U+094D U+0918		7	U+094D U+0917 U+094D U+0918
+908	agdha	shaped	mark	U+F5ED		Other	600	pres	ङ्ग्ध	U+0919 U+094D U+0917 U+094D U+0927		7	U+094D U+0917 U+094D U+0927
+909	agdha1	pua-only	mark	U+F5EE		Other	600	pres				0	
+910	agdhva	pua-only	mark	U+F5EF		Other	600	pres				0	U+094D U+0917 U+094D U+0927 U+094D U+0935
+911	agdhva1	pua-only	mark	U+F5F0		Other	600	pres				0	
+912	agna	shaped	mark	U+F5F1		Other	600	pres	ङ्ग्न	U+0919 U+094D U+0917 U+094D U+0928		6	U+094D U+0917 U+094D U+0928
+913	agra	shaped	mark	U+F5F2		Other	600	pres	ङ्ग्र	U+0919 U+094D U+0917 U+094D U+0930		6	U+094D U+0917 U+094D
+914	agrva	pua-only	mark	U+F5F3		Other	600	pres				0	U+094D U+0917 U+094D U+094D U+0935
+915	agla	shaped	mark	U+F5F4		Other	600	pres	ङ्ग्ल	U+0919 U+094D U+0917 U+094D U+0932		6	U+094D U+0917 U+094D U+0932
+916	agla1	pua-only	mark	U+F5F5		Other	600	pres				0	
+917	agva	shaped	mark	U+F5F6		Other	600	pres	ङ्ग्व	U+0919 U+094D U+0917 U+094D U+0935		6	U+094D U+0917 U+094D U+0935
+918	agha	shaped	mark	U+F5F7		Other	600	pres	ङ्घ	U+0919 U+094D U+0918		654	U+094D U+0918
+919	aghna	shaped	mark	U+F5F8		Other	600	pres	ङ्घ्न	U+0919 U+094D U+0918 U+094D U+0928		6	U+094D U+0918 U+094D U+0928
+920	aghra	shaped	mark	U+F5F9		Other	600	pres	ङ्घ्र	U+0919 U+094D U+0918 U+094D U+0930		6	U+094D U+0918 U+094D
+921	aghrva	pua-only	mark	U+F5FA		Other	600	pres				0	U+094D U+0918 U+094D U+094D U+0935
+922	aghva	shaped	mark	U+F5FB		Other	600	pres	ङ्घ्व	U+0919 U+094D U+0918 U+094D U+0935		6	U+094D U+0918 U+094D U+0935
+923	aGa	shaped	mark	U+F5FC		Other	600	pres	छ्ङ	U+091B U+094D U+0919		1105	U+094D U+0919
+924	aGa1	shaped	mark	U+F5FD		Other	600	pres	ङ्ङ	U+0919 U+094D U+0919		442	U+094D U+0919
+925	aGna	shaped	mark	U+F5FE		Other	600	pres	ङ्ङ्न	U+0919 U+094D U+0919 U+094D U+0928		7	U+094D U+0919 U+094D U+0928
+926	aGrva	pua-only	mark	U+F5FF		Other	600	pres				0	U+094D U+0919 U+094D U+094D U+0935
+927	aGla	shaped	mark	U+F600		Other	600	pres	ङ्ङ्ल	U+0919 U+094D U+0919 U+094D U+0932		7	U+094D U+0919 U+094D U+0932
+928	aGla1	pua-only	mark	U+F601		Other	600	pres				0	
+929	aGva	shaped	mark	U+F602		Other	600	pres	ङ्ङ्व	U+0919 U+094D U+0919 U+094D U+0935		7	U+094D U+0919 U+094D U+0935
+930	aca	shaped	mark	U+F603		Other	600	pres	ङ्च	U+0919 U+094D U+091A		763	U+094D U+091A
+931	acpha	shaped	mark	U+F604		Other	600	pres	ङ्च्फ	U+0919 U+094D U+091A U+094D U+092B		7	U+094D U+091A U+094D U+092B
+932	acra	shaped	mark	U+F605		Other	600	pres	ङ्च्र	U+0919 U+094D U+091A U+094D U+0930		7	U+094D U+091A U+094D
+933	acla	shaped	mark	U+F606		Other	600	pres	ङ्च्ल	U+0919 U+094D U+091A U+094D U+0932		7	U+094D U+091A U+094D U+0932
+934	acla1	pua-only	mark	U+F607		Other	600	pres				0	
+935	acca	shaped	mark	U+F608		Other	600	pres	ङ्च्च	U+0919 U+094D U+091A U+094D U+091A		7	U+094D U+091A U+094D U+091A
+936	acva	shaped	mark	U+F609		Other	600	pres	ङ्च्व	U+0919 U+094D U+091A U+094D U+0935		7	U+094D U+091A U+094D U+0935
+937	acha	shaped	mark	U+F60A		Other	600	pres	ङ्छ	U+0919 U+094D U+091B		1540	U+094D U+091B
+938	acha2	pua-only	mark	U+F60B		Other	600	pres				0	
+939	achna	shaped	mark	U+F60C		Other	600	pres	ङ्छ्न	U+0919 U+094D U+091B U+094D U+0928		7	U+094D U+091B U+094D U+0928
+940	achrva	pua-only	mark	U+F60D		Other	600	pres				0	U+094D U+091B U+094D U+094D U+0935
+941	achla	shaped	mark	U+F60E		Other	600	pres	ङ्छ्ल	U+0919 U+094D U+091B U+094D U+0932		7	U+094D U+091B U+094D U+0932
+942	achla1	pua-only	mark	U+F60F		Other	600	pres				0	
+943	achva	shaped	mark	U+F610		Other	600	pres	ङ्छ्व	U+0919 U+094D U+091B U+094D U+0935		7	U+094D U+091B U+094D U+0935
+944	aja	shaped	mark	U+F611		Other	600	pres	ङ्ज	U+0919 U+094D U+091C		763	U+094D U+091C
+945	ajra	shaped	mark	U+F612		Other	600	pres	ङ्ज्र	U+0919 U+094D U+091C U+094D U+0930		7	U+094D U+091C U+094D
+946	ajva	shaped	mark	U+F613		Other	600	pres	ङ्ज्व	U+0919 U+094D U+091C U+094D U+0935		7	U+094D U+091C U+094D U+0935
+947	ajha	shaped	mark	U+F614		Other	600	pres	ङ्झ	U+0919 U+094D U+091D		763	U+094D U+091D
+948	ajhra	shaped	mark	U+F615		Other	600	pres	ङ्झ्र	U+0919 U+094D U+091D U+094D U+0930		7	U+094D U+091D U+094D
+949	ajhva	shaped	mark	U+F616		Other	600	pres	ङ्झ्व	U+0919 U+094D U+091D U+094D U+0935		7	U+094D U+091D U+094D U+0935
+950	ajha1	pua-only	mark	U+F617		Other	600	pres				0	
+951	ajhra1	pua-only	mark	U+F618		Other	600	pres				0	
+952	ajhva1	pua-only	mark	U+F619		Other	600	pres				0	
+953	ajha2	pua-only	mark	U+F61A		Other	600	pres				0	U+094D U+091D
+954	ajhva2	pua-only	mark	U+F61B		Other	600	pres				0	U+094D U+091D U+094D U+0935
+955	aYa	shaped	mark	U+F61C		Other	600	pres	ङ्ञ	U+0919 U+094D U+091E		763	U+094D U+091E
+956	aYna	shaped	mark	U+F61D		Other	600	pres	ङ्ञ्न	U+0919 U+094D U+091E U+094D U+0928		7	U+094D U+091E U+094D U+0928
+957	aYra	shaped	mark	U+F61E		Other	600	pres	ङ्ञ्र	U+0919 U+094D U+091E U+094D U+0930		7	U+094D U+091E U+094D
+958	aTa	shaped	mark	U+F61F		Other	600	pres	ङ्ट	U+0919 U+094D U+091F		1547	U+094D U+091F
+959	aTna	shaped	mark	U+F620		Other	600	pres	ङ्ट्न	U+0919 U+094D U+091F U+094D U+0928		7	U+094D U+091F U+094D U+0928
+960	aTrva	pua-only	mark	U+F621		Other	600	pres				0	U+094D U+091F U+094D U+094D U+0935
+961	aTla	shaped	mark	U+F622		Other	600	pres	ङ्ट्ल	U+0919 U+094D U+091F U+094D U+0932		7	U+094D U+091F U+094D U+0932
+962	aTla1	pua-only	mark	U+F623		Other	600	pres				0	
+963	aTva	shaped	mark	U+F624		Other	600	pres	ङ्ट्व	U+0919 U+094D U+091F U+094D U+0935		7	U+094D U+091F U+094D U+0935
+964	aTha	shaped	mark	U+F625		Other	600	pres	ङ्ठ	U+0919 U+094D U+0920		1547	U+094D U+0920
+965	aThna	shaped	mark	U+F626		Other	600	pres	ङ्ठ्न	U+0919 U+094D U+0920 U+094D U+0928		7	U+094D U+0920 U+094D U+0928
+966	aThrva	pua-only	mark	U+F627		Other	600	pres				0	U+094D U+0920 U+094D U+094D U+0935
+967	aThla	shaped	mark	U+F628		Other	600	pres	ङ्ठ्ल	U+0919 U+094D U+0920 U+094D U+0932		7	U+094D U+0920 U+094D U+0932
+968	aThla1	pua-only	mark	U+F629		Other	600	pres				0	
+969	aThva	shaped	mark	U+F62A		Other	600	pres	ङ्ठ्व	U+0919 U+094D U+0920 U+094D U+0935		7	U+094D U+0920 U+094D U+0935
+970	aDa	shaped	mark	U+F62B		Other	600	pres	छ्ड	U+091B U+094D U+0921		1095	U+094D U+0921
+971	aDa1	shaped	mark	U+F62C		Other	600	pres	ङ्ड	U+0919 U+094D U+0921		438	U+094D U+0921
+972	aDDa	shaped	mark	U+F62D		Other	600	pres	ङ्ड्ड	U+0919 U+094D U+0921 U+094D U+0921		14	U+094D U+0921 U+094D U+0921
+973	aDna	shaped	mark	U+F62E		Other	600	pres	ङ्ड्न	U+0919 U+094D U+0921 U+094D U+0928		7	U+094D U+0921 U+094D U+0928
+974	aDrva	pua-only	mark	U+F62F		Other	600	pres				0	U+094D U+0921 U+094D U+094D U+0935
+975	aDla	shaped	mark	U+F630		Other	600	pres	ङ्ड्ल	U+0919 U+094D U+0921 U+094D U+0932		7	U+094D U+0921 U+094D U+0932
+976	aDla1	pua-only	mark	U+F631		Other	600	pres				0	
+977	aDva	shaped	mark	U+F632		Other	600	pres	ङ्ड्व	U+0919 U+094D U+0921 U+094D U+0935		7	U+094D U+0921 U+094D U+0935
+978	aDha	shaped	mark	U+F633		Other	600	pres	ङ्ढ	U+0919 U+094D U+0922		1547	U+094D U+0922
+979	aDhna	shaped	mark	U+F634		Other	600	pres	ङ्ढ्न	U+0919 U+094D U+0922 U+094D U+0928		7	U+094D U+0922 U+094D U+0928
+980	aDhrva	pua-only	mark	U+F635		Other	600	pres				0	U+094D U+0922 U+094D U+094D U+0935
+981	aDhla	shaped	mark	U+F636		Other	600	pres	ङ्ढ्ल	U+0919 U+094D U+0922 U+094D U+0932		7	U+094D U+0922 U+094D U+0932
+982	aDhla1	pua-only	mark	U+F637		Other	600	pres				0	
+983	aDhva	shaped	mark	U+F638		Other	600	pres	ङ्ढ्व	U+0919 U+094D U+0922 U+094D U+0935		7	U+094D U+0922 U+094D U+0935
+984	aNa	shaped	mark	U+F639		Other	600	pres	ङ्ण	U+0919 U+094D U+0923		763	U+094D U+0923
+985	aNna	shaped	mark	U+F63A		Other	600	pres	ङ्ण्न	U+0919 U+094D U+0923 U+094D U+0928		7	U+094D U+0923 U+094D U+0928
+986	aNra	shaped	mark	U+F63B		Other	600	pres	ङ्ण्र	U+0919 U+094D U+0923 U+094D U+0930		7	U+094D U+0923 U+094D
+987	aNva	shaped	mark	U+F63C		Other	600	pres	ङ्ण्व	U+0919 U+094D U+0923 U+094D U+0935		7	U+094D U+0923 U+094D U+0935
+988	aNa1	pua-only	mark	U+F63D		Other	600	pres				0	
+989	aNna1	pua-only	mark	U+F63E		Other	600	pres				0	
+990	aNra1	pua-only	mark	U+F63F		Other	600	pres				0	
+991	aNva1	pua-only	mark	U+F640		Other	600	pres				0	
+992	ata	shaped	mark	U+F641		Other	600	pres	ङ्त	U+0919 U+094D U+0924		763	U+094D U+0924
+993	atta	shaped	mark	U+F642		Other	600	pres	ङ्त्त	U+0919 U+094D U+0924 U+094D U+0924		7	U+094D U+0924 U+094D U+0924
+994	atra	shaped	mark	U+F643		Other	600	pres	ङ्त्र	U+0919 U+094D U+0924 U+094D U+0930		7	U+094D U+0924 U+094D
+995	atrva	pua-only	mark	U+F644		Other	600	pres				0	U+094D U+0924 U+094D U+094D U+0935
+996	atva	shaped	mark	U+F645		Other	600	pres	ङ्त्व	U+0919 U+094D U+0924 U+094D U+0935		7	U+094D U+0924 U+094D U+0935
+997	atsa	shaped	mark	U+F646		Other	600	pres	ङ्त्स	U+0919 U+094D U+0924 U+094D U+0938		7	U+094D U+0924 U+094D U+0938
+998	atska	shaped	mark	U+F647		Other	600	pres	ङ्त्स्क	U+0919 U+094D U+0924 U+094D U+0938 U+094D U+0915		7	U+094D U+0924 U+094D U+0938 U+094D U+0915
+999	atskha	pua-only	mark	U+F648		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0916
+1000	atsta	pua-only	mark	U+F649		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0924
+1001	atstra	pua-only	mark	U+F64A		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0924 U+094D
+1002	atstha	pua-only	mark	U+F64B		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0925
+1003	atsna	pua-only	mark	U+F64C		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0928
+1004	atspa	pua-only	mark	U+F64D		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+092A
+1005	atspra	pua-only	mark	U+F64E		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+092A U+094D
+1006	atspha	pua-only	mark	U+F64F		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+092B
+1007	atsra	pua-only	mark	U+F650		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D
+1008	atsrva	pua-only	mark	U+F651		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+094D U+0935
+1009	atsva	pua-only	mark	U+F652		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0935
+1010	atsvra	pua-only	mark	U+F653		Other	600	pres				0	U+094D U+0924 U+094D U+0938 U+094D U+0935 U+094D
+1011	atha	shaped	mark	U+F654		Other	600	pres	ङ्थ	U+0919 U+094D U+0925		763	U+094D U+0925
+1012	athra	shaped	mark	U+F655		Other	600	pres	ङ्थ्र	U+0919 U+094D U+0925 U+094D U+0930		7	U+094D U+0925 U+094D
+1013	athva	shaped	mark	U+F656		Other	600	pres	ङ्थ्व	U+0919 U+094D U+0925 U+094D U+0935		7	U+094D U+0925 U+094D U+0935
+1014	ada	shaped	mark	U+F657		Other	600	pres	ङ्द	U+0919 U+094D U+0926		1278	U+094D U+0926
+1015	adra	shaped	mark	U+F658		Other	600	pres	ङ्द्र	U+0919 U+094D U+0926 U+094D U+0930		12	U+094D U+0926
+1016	adrva	pua-only	mark	U+F659		Other	600	pres				0	U+094D U+0926 U+094D U+0935
+1017	adla	shaped	mark	U+F65A		Other	600	pres	ङ्द्ल	U+0919 U+094D U+0926 U+094D U+0932		7	U+094D U+0926 U+094D U+0932
+1018	adla1	pua-only	mark	U+F65B		Other	600					0	
+1019	adva	shaped	mark	U+F65C		Other	600	pres	ङ्द्व	U+0919 U+094D U+0926 U+094D U+0935		6	U+094D U+0926 U+094D U+0935
+1020	adha	shaped	mark	U+F65D		Other	600	pres	ङ्ध	U+0919 U+094D U+0927		654	U+094D U+0927
+1021	adhna	shaped	mark	U+F65E		Other	600	pres	ङ्ध्न	U+0919 U+094D U+0927 U+094D U+0928		6	U+094D U+0927 U+094D U+0928
+1022	adhra	shaped	mark	U+F65F		Other	600	pres	ङ्ध्र	U+0919 U+094D U+0927 U+094D U+0930		6	U+094D U+0927 U+094D
+1023	adhrva	pua-only	mark	U+F660		Other	600	pres				0	U+094D U+0927 U+094D U+094D U+0935
+1024	adhva	shaped	mark	U+F661		Other	600	pres	ङ्ध्व	U+0919 U+094D U+0927 U+094D U+0935		6	U+094D U+0927 U+094D U+0935
+1025	adhvra	pua-only	mark	U+F662		Other	600	pres				0	U+094D U+0927 U+094D U+0935 U+094D
+1026	adha1	pua-only	mark	U+F663		Other	600	pres				0	
+1027	adhna1	pua-only	mark	U+F664		Other	600	pres				0	
+1028	adhra1	pua-only	mark	U+F665		Other	600	pres				0	
+1029	adhrva1	pua-only	mark	U+F666		Other	600	pres				0	
+1030	adhva1	pua-only	mark	U+F667		Other	600	pres				0	
+1031	adhvra1	pua-only	mark	U+F668		Other	600	pres				0	
+1032	ana	shaped	mark	U+F669		Other	600	pres	ङ्न	U+0919 U+094D U+0928		654	U+094D U+0928
+1033	anra	shaped	mark	U+F66A		Other	600	pres	ङ्न्र	U+0919 U+094D U+0928 U+094D U+0930		6	U+094D U+0928 U+094D
+1034	anva	shaped	mark	U+F66B		Other	600	pres	ङ्न्व	U+0919 U+094D U+0928 U+094D U+0935		6	U+094D U+0928 U+094D U+0935
+1035	apa	shaped	mark	U+F66C		Other	600	pres	ङ्प	U+0919 U+094D U+092A		763	U+094D U+092A
+1036	apta	shaped	mark	U+F66D		Other	600	pres	ङ्प्त	U+0919 U+094D U+092A U+094D U+0924		7	U+094D U+092A U+094D U+0924
+1037	apna	shaped	mark	U+F66E		Other	600	pres	ङ्प्न	U+0919 U+094D U+092A U+094D U+0928		7	U+094D U+092A U+094D U+0928
+1038	apra	shaped	mark	U+F66F		Other	600	pres	ङ्प्र	U+0919 U+094D U+092A U+094D U+0930		7	U+094D U+092A U+094D
+1039	aprva	pua-only	mark	U+F670		Other	600	pres				0	U+094D U+092A U+094D U+094D U+0935
+1040	apla	shaped	mark	U+F671		Other	600	pres	ङ्प्ल	U+0919 U+094D U+092A U+094D U+0932		7	U+094D U+092A U+094D U+0932
+1041	apla1	pua-only	mark	U+F672		Other	600	pres				0	
+1042	apva	shaped	mark	U+F673		Other	600	pres	ङ्प्व	U+0919 U+094D U+092A U+094D U+0935		7	U+094D U+092A U+094D U+0935
+1043	apsa	shaped	mark	U+F674		Other	600	pres	ङ्प्स	U+0919 U+094D U+092A U+094D U+0938		7	U+094D U+092A U+094D U+0938
+1044	apha	shaped	mark	U+F675		Other	600	pres	ङ्फ	U+0919 U+094D U+092B		763	U+094D U+092B
+1045	aphra	shaped	mark	U+F676		Other	600	pres	ङ्फ्र	U+0919 U+094D U+092B U+094D U+0930		7	U+094D U+092B U+094D
+1046	aphva	shaped	mark	U+F677		Other	600	pres	ङ्फ्व	U+0919 U+094D U+092B U+094D U+0935		7	U+094D U+092B U+094D U+0935
+1047	aba	shaped	mark	U+F678		Other	600	pres	ङ्ब	U+0919 U+094D U+092C		654	U+094D U+092C
+1048	abna	shaped	mark	U+F679		Other	600	pres	ङ्ब्न	U+0919 U+094D U+092C U+094D U+0928		7	U+094D U+092C U+094D U+0928
+1049	abra	shaped	mark	U+F67A		Other	600	pres	ङ्ब्र	U+0919 U+094D U+092C U+094D U+0930		6	U+094D U+092C U+094D
+1050	abla	shaped	mark	U+F67B		Other	600	pres	ङ्ब्ल	U+0919 U+094D U+092C U+094D U+0932		6	U+094D U+092C U+094D U+0932
+1051	abla1	pua-only	mark	U+F67C		Other	600	pres				0	
+1052	abva	shaped	mark	U+F67D		Other	600	pres	ङ्ब्व	U+0919 U+094D U+092C U+094D U+0935		6	U+094D U+092C U+094D U+0935
+1053	abha	shaped	mark	U+F67E		Other	600	pres	ङ्भ	U+0919 U+094D U+092D		654	U+094D U+092D
+1054	abhra	shaped	mark	U+F67F		Other	600	pres	ङ्भ्र	U+0919 U+094D U+092D U+094D U+0930		6	U+094D U+092D U+094D
+1055	abhrva	pua-only	mark	U+F680		Other	600	pres				0	U+094D U+092D U+094D U+094D U+0935
+1056	abhla	shaped	mark	U+F681		Other	600	pres	ङ्भ्ल	U+0919 U+094D U+092D U+094D U+0932		6	U+094D U+092D U+094D U+0932
+1057	abhla2	pua-only	mark	U+F682		Other	600	pres				0	
+1058	abhva	shaped	mark	U+F683		Other	600	pres	ङ्भ्व	U+0919 U+094D U+092D U+094D U+0935		6	U+094D U+092D U+094D U+0935
+1059	abha1	pua-only	mark	U+F684		Other	600	pres				0	
+1060	abhra1	pua-only	mark	U+F685		Other	600	pres				0	
+1061	abhrva1	pua-only	mark	U+F686		Other	600	pres				0	
+1062	abhla1	pua-only	mark	U+F687		Other	600	pres				0	
+1063	abhla21	pua-only	mark	U+F688		Other	600	pres				0	
+1064	abhva1	pua-only	mark	U+F689		Other	600	pres				0	
+1065	ama	shaped	mark	U+F68A		Other	600	pres	ङ्म	U+0919 U+094D U+092E		655	U+094D U+092E
+1066	amna	shaped	mark	U+F68B		Other	600	pres	ङ्म्न	U+0919 U+094D U+092E U+094D U+0928		7	U+094D U+092E U+094D U+0928
+1067	amra	shaped	mark	U+F68C		Other	600	pres	ङ्म्र	U+0919 U+094D U+092E U+094D U+0930		7	U+094D U+092E U+094D
+1068	amrva	pua-only	mark	U+F68D		Other	600	pres				0	U+094D U+092E U+094D U+094D U+0935
+1069	amla	shaped	mark	U+F68E		Other	600	pres	ङ्म्ल	U+0919 U+094D U+092E U+094D U+0932		7	U+094D U+092E U+094D U+0932
+1070	amla1	pua-only	mark	U+F68F		Other	600	pres				0	
+1071	amva	shaped	mark	U+F690		Other	600	pres	ङ्म्व	U+0919 U+094D U+092E U+094D U+0935		7	U+094D U+092E U+094D U+0935
+1072	aya	shaped	mark	U+F691		Other	600	pres	ङ्य्य्क	U+0919 U+094D U+092F U+094D U+092F U+094D U+0915		7	U+094D U+092F
+1073	arva	shaped	mark	U+F692		Other	600	pres	ङ्र्व	U+0919 U+094D U+0930 U+094D U+0935		6	U+094D U+094D U+0935
+1074	ala	shaped	mark	U+F693		Other	600	pres	ङ्ल	U+0919 U+094D U+0932		642	U+094D U+0932
+1075	ala1	pua-only	mark	U+F694		Other	600	pres				0	
+1076	alra	shaped	mark	U+F695		Other	600	pres	ङ्ल्र	U+0919 U+094D U+0932 U+094D U+0930		7	U+094D U+0932 U+094D
+1077	alla	shaped	mark	U+F696		Other	600	pres	ङ्ल्ल	U+0919 U+094D U+0932 U+094D U+0932		6	U+094D U+0932 U+094D U+0932
+1078	alla1	pua-only	mark	U+F697		Other	600	pres				0	
+1079	alva	shaped	mark	U+F698		Other	600	pres	ङ्ल्व	U+0919 U+094D U+0932 U+094D U+0935		6	U+094D U+0932 U+094D U+0935
+1080	aLa	shaped	mark	U+F699		Other	600	pres	ङ्ळ	U+0919 U+094D U+0933		770	U+094D U+0933
+1081	aLva	shaped	mark	U+F69A		Other	600	pres	ङ्ळ्व	U+0919 U+094D U+0933 U+094D U+0935		7	U+094D U+0933 U+094D U+0935
+1082	ava	shaped	mark	U+F69B		Other	600	pres	ङ्व	U+0919 U+094D U+0935		654	U+094D U+0935
+1083	avna	shaped	mark	U+F69C		Other	600	pres	ङ्व्न	U+0919 U+094D U+0935 U+094D U+0928		7	U+094D U+0935 U+094D U+0928
+1084	avra	shaped	mark	U+F69D		Other	600	pres	ङ्व्र	U+0919 U+094D U+0935 U+094D U+0930		6	U+094D U+0935 U+094D
+1085	avla	shaped	mark	U+F69E		Other	600	pres	ङ्व्ल	U+0919 U+094D U+0935 U+094D U+0932		6	U+094D U+0935 U+094D U+0932
+1086	avla1	pua-only	mark	U+F69F		Other	600	pres				0	
+1087	avva	shaped	mark	U+F6A0		Other	600	pres	ङ्व्व	U+0919 U+094D U+0935 U+094D U+0935		6	U+094D U+0935 U+094D U+0935
+1088	aza	shaped	mark	U+F6A1		Other	600	pres	ङ्श	U+0919 U+094D U+0936		749	U+094D U+0936
+1089	aza1	pua-only	mark	U+F6A2		Other	600	pres				0	
+1090	aza2	pua-only	mark	U+F6A3		Other	600					0	
+1091	azca	shaped	mark	U+F6A4		Other	600	pres	ङ्श्च	U+0919 U+094D U+0936 U+094D U+091A		7	U+094D U+0936 U+094D U+091A
+1092	azna	shaped	mark	U+F6A5		Other	600	pres	ङ्श्न	U+0919 U+094D U+0936 U+094D U+0928		7	U+094D U+0936 U+094D U+0928
+1093	azra	shaped	mark	U+F6A6		Other	600	pres	ङ्श्र	U+0919 U+094D U+0936 U+094D U+0930		7	U+094D U+0936 U+094D
+1094	azrva	pua-only	mark	U+F6A7		Other	600	pres				0	U+094D U+0936 U+094D U+094D U+0935
+1095	azla	shaped	mark	U+F6A8		Other	600	pres	ङ्श्ल	U+0919 U+094D U+0936 U+094D U+0932		7	U+094D U+0936 U+094D U+0932
+1096	azla1	pua-only	mark	U+F6A9		Other	600	pres				0	
+1097	azva	shaped	mark	U+F6AA		Other	600	pres	ङ्श्व	U+0919 U+094D U+0936 U+094D U+0935		7	U+094D U+0936 U+094D U+0935
+1098	aSa	shaped	mark	U+F6AB		Other	600	pres	ङ्ष	U+0919 U+094D U+0937		763	U+094D U+0937
+1099	aSka	shaped	mark	U+F6AC		Other	600	pres	ङ्ष्क	U+0919 U+094D U+0937 U+094D U+0915		294	U+094D U+0937 U+094D U+0915
+1100	aSTa	shaped	mark	U+F6AD		Other	600	pres	ङ्ष्ट	U+0919 U+094D U+0937 U+094D U+091F		14	U+094D U+0937 U+094D U+091F
+1101	aSTha	shaped	mark	U+F6AE		Other	600	pres	ङ्ष्ठ	U+0919 U+094D U+0937 U+094D U+0920		14	U+094D U+0937 U+094D U+0920
+1102	aSNa	shaped	mark	U+F6AF		Other	600	pres	ङ्ष्ण	U+0919 U+094D U+0937 U+094D U+0923		7	U+094D U+0937 U+094D U+0923
+1103	aSNa1	pua-only	mark	U+F6B0		Other	600	pres				0	
+1104	aSpha	shaped	mark	U+F6B1		Other	600	pres	ङ्ष्फ	U+0919 U+094D U+0937 U+094D U+092B		7	U+094D U+0937 U+094D U+092B
+1105	aSta	shaped	mark	U+F6B2		Other	600	pres	ङ्ष्त	U+0919 U+094D U+0937 U+094D U+0924		7	U+094D U+0937 U+094D U+0924
+1106	aStha	shaped	mark	U+F6B3		Other	600	pres	ङ्ष्थ	U+0919 U+094D U+0937 U+094D U+0925		7	U+094D U+0937 U+094D U+0925
+1107	aSna	shaped	mark	U+F6B4		Other	600	pres	ङ्ष्न	U+0919 U+094D U+0937 U+094D U+0928		7	U+094D U+0937 U+094D U+0928
+1108	aSra	shaped	mark	U+F6B5		Other	600	pres	ङ्ष्र	U+0919 U+094D U+0937 U+094D U+0930		7	U+094D U+0937 U+094D
+1109	aSrva	pua-only	mark	U+F6B6		Other	600	pres				0	U+094D U+0937 U+094D U+094D U+0935
+1110	aSla	shaped	mark	U+F6B7		Other	600	pres	ङ्ष्ल	U+0919 U+094D U+0937 U+094D U+0932		7	U+094D U+0937 U+094D U+0932
+1111	aSla1	pua-only	mark	U+F6B8		Other	600	pres				0	
+1112	aSva	shaped	mark	U+F6B9		Other	600	pres	ङ्ष्व	U+0919 U+094D U+0937 U+094D U+0935		7	U+094D U+0937 U+094D U+0935
+1113	asa	shaped	mark	U+F6BA		Other	600	pres	ङ्स	U+0919 U+094D U+0938		763	U+094D U+0938
+1114	aska	shaped	mark	U+F6BB		Other	600	pres	ङ्स्क	U+0919 U+094D U+0938 U+094D U+0915		294	U+094D U+0938 U+094D U+0915
+1115	askha	shaped	mark	U+F6BC		Other	600	pres	ङ्स्ख	U+0919 U+094D U+0938 U+094D U+0916		7	U+094D U+0938 U+094D U+0916
+1116	asta	shaped	mark	U+F6BD		Other	600	pres	ङ्स्त	U+0919 U+094D U+0938 U+094D U+0924		7	U+094D U+0938 U+094D U+0924
+1117	astra	pua-only	mark	U+F6BE		Other	600	pres				0	U+094D U+0938 U+094D U+0924 U+094D
+1118	astha	shaped	mark	U+F6BF		Other	600	pres	ङ्स्थ	U+0919 U+094D U+0938 U+094D U+0925		7	U+094D U+0938 U+094D U+0925
+1119	asna	shaped	mark	U+F6C0		Other	600	pres	ङ्स्न	U+0919 U+094D U+0938 U+094D U+0928		7	U+094D U+0938 U+094D U+0928
+1120	aspa	shaped	mark	U+F6C1		Other	600	pres	ङ्स्प	U+0919 U+094D U+0938 U+094D U+092A		7	U+094D U+0938 U+094D U+092A
+1121	aspra	pua-only	mark	U+F6C2		Other	600	pres				0	U+094D U+0938 U+094D U+092A U+094D
+1122	aspha	shaped	mark	U+F6C3		Other	600	pres	ङ्स्फ	U+0919 U+094D U+0938 U+094D U+092B		7	U+094D U+0938 U+094D U+092B
+1123	asra	shaped	mark	U+F6C4		Other	600	pres	ङ्स्र	U+0919 U+094D U+0938 U+094D U+0930		7	U+094D U+0938 U+094D
+1124	asrva	pua-only	mark	U+F6C5		Other	600	pres				0	U+094D U+0938 U+094D U+094D U+0935
+1125	asla	shaped	mark	U+F6C6		Other	600	pres	ङ्स्ल	U+0919 U+094D U+0938 U+094D U+0932		7	U+094D U+0938 U+094D U+0932
+1126	asla1	pua-only	mark	U+F6C7		Other	600	pres				0	
+1127	asva	shaped	mark	U+F6C8		Other	600	pres	ङ्स्व	U+0919 U+094D U+0938 U+094D U+0935		7	U+094D U+0938 U+094D U+0935
+1128	asvra	pua-only	mark	U+F6C9		Other	600	pres				0	U+094D U+0938 U+094D U+0935 U+094D
+1129	aha	shaped	mark	U+F6CA		Other	600	pres	ङ्ह	U+0919 U+094D U+0939		735	U+094D U+0939
+1130	ahna	shaped	mark	U+F6CB		Other	600	pres	ङ्ह्न	U+0919 U+094D U+0939 U+094D U+0928		7	U+094D U+0939 U+094D U+0928
+1131	ahna1	pua-only	mark	U+F6CC		Other	600					0	U+094D U+0939 U+094D U+0928
+1132	ahra	shaped	mark	U+F6CD		Other	600	pres	ङ्ह्र	U+0919 U+094D U+0939 U+094D U+0930		7	U+094D U+0939 U+094D
+1133	ahra1	pua-only	mark	U+F6CE		Other	600					0	U+094D U+0939 U+094D
+1134	ahla	shaped	mark	U+F6CF		Other	600	pres	ङ्ह्ल	U+0919 U+094D U+0939 U+094D U+0932		7	U+094D U+0939 U+094D U+0932
+1135	ahla1	pua-only	mark	U+F6D0		Other	600					0	U+094D U+0939 U+094D U+0932
+1136	ahva	shaped	mark	U+F6D1		Other	600	pres	ङ्ह्व	U+0919 U+094D U+0939 U+094D U+0935		7	U+094D U+0939 U+094D U+0935
+1137	ahva1	pua-only	mark	U+F6D2		Other	600					0	U+094D U+0939 U+094D U+0935
+1138	akSa	shaped	mark	U+F6D3		Other	600	pres	ङ्क्ष	U+0919 U+094D U+0915 U+094D U+0937		7	U+094D U+0915 U+094D U+0937
+1139	akSNa	pua-only	mark	U+F6D4		Other	600	pres				0	U+094D U+0915 U+094D U+0937 U+094D U+0923
+1140	akSra	pua-only	mark	U+F6D5		Other	600	pres				0	U+094D U+0915 U+094D U+0937 U+094D
+1141	akSla	pua-only	mark	U+F6D6		Other	600	pres				0	U+094D U+0915 U+094D U+0937 U+094D U+0932
+1142	akSla2	pua-only	mark	U+F6D7		Other	600	pres				0	
+1143	akSva	pua-only	mark	U+F6D8		Other	600	pres				0	U+094D U+0915 U+094D U+0937 U+094D U+0935
+1144	akSa1	pua-only	mark	U+F6D9		Other	600	pres				0	
+1145	akSNa1	pua-only	mark	U+F6DA		Other	600	pres				0	
+1146	akSra1	pua-only	mark	U+F6DB		Other	600	pres				0	
+1147	akSla1	pua-only	mark	U+F6DC		Other	600	pres				0	
+1148	akSla21	pua-only	mark	U+F6DD		Other	600	pres				0	
+1149	akSva1	pua-only	mark	U+F6DE		Other	600	pres				0	
+1150	ajYa	pua-only	mark	U+F6DF		Other	600	pres				0	U+094D U+091C U+094D U+091E
+1151	ajYra	pua-only	mark	U+F6E0		Other	600	pres				0	U+094D U+091C U+094D U+091E U+094D
+1152	ajYa1	shaped	mark	U+F6E1		Other	600	pres	ङ्ज्ञ	U+0919 U+094D U+091C U+094D U+091E		7	U+094D U+091C U+094D U+091E
+1153	ajYra1	pua-only	mark	U+F6E2		Other	600	pres				0	U+094D U+091C U+094D U+091E U+094D
+1154	akL	shaped	mark	U+F6E3		Other	600	blws	ङ्कॢ	U+0919 U+094D U+0915 U+0962		7	U+094D U+0915 U+0962
+1155	adR	shaped	mark	U+F6E4		Other	600	blws	ङ्दृ	U+0919 U+094D U+0926 U+0943		6	U+094D U+0926 U+0943
+1156	alR	shaped	mark	U+F6E5		Other	600	blws	ङ्लृ	U+0919 U+094D U+0932 U+0943		6	U+094D U+0932 U+0943
+1157	alRR	shaped	mark	U+F6E6		Other	600	blws	ङ्लॄ	U+0919 U+094D U+0932 U+0944		6	U+094D U+0932 U+0944
+1158	azR	shaped	mark	U+F6E7		Other	600	blws	ङ्शृ	U+0919 U+094D U+0936 U+0943		7	U+094D U+0936 U+0943
+1159	azRR	shaped	mark	U+F6E8		Other	600	blws	ङ्शॄ	U+0919 U+094D U+0936 U+0944		7	U+094D U+0936 U+0944
+1160	ahR	shaped	mark	U+F6E9		Other	600	blws	ङ्हृ	U+0919 U+094D U+0939 U+0943		7	U+094D U+0939 U+0943
+1161	ahRR	shaped	mark	U+F6EA		Other	600	blws	ङ्हॄ	U+0919 U+094D U+0939 U+0944		7	U+094D U+0939 U+0944
+1162	ahL	shaped	mark	U+F6EB		Other	600	blws	ङ्हॢ	U+0919 U+094D U+0939 U+0962		7	U+094D U+0939 U+0962
+1163	ahLL	shaped	mark	U+F6EC		Other	600	blws	ङ्हॣ	U+0919 U+094D U+0939 U+0963		7	U+094D U+0939 U+0963
+1164	ahvR1	pua-only	mark	U+F6ED		Other	600	blws				0	U+094D U+0939 U+094D U+0935 U+0943
+1165	ak	pua-only	mark	U+F6EE		Other	600	pres				0	U+094D U+0915
+1166	akt	pua-only	mark	U+F6EF		Other	600	pres				0	U+094D U+0915 U+094D U+0924
+1167	aktr	pua-only	mark	U+F6F0		Other	600	pres				0	U+094D U+0915 U+094D U+0924 U+094D
+1168	akr	pua-only	mark	U+F6F1		Other	600	pres				0	U+094D U+0915 U+094D
+1169	akr1	pua-only	mark	U+F6F2		Other	600					0	
+1170	akv	pua-only	mark	U+F6F3		Other	600	pres				0	U+094D U+0915 U+094D U+0935
+1171	akz	pua-only	mark	U+F6F4		Other	600	pres				0	U+094D U+0915 U+094D U+0936
+1172	akz1	pua-only	mark	U+F6F5		Other	600	pres				0	
+1173	akz2	pua-only	mark	U+F6F6		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D U+0932
+1174	akzr	pua-only	mark	U+F6F7		Other	600	pres				0	U+094D U+0915 U+094D U+0936 U+094D
+1175	aks	pua-only	mark	U+F6F8		Other	600	pres				0	U+094D U+0915 U+094D U+0938
+1176	akst	pua-only	mark	U+F6F9		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0924
+1177	akstr	pua-only	mark	U+F6FA		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D U+0924 U+094D
+1178	aksr	pua-only	mark	U+F6FB		Other	600	pres				0	U+094D U+0915 U+094D U+0938 U+094D
+1179	akh	shaped	mark	U+F6FC		Other	600	pres	ङ्ख्म	U+0919 U+094D U+0916 U+094D U+092E		14	U+094D U+0916
+1180	ag	shaped	mark	U+F6FD		Other	600	pres	ङ्ग्म	U+0919 U+094D U+0917 U+094D U+092E		12	U+094D U+0917
+1181	agdh	pua-only	mark	U+F6FE		Other	600	pres				0	U+094D U+0917 U+094D U+0927
+1182	agdh1	pua-only	mark	U+F6FF		Other	600					0	
+1183	agr	pua-only	mark	U+F700		Other	600	pres				0	U+094D U+0917 U+094D
+1184	agh	shaped	mark	U+F701		Other	600	pres	ङ्घ्म	U+0919 U+094D U+0918 U+094D U+092E		18	U+094D U+0918
+1185	aghr	pua-only	mark	U+F702		Other	600	pres				0	U+094D U+0918 U+094D
+1186	ac	shaped	mark	U+F703		Other	600	pres	ङ्च्म	U+0919 U+094D U+091A U+094D U+092E		14	U+094D U+091A
+1187	aj	shaped	mark	U+F704		Other	600	pres	ङ्ज्म	U+0919 U+094D U+091C U+094D U+092E		21	U+094D U+091C
+1188	ajr	pua-only	mark	U+F705		Other	600	pres				0	U+094D U+091C U+094D
+1189	ajh	shaped	mark	U+F706		Other	600	pres	ङ्झ्म	U+0919 U+094D U+091D U+094D U+092E		21	U+094D U+091D
+1190	ajh1	pua-only	mark	U+F707		Other	600	pres				0	
+1191	ajh2	pua-only	mark	U+F708		Other	600	pres				0	U+094D U+091D
+1192	aY	shaped	mark	U+F709		Other	600	pres	ङ्ञ्म	U+0919 U+094D U+091E U+094D U+092E		28	U+094D U+091E
+1193	aN	shaped	mark	U+F70A		Other	600	pres	ङ्ण्म	U+0919 U+094D U+0923 U+094D U+092E		21	U+094D U+0923
+1194	aNr	pua-only	mark	U+F70B		Other	600	pres				0	U+094D U+0923 U+094D
+1195	aN1	pua-only	mark	U+F70C		Other	600	pres				0	
+1196	aNr1	pua-only	mark	U+F70D		Other	600	pres				0	
+1197	at1	shaped	mark	U+F70E		Other	600	pres	ङ्त्म	U+0919 U+094D U+0924 U+094D U+092E		21	U+094D U+0924
+1198	atr	pua-only	mark	U+F70F		Other	600	pres				0	U+094D U+0924 U+094D
+1199	ats	pua-only	mark	U+F710		Other	600	pres				0	U+094D U+0924 U+094D U+0938
+1200	ath	shaped	mark	U+F711		Other	600	pres	ङ्थ्म	U+0919 U+094D U+0925 U+094D U+092E		21	U+094D U+0925
+1201	adh	shaped	mark	U+F712		Other	600	pres	ङ्ध्म	U+0919 U+094D U+0927 U+094D U+092E		18	U+094D U+0927
+1202	adhr	pua-only	mark	U+F713		Other	600	pres				0	U+094D U+0927 U+094D
+1203	adh1	pua-only	mark	U+F714		Other	600	pres				0	
+1204	adhr1	pua-only	mark	U+F715		Other	600	pres				0	
+1205	an	shaped	mark	U+F716		Other	600	pres	ङ्न्म	U+0919 U+094D U+0928 U+094D U+092E		18	U+094D U+0928
+1206	anr	pua-only	mark	U+F717		Other	600	pres				0	U+094D U+0928 U+094D
+1207	ap	shaped	mark	U+F718		Other	600	pres	ङ्प्म	U+0919 U+094D U+092A U+094D U+092E		14	U+094D U+092A
+1208	apr	pua-only	mark	U+F719		Other	600	pres				0	U+094D U+092A U+094D
+1209	aph	shaped	mark	U+F71A		Other	600	pres	ङ्फ्म	U+0919 U+094D U+092B U+094D U+092E		21	U+094D U+092B
+1210	ab	shaped	mark	U+F71B		Other	600	pres	ङ्ब्म	U+0919 U+094D U+092C U+094D U+092E		12	U+094D U+092C
+1211	abr	pua-only	mark	U+F71C		Other	600	pres				0	U+094D U+092C U+094D
+1212	abh	shaped	mark	U+F71D		Other	600	pres	ङ्भ्म	U+0919 U+094D U+092D U+094D U+092E		12	U+094D U+092D
+1213	abhr	pua-only	mark	U+F71E		Other	600	pres				0	U+094D U+092D U+094D
+1214	abh1	pua-only	mark	U+F71F		Other	600	pres				0	
+1215	abhr1	pua-only	mark	U+F720		Other	600	pres				0	
+1216	am	shaped	mark	U+F721		Other	600	pres	ङ्म्म	U+0919 U+094D U+092E U+094D U+092E		13	U+094D U+092E
+1217	amr	pua-only	mark	U+F722		Other	600	pres				0	U+094D U+092E U+094D
+1218	ay	shaped	mark	U+F723		Other	600	pres	ङ्य्म	U+0919 U+094D U+092F U+094D U+092E		14	U+094D U+092F
+1219	al	shaped	mark	U+F724		Other	600	pres	ङ्ल्म	U+0919 U+094D U+0932 U+094D U+092E		12	U+094D U+0932
+1220	aL	shaped	mark	U+F725		Other	600	pres	ङ्ळ्म	U+0919 U+094D U+0933 U+094D U+092E		21	U+094D U+0933
+1221	av	shaped	mark	U+F726		Other	600	pres	ङ्व्म	U+0919 U+094D U+0935 U+094D U+092E		12	U+094D U+0935
+1222	avr	pua-only	mark	U+F727		Other	600	pres				0	U+094D U+0935 U+094D
+1223	az	shaped	mark	U+F728		Other	600	pres	ङ्श्म	U+0919 U+094D U+0936 U+094D U+092E		14	U+094D U+0936
+1224	az1	pua-only	mark	U+F729		Other	600	pres				0	
+1225	az2	pua-only	mark	U+F72A		Other	600	pres				0	U+094D U+0936 U+094D U+0932
+1226	azc	pua-only	mark	U+F72B		Other	600	pres				0	U+094D U+0936 U+094D U+091A
+1227	azr	pua-only	mark	U+F72C		Other	600	pres				0	U+094D U+0936 U+094D
+1228	azv	pua-only	mark	U+F72D		Other	600	pres				0	U+094D U+0936 U+094D U+0935
+1229	aS	shaped	mark	U+F72E		Other	600	pres	ङ्ष्म	U+0919 U+094D U+0937 U+094D U+092E		14	U+094D U+0937
+1230	aSr	pua-only	mark	U+F72F		Other	600	pres				0	U+094D U+0937 U+094D
+1231	as	shaped	mark	U+F730		Other	600	pres	ङ्स्म	U+0919 U+094D U+0938 U+094D U+092E		14	U+094D U+0938
+1232	ast	pua-only	mark	U+F731		Other	600	pres				0	U+094D U+0938 U+094D U+0924
+1233	astr	pua-only	mark	U+F732		Other	600	pres				0	U+094D U+0938 U+094D U+0924 U+094D
+1234	asr	pua-only	mark	U+F733		Other	600					0	U+094D U+0938 U+094D U+094D U+0935
+1235	asv	pua-only	mark	U+F734		Other	600	pres				0	U+094D U+0938 U+094D U+0935
+1236	ah	shaped	mark	U+F735		Other	600	pres	ङ्ह्म	U+0919 U+094D U+0939 U+094D U+092E		14	U+094D U+0939
+1237	ahr	pua-only	mark	U+F736		Other	600	pres				0	U+094D U+0939 U+094D
+1238	ahr1	pua-only	mark	U+F737		Other	600	pres				0	U+094D U+0939 U+094D
+1239	akS	pua-only	mark	U+F738		Other	600	pres				0	U+094D U+0915 U+094D U+0937
+1240	akS1	pua-only	mark	U+F739		Other	600	pres				0	
+1241	ajY	pua-only	mark	U+F73A		Other	600	pres				0	U+094D U+091C U+094D U+091E
+1242	ajY1	pua-only	mark	U+F73B		Other	600	pres				0	U+094D U+091C U+094D U+091E
+1243	lopa	pua-only	base	U+F73C		Other	0	akhn psts				0	U+0908
+1244	devspace1	pua-only	base	U+F12A		Other	200					0	
+1245	matra	pua-only	base	U+F128		Other	1500					0	
+1246	mAtrA	pua-only	base	U+F129		Other	1050					0	
+1247	mA1	shaped	mark				0	psts	र्कॏ	U+0930 U+094D U+0915 U+094F		697	U+094F
+1248	mA	shaped	mark				0	psts	र्कऺ	U+0930 U+094D U+0915 U+093A		2360	U+093A
+1249	anusvAra_antargomukha	encoded	base	U+1CE9	VEDIC SIGN ANUSVARA ANTARGOMUKHA	Other	2450		ᳩ	U+1CE9		1	U+1CE9
+1250	anusvAra_bahirgomukha	encoded	base	U+1CEA U+F15D	VEDIC SIGN ANUSVARA BAHIRGOMUKHA; 	Other; Other	2100		ᳪ	U+1CEA		1	U+1CEA
+1251	anusvAra_bahirgomukha1	pua-only	base	U+F73D		Other	2100					0	
+1252	anusvAra_vAmagomukha1	encoded	base	U+1CEB	VEDIC SIGN ANUSVARA VAMAGOMUKHA	Other	2050		ᳫ	U+1CEB		1	U+1CEB
+1253	anusvAra_vAmagomukha11	pua-only	base	U+F73E		Other	2150					0	
+1254	anusvAra_vAmagomukha2	encoded	base	U+1CEC	VEDIC SIGN ANUSVARA VAMAGOMUKHA WITH TAIL	Other	2200		ᳬ	U+1CEC		1	U+1CEC
+1255	anusvAra_vAmagomukha21	pua-only	base	U+F73F		Other	2300					0	
+1256	dIrghaanusvAra1	encoded	base	U+1CEE	VEDIC SIGN HEXIFORM LONG ANUSVARA	Other	2100		ᳮ	U+1CEE		1	U+1CEE
+1257	dIrghaanusvAra11	pua-only	base	U+F169		Other	2200					0	
+1258	dIrghaanusvAra12	pua-only	base	U+F16B U+F16C	; 	Other; Other	2050					0	
+1259	dIrghaanusvAra13	pua-only	base	U+F16A U+F170	; 	Other; Other	2300					0	
+1260	dIrghaanusvAra2	encoded	base	U+1CEF U+F16E U+F16F	VEDIC SIGN LONG ANUSVARA; ; 	Other; Other; Other	1950		ᳯ	U+1CEF		1	U+1CEF
+1261	dIrghaanusvAra21	pua-only	base	U+F172		Other	1700					0	
+1262	dIrghaanusvAra3	encoded	base	U+1CF0	VEDIC SIGN RTHANG LONG ANUSVARA	Other	1800		ᳰ	U+1CF0		1	U+1CF0
+1263	dIrghaanusvAra31	pua-only	base	U+F171		Other	2050					0	
+1264	dIrghaanusvAra32	pua-only	base	U+F740		Other	1750					0	
+1265	anusvAra_ubhayatomukha	encoded	base	U+1CF1	VEDIC SIGN ANUSVARA UBHAYATO MUKHA	Other	1700		ᳱ	U+1CF1		1	U+1CF1
+1266	anusvAra_ubhayatomukha11	pua-only	base	U+F140 U+F143 U+F148 U+F149	; ; ; 	Other; Other; Other; Other	1950					0	
+1267	candrabindu	encoded	base	U+A8F2	DEVANAGARI SIGN SPACING CANDRABINDU	Bindu	1900		ꣲ	U+A8F2		20652	U+A8F2
+1268	candrabindu_virAma	encoded	base	U+A8F3 U+E001 U+F152 U+F153 U+F157 U+F159	DEVANAGARI SIGN CANDRABINDU VIRAMA; ; ; ; ; 	Bindu; Other; Other; Other; Other; Other	1900		ꣳ	U+A8F3		20652	U+A8F3
+1269	dvicandrabindu_virAma	encoded	base	U+A8F4 U+F204	DEVANAGARI SIGN DOUBLE CANDRABINDU VIRAMA; 	Other; Other	1900		ꣴ	U+A8F4		1	U+A8F4
+1270	candrabindu_dve	encoded	base	U+A8F5 U+F156 U+F158 U+F168	DEVANAGARI SIGN CANDRABINDU TWO; ; ; 	Other; Other; Other; Other	1900		ꣵ	U+A8F5		1	U+A8F5
+1271	candrabindu_trINi	encoded	base	U+A8F6	DEVANAGARI SIGN CANDRABINDU THREE	Other	1900		ꣶ	U+A8F6		1	U+A8F6
+1272	candrabindu_avagraha	encoded	base	U+A8F7	DEVANAGARI SIGN CANDRABINDU AVAGRAHA	Other	1900		ꣷ	U+A8F7		1	U+A8F7
+1273	atharva_svarita	encoded	base	U+1CE1 U+F11F	VEDIC TONE ATHARVAVEDIC INDEPENDENT SVARITA; 	Cantillation_Mark; Other	1300		᳡	U+1CE1		3811	U+1CE1
+1274	atharva_svarita1	pua-only	base	U+F11E		Other	1050					0	
+1275	ardhavisarga	encoded	base	U+1CF2 U+F131	VEDIC SIGN ARDHAVISARGA; 	Consonant_Dead; Other	1450		ᳲ	U+1CF2		1	U+1CF2
+1276	ardhavisarga1	pua-only	base	U+F13C		Other	950					0	
+1277	ardhavisarga2	pua-only	base	U+F13A		Other	950					0	
+1278	jihvAmUlIya	encoded	base	U+0CF1	KANNADA SIGN JIHVAMULIYA	Consonant_With_Stacker	1450					0	U+0CF1
+1279	jihvAmUlIya1	pua-only	base	U+F136		Other	1350					0	
+1280	jihvAmUlIya2	pua-only	base	U+F137		Other	1450					0	
+1281	jihvAmUlIya3	pua-only	base	U+F13B U+F13D	; 	Other; Other	1400					0	
+1282	upadhmAnIya	encoded	base	U+0CF2 U+1CF3 U+F132	KANNADA SIGN UPADHMANIYA; VEDIC SIGN ROTATED ARDHAVISARGA; 	Consonant_With_Stacker; Consonant_Dead; Other	1450		ᳳ	U+1CF3		1	U+0CF2
+1283	upadhmAnIya1	pua-only	base	U+F138 U+F14E	; 	Other; Other	1600					0	
+1284	upadhmAnIya2	pua-only	base	U+F139 U+F14F	; 	Other; Other	1600					0	
+1285	upadhmAnIya3	pua-only	base	U+F133		Other	1450					0	
+1286	visarga_svarita	encoded	base	U+1CE2 U+F12D U+F12E U+F12F	VEDIC SIGN VISARGA SVARITA; ; ; 	Other; Other; Other; Other	1500	psts	᳢	U+1CE2		3811	U+1CE2
+1287	visarga_udAtta1	encoded	base	U+1CE3	VEDIC SIGN VISARGA UDATTA	Other	1600	psts	᳣	U+1CE3		3811	U+1CE3
+1288	visarga_udAtta2	encoded	base	U+1CE4	VEDIC SIGN REVERSED VISARGA UDATTA	Other	1600	psts	᳤	U+1CE4		3811	U+1CE4
+1289	visarga_udAtta21	pua-only	base	U+F741		Other	1500	psts				0	
+1290	visarga_anudAtta1	encoded	base	U+1CE5	VEDIC SIGN VISARGA ANUDATTA	Other	1500	psts	᳥	U+1CE5		3811	U+1CE5
+1291	visarga_anudAtta2	encoded	base	U+1CE6	VEDIC SIGN REVERSED VISARGA ANUDATTA	Other	1500	psts	᳦	U+1CE6		3811	U+1CE6
+1292	visarga_anudAtta21	pua-only	base	U+F742		Other	1500	psts				0	
+1293	visarga_udAtta3	encoded	base	U+1CE7	VEDIC SIGN VISARGA UDATTA WITH TAIL	Other	1550	psts	᳧	U+1CE7		3811	U+1CE7
+1294	visarga_anudAtta3	encoded	base	U+1CE8	VEDIC SIGN VISARGA ANUDATTA WITH TAIL	Other	1500	psts	᳨	U+1CE8		3811	U+1CE8
+1295	visarga1	shaped	mark	U+F743		Other	0	psts	कः᳢	U+0915 U+0903 U+1CE2		350	U+1CE2
+1296	tiryak	encoded	mark	U+1CED	VEDIC SIGN TIRYAK	Other	0	psts	᳭	U+1CED		3811	U+1CED
+1297	yajur_adhonyubja_svarita	encoded	mark	U+1CD5 U+F1A7	VEDIC TONE YAJURVEDIC AGGRAVATED INDEPENDENT SVARITA; 	Cantillation_Mark; Other	0	psts	᳕	U+1CD5		3811	U+1CD5
+1298	yajur_adhahkonna_svarita	encoded	mark	U+1CD6 U+F1A3	VEDIC TONE YAJURVEDIC INDEPENDENT SVARITA; 	Cantillation_Mark; Other	0	psts	᳖	U+1CD6		3811	U+1CD6
+1299	yajur_kathaka_svarita1	encoded	mark	U+1CD7	VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA	Cantillation_Mark	0	psts	᳗	U+1CD7		3811	U+1CD7
+1300	yajur_adhazcandra	encoded	mark	U+1CD8 U+F1A5 U+F1B7	VEDIC TONE CANDRA BELOW; ; 	Cantillation_Mark; Other; Other	0	psts	᳘	U+1CD8		3811	U+1CD8
+1301	yajur_kathaka_svarita2	encoded	mark	U+1CD9 U+F1B0	VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA SCHROEDER; 	Cantillation_Mark; Other	0	psts	᳙	U+1CD9		3811	U+1CD9
+1302	yajur_kathaka_anudAtta	encoded	mark	U+1CDC U+F1B3	VEDIC TONE KATHAKA ANUDATTA; 	Cantillation_Mark; Other	0	psts	᳜	U+1CDC		3811	U+1CDC
+1303	yajur_adhobindu	encoded	mark	U+1CDD U+F1AA	VEDIC TONE DOT BELOW; 	Cantillation_Mark; Other	0	psts	᳝	U+1CDD		3811	U+1CDD
+1304	zatapatha_adhodvibindu	encoded	mark	U+1CDE U+F1AB	VEDIC TONE TWO DOTS BELOW; 	Cantillation_Mark; Other	0	psts	᳞	U+1CDE		3811	U+1CDE
+1305	zatapatha_adhastribindu	encoded	mark	U+1CDF U+F1AC	VEDIC TONE THREE DOTS BELOW; 	Cantillation_Mark; Other	0	psts	᳟	U+1CDF		3811	U+1CDF
+1306	yajur_kashmiri_svarita	encoded	mark	U+1CD4 U+F1BA U+F1BB U+F1BC	VEDIC SIGN YAJURVEDIC MIDLINE SVARITA; ; ; 	Cantillation_Mark; Other; Other; Other	0	psts	᳔	U+1CD4		3811	U+1CD4
+1307	sAma_preGkha	encoded	mark	U+1CD2 U+F178 U+F1C3 U+F1C4	VEDIC TONE PRENKHA; ; ; 	Cantillation_Mark; Other; Other; Other	0		᳒	U+1CD2		3811	U+1CD2
+1308	sAma_karSaNa	encoded	mark	U+1CD0 U+F17B	VEDIC TONE KARSHANA; 	Cantillation_Mark; Other	0		᳐	U+1CD0		3811	U+1CD0
+1309	sAma_zara	encoded	mark	U+1CD1 U+F17A U+F1D8 U+F1D9	VEDIC TONE SHARA; ; ; 	Cantillation_Mark; Other; Other; Other	0		᳑	U+1CD1		3811	U+1CD1
+1310	sAma_dvidaNDa	pua-only	mark	U+F1BD U+F1FA U+F201 U+F202 U+F203	; ; ; ; 	Other; Other; Other; Other; Other	0					0	
+1311	sAma_kampa	pua-only	mark	U+F190		Other	0					0	
+1312	sAma_zUnyam	encoded	mark	U+A8E0 U+F18F	COMBINING DEVANAGARI DIGIT ZERO; 	Cantillation_Mark; Other	0		꣠	U+A8E0		3811	U+A8E0
+1313	sAma_ekam	encoded	mark	U+A8E1 U+F186 U+F1C5	COMBINING DEVANAGARI DIGIT ONE; ; 	Cantillation_Mark; Other; Other	0		꣡	U+A8E1		3811	U+A8E1
+1314	sAma_ekam1	pua-only	mark	U+F744		Other	0					0	
+1315	sAma_dve	encoded	mark	U+A8E2 U+F187 U+F1C6	COMBINING DEVANAGARI DIGIT TWO; ; 	Cantillation_Mark; Other; Other	0		꣢	U+A8E2		3811	U+A8E2
+1316	sAma_trINi	encoded	mark	U+A8E3 U+F188 U+F1C7	COMBINING DEVANAGARI DIGIT THREE; ; 	Cantillation_Mark; Other; Other	0		꣣	U+A8E3		3811	U+A8E3
+1317	sAma_catvAri	encoded	mark	U+A8E4 U+F189 U+F1C8	COMBINING DEVANAGARI DIGIT FOUR; ; 	Cantillation_Mark; Other; Other	0		꣤	U+A8E4		3811	U+A8E4
+1318	sAma_catvAri1	pua-only	mark	U+F745		Other	0					0	
+1319	sAma_paYca	encoded	mark	U+A8E5 U+F18A U+F1C9	COMBINING DEVANAGARI DIGIT FIVE; ; 	Cantillation_Mark; Other; Other	0		꣥	U+A8E5		3811	U+A8E5
+1320	sAma_paYca1	pua-only	mark	U+F746		Other	0					0	
+1321	sAma_SaT	encoded	mark	U+A8E6 U+F18B U+F1CA	COMBINING DEVANAGARI DIGIT SIX; ; 	Cantillation_Mark; Other; Other	0		꣦	U+A8E6		3811	U+A8E6
+1322	sAma_SaT1	pua-only	mark	U+F747		Other	0					0	
+1323	sAma_sapta	encoded	mark	U+A8E7 U+F18C U+F1CB	COMBINING DEVANAGARI DIGIT SEVEN; ; 	Cantillation_Mark; Other; Other	0		꣧	U+A8E7		3811	U+A8E7
+1324	sAma_aSTau	encoded	mark	U+A8E8 U+F18D U+F1CC	COMBINING DEVANAGARI DIGIT EIGHT; ; 	Cantillation_Mark; Other; Other	0		꣨	U+A8E8		3811	U+A8E8
+1325	sAma_aSTau1	pua-only	mark	U+F748		Other	0					0	
+1326	sAma_nava	encoded	mark	U+A8E9 U+F18E U+F1CD	COMBINING DEVANAGARI DIGIT NINE; ; 	Cantillation_Mark; Other; Other	0		꣩	U+A8E9		3811	U+A8E9
+1327	sAma_nava1	pua-only	mark	U+F749		Other	0					0	
+1328	sAma_nava2	pua-only	mark	U+F74A		Other	0					0	
+1329	sAma_nava3	pua-only	mark	U+F74B		Other	0					0	
+1330	sAma_a	encoded	mark	U+A8EA U+F1C0	COMBINING DEVANAGARI LETTER A; 	Cantillation_Mark; Other	0		꣪	U+A8EA		3811	U+A8EA
+1331	sAma_a1	pua-only	mark	U+F1DD		Other	0					0	
+1332	sAma_u	encoded	mark	U+A8EB U+F193	COMBINING DEVANAGARI LETTER U; 	Cantillation_Mark; Other	0		꣫	U+A8EB		3811	U+A8EB
+1333	sAma_ka	encoded	mark	U+A8EC U+F192	COMBINING DEVANAGARI LETTER KA; 	Cantillation_Mark; Other	0		꣬	U+A8EC		3811	U+A8EC
+1334	sAma_na	encoded	mark	U+A8ED U+F1C1	COMBINING DEVANAGARI LETTER NA; 	Cantillation_Mark; Other	0		꣭	U+A8ED		3811	U+A8ED
+1335	sAma_pa	encoded	mark	U+A8EE	COMBINING DEVANAGARI LETTER PA	Cantillation_Mark	0		꣮	U+A8EE		3811	U+A8EE
+1336	sAma_ra	encoded	mark	U+A8EF U+F191	COMBINING DEVANAGARI LETTER RA; 	Cantillation_Mark; Other	0		꣯	U+A8EF		3811	U+A8EF
+1337	sAma_vi	encoded	mark	U+A8F0 U+F1E0	COMBINING DEVANAGARI LETTER VI; 	Cantillation_Mark; Other	0		꣰	U+A8F0		3811	U+A8F0
+1338	sAma_avagraha	encoded	mark	U+A8F1 U+F194 U+F1E1	COMBINING DEVANAGARI SIGN AVAGRAHA; ; 	Cantillation_Mark; Other; Other	0		꣱	U+A8F1		3811	U+A8F1
+1339	uniF74C	shaped	mark	U+F74C		Other	0	blws	ङ्र्	U+0919 U+094D U+0930 U+094D		1326	U+094D U+094D
+1340	uniF74D	shaped	mark	U+F74D		Other	0	blws	ङ्रु	U+0919 U+094D U+0930 U+0941		673	U+094D U+0941
+1341	uniF74E	shaped	mark	U+F74E		Other	0	blws	ङ्रू	U+0919 U+094D U+0930 U+0942		673	U+094D U+0942
+1342	uniF74F	shaped	mark	U+F74F		Other	0	blws	ङ्रृ	U+0919 U+094D U+0930 U+0943		673	U+094D U+0943
+1343	uniF750	shaped	mark	U+F750		Other	0	blws	ङ्रॄ	U+0919 U+094D U+0930 U+0944		673	U+094D U+0944
+1344	uniF751	shaped	mark	U+F751		Other	0	blws	ङ्रॢ	U+0919 U+094D U+0930 U+0962		673	U+094D U+0962
+1345	uniF752	shaped	mark	U+F752		Other	0	blws	ङ्रॣ	U+0919 U+094D U+0930 U+0963		673	U+094D U+0963
+1346	uniA832	encoded	base	U+A832	NORTH INDIC FRACTION THREE QUARTERS	Other	2100		꠲	U+A832		1	U+A832
+1347	uniA833	encoded	base	U+A833	NORTH INDIC FRACTION ONE SIXTEENTH	Other	2000		꠳	U+A833		1	U+A833
+1348	uniA834	encoded	base	U+A834	NORTH INDIC FRACTION ONE EIGHTH	Other	2000		꠴	U+A834		1	U+A834
+1349	uniA835	encoded	base	U+A835	NORTH INDIC FRACTION THREE SIXTEENTHS	Other	2000		꠵	U+A835		1	U+A835
+1350	uniA836	encoded	base	U+A836	NORTH INDIC QUARTER MARK	Other	1400		꠶	U+A836		1	U+A836
+1351	uniA837	encoded	base	U+A837	NORTH INDIC PLACEHOLDER MARK	Other	1950		꠷	U+A837		1	U+A837
+1352	uniA838	encoded	base	U+A838	NORTH INDIC RUPEE MARK	Other	1050		꠸	U+A838		1	U+A838
+1353	uniA839	encoded	base	U+A839	NORTH INDIC QUANTITY MARK	Other	1300		꠹	U+A839		1	U+A839
+1354	uniF753	shaped	mark	U+F753		Other	0	psts	खु	U+0916 U+0941		5826	U+0941
+1355	uniE004	pua-only	base	U+E004		Other	1900					0	
+1356	uniE005	pua-only	base	U+E005		Other	1900					0	
+1357	uniE006	pua-only	base	U+E006		Other	1900					0	
+1358	uniF205	pua-only	base	U+F205		Other	1900					0	
+1359	uniF206	pua-only	base	U+F206		Other	1900					0	
+1360	uniF207	pua-only	base	U+F207		Other	1900					0	
+1361	uniF1DC	pua-only	base	U+F1DC		Other	1450					0	
+1362	uniF184	pua-only	base	U+F184		Other	1400					0	
+1363	uniF185	pua-only	base	U+F185		Other	1700					0	
+1364	uniF134	pua-only	base	U+F134 U+F154 U+F155	; ; 	Other; Other; Other	1450					0	
+1365	uniF135	pua-only	base	U+F135		Other	1500					0	
+1366	uniF13E	pua-only	base	U+F13E		Other	1500					0	
+1367	uniF144	pua-only	base	U+F144		Other	1600					0	
+1368	uniF13F	pua-only	base	U+F13F		Other	1500					0	
+1369	uniF141	pua-only	base	U+F141 U+F146	; 	Other; Other	1500					0	
+1370	uniF142	pua-only	base	U+F142 U+F147	; 	Other; Other	1600					0	
+1371	uniF145	pua-only	base	U+F145		Other	1500					0	
+1372	uniF14A	pua-only	base	U+F14A U+F14B	; 	Other; Other	1550					0	
+1373	uniF14C	pua-only	base	U+F14C U+F14D	; 	Other; Other	1500					0	
+1374	uniF15A	pua-only	base	U+F15A U+F15B	; 	Other; Other	2450					0	
+1375	uniF15C	pua-only	base	U+F15C		Other	2200					0	
+1376	uniF15F	pua-only	base	U+F15F		Other	2100					0	
+1377	uniF160	pua-only	base	U+F160		Other	2100					0	
+1378	uniF161	pua-only	base	U+F161		Other	2100					0	
+1379	uniF162	pua-only	base	U+F162		Other	2100					0	
+1380	uniF166	pua-only	base	U+F166		Other	2100					0	
+1381	uniF167	pua-only	base	U+F167		Other	2100					0	
+1382	uniF163	pua-only	base	U+F163		Other	2200					0	
+1383	uniF164	pua-only	base	U+F164		Other	2050					0	
+1384	uniF165	pua-only	base	U+F165		Other	2100					0	
+1385	uniF16D	pua-only	base	U+F16D		Other	2300					0	
+1386	uni1CF4	encoded	mark	U+1CF4 U+F179	VEDIC TONE CANDRA ABOVE; 	Cantillation_Mark; Other	0		᳴	U+1CF4		3811	U+1CF4
+1387	uni0956	encoded	mark	U+0956	DEVANAGARI VOWEL SIGN UE	Vowel_Dependent	0	psts	ॖ	U+0956		9540	U+0956
+1388	uni0957	encoded	mark	U+0957	DEVANAGARI VOWEL SIGN UUE	Vowel_Dependent	0	psts	ॗ	U+0957		9540	U+0957
+1389	uni093A	encoded	mark	U+093A	DEVANAGARI VOWEL SIGN OE	Vowel_Dependent	0	psts	ऺ	U+093A		28832	U+093A
+1390	uniF754	shaped	mark	U+F754		Other	0	psts	ॏ	U+094F		8843	U+094F
+1391	uni093B	encoded	base	U+093B	DEVANAGARI VOWEL SIGN OOE	Vowel_Dependent	750					0	U+093B
+1392	uni094F	encoded	base	U+094F	DEVANAGARI VOWEL SIGN AW	Vowel_Dependent	750					0	U+094F
+1393	uni0973	encoded	base	U+0973	DEVANAGARI LETTER OE	Vowel_Independent	2250					0	U+0973
+1394	uni0974	encoded	base	U+0974	DEVANAGARI LETTER OOE	Vowel_Independent	3000					0	U+0974
+1395	uni0975	encoded	base	U+0975	DEVANAGARI LETTER AW	Vowel_Independent	3000					0	U+0975
+1396	uni0976	encoded	base	U+0976	DEVANAGARI LETTER UE	Vowel_Independent	2250					0	U+0976
+1397	uni0977	encoded	base	U+0977	DEVANAGARI LETTER UUE	Vowel_Independent	2250					0	U+0977
+1398	uni20B9	encoded	base	U+20B9	INDIAN RUPEE SIGN	Other	1300					0	U+20B9
+1399	exclam	encoded	base	U+0021	EXCLAMATION MARK	Other	1105					0	U+0021
+1400	quotedbl	encoded	base	U+0022	QUOTATION MARK	Other	1265					0	U+0022
+1401	numbersign	encoded	base	U+0023	NUMBER SIGN	Other	2304					0	U+0023
+1402	dollar	encoded	base	U+0024	DOLLAR SIGN	Other	1749					0	U+0024
+1403	percent	encoded	base	U+0025	PERCENT SIGN	Other	2612					0	U+0025
+1404	ampersand	encoded	base	U+0026	AMPERSAND	Other	2447					0	U+0026
+1405	quotesingle	encoded	base	U+0027	APOSTROPHE	Other	756					0	U+0027
+1406	parenleft	encoded	base	U+0028	LEFT PARENTHESIS	Other	1072					0	U+0028
+1407	parenright	encoded	base	U+0029	RIGHT PARENTHESIS	Other	1072					0	U+0029
+1408	asterisk	encoded	base	U+002A	ASTERISK	Other	1375					0	U+002A
+1409	plus	encoded	base	U+002B	PLUS SIGN	Other	2304					0	U+002B
+1410	comma	encoded	base	U+002C	COMMA	Other	874					0	U+002C
+1411	hyphen	encoded	base	U+002D	HYPHEN-MINUS	Consonant_Placeholder	929					0	U+002D
+1412	period	encoded	base	U+002E	FULL STOP	Other	874					0	U+002E
+1413	slash	encoded	base	U+002F	SOLIDUS	Other	927					0	U+002F
+1414	zero	encoded	base	U+0030	DIGIT ZERO	Number	1749					0	U+0030
+1415	one	encoded	base	U+0031	DIGIT ONE	Number	1749					0	U+0031
+1416	two	encoded	base	U+0032	DIGIT TWO	Number	1749					0	U+0032
+1417	three	encoded	base	U+0033	DIGIT THREE	Number	1749					0	U+0033
+1418	four	encoded	base	U+0034	DIGIT FOUR	Number	1749					0	U+0034
+1419	five	encoded	base	U+0035	DIGIT FIVE	Number	1749					0	U+0035
+1420	six	encoded	base	U+0036	DIGIT SIX	Number	1749					0	U+0036
+1421	seven	encoded	base	U+0037	DIGIT SEVEN	Number	1749					0	U+0037
+1422	eight	encoded	base	U+0038	DIGIT EIGHT	Number	1749					0	U+0038
+1423	nine	encoded	base	U+0039	DIGIT NINE	Number	1749					0	U+0039
+1424	colon	encoded	base	U+003A	COLON	Other	927					0	U+003A
+1425	semicolon	encoded	base	U+003B	SEMICOLON	Other	927					0	U+003B
+1426	less	encoded	base	U+003C	LESS-THAN SIGN	Other	2304					0	U+003C
+1427	equal	encoded	base	U+003D	EQUALS SIGN	Other	2304					0	U+003D
+1428	greater	encoded	base	U+003E	GREATER-THAN SIGN	Other	2304					0	U+003E
+1429	question	encoded	base	U+003F	QUESTION MARK	Other	1474					0	U+003F
+1430	at	encoded	base	U+0040	COMMERCIAL AT	Other	2750					0	U+0040
+1431	A	encoded	base	U+0041	LATIN CAPITAL LETTER A	Other	1985					0	U+0041
+1432	B	encoded	base	U+0042	LATIN CAPITAL LETTER B	Other	2021					0	U+0042
+1433	C	encoded	base	U+0043	LATIN CAPITAL LETTER C	Other	2104					0	U+0043
+1434	D	encoded	base	U+0044	LATIN CAPITAL LETTER D	Other	2205					0	U+0044
+1435	E	encoded	base	U+0045	LATIN CAPITAL LETTER E	Other	2007					0	U+0045
+1436	F	encoded	base	U+0046	LATIN CAPITAL LETTER F	Other	1908					0	U+0046
+1437	G	encoded	base	U+0047	LATIN CAPITAL LETTER G	Other	2197					0	U+0047
+1438	H	encoded	base	U+0048	LATIN CAPITAL LETTER H	Other	2398					0	U+0048
+1439	I	encoded	base	U+0049	LATIN CAPITAL LETTER I	Other	1086					0	U+0049
+1440	J	encoded	base	U+004A	LATIN CAPITAL LETTER J	Other	1103					0	U+004A
+1441	K	encoded	base	U+004B	LATIN CAPITAL LETTER K	Other	2054					0	U+004B
+1442	L	encoded	base	U+004C	LATIN CAPITAL LETTER L	Other	1826					0	U+004C
+1443	M	encoded	base	U+004D	LATIN CAPITAL LETTER M	Other	2816					0	U+004D
+1444	N	encoded	base	U+004E	LATIN CAPITAL LETTER N	Other	2406					0	U+004E
+1445	O	encoded	base	U+004F	LATIN CAPITAL LETTER O	Other	2255					0	U+004F
+1446	P	encoded	base	U+0050	LATIN CAPITAL LETTER P	Other	1851					0	U+0050
+1447	Q	encoded	base	U+0051	LATIN CAPITAL LETTER Q	Other	2255					0	U+0051
+1448	R	encoded	base	U+0052	LATIN CAPITAL LETTER R	Other	2071					0	U+0052
+1449	S	encoded	base	U+0053	LATIN CAPITAL LETTER S	Other	1884					0	U+0053
+1450	T	encoded	base	U+0054	LATIN CAPITAL LETTER T	Other	1834					0	U+0054
+1451	U	encoded	base	U+0055	LATIN CAPITAL LETTER U	Other	2318					0	U+0055
+1452	V	encoded	base	U+0056	LATIN CAPITAL LETTER V	Other	1985					0	U+0056
+1453	W	encoded	base	U+0057	LATIN CAPITAL LETTER W	Other	2827					0	U+0057
+1454	X	encoded	base	U+0058	LATIN CAPITAL LETTER X	Other	1958					0	U+0058
+1455	Y	encoded	base	U+0059	LATIN CAPITAL LETTER Y	Other	1815					0	U+0059
+1456	Z	encoded	base	U+005A	LATIN CAPITAL LETTER Z	Other	1911					0	U+005A
+1457	bracketleft	encoded	base	U+005B	LEFT SQUARE BRACKET	Other	1072					0	U+005B
+1458	backslash	encoded	base	U+005C	REVERSE SOLIDUS	Other	927					0	U+005C
+1459	bracketright	encoded	base	U+005D	RIGHT SQUARE BRACKET	Other	1072					0	U+005D
+1460	asciicircum	encoded	base	U+005E	CIRCUMFLEX ACCENT	Other	2304					0	U+005E
+1461	underscore	encoded	base	U+005F	LOW LINE	Other	1375					0	U+005F
+1462	grave	encoded	base	U+0060	GRAVE ACCENT	Other	1375					0	U+0060
+1463	a	encoded	base	U+0061	LATIN SMALL LETTER A	Other	1639					0	U+0061
+1464	b	encoded	base	U+0062	LATIN SMALL LETTER B	Other	1760					0	U+0062
+1465	c	encoded	base	U+0063	LATIN SMALL LETTER C	Other	1540					0	U+0063
+1466	d	encoded	base	U+0064	LATIN SMALL LETTER D	Other	1760					0	U+0064
+1467	e	encoded	base	U+0065	LATIN SMALL LETTER E	Other	1628					0	U+0065
+1468	f	encoded	base	U+0066	LATIN SMALL LETTER F	Other	1017					0	U+0066
+1469	g	encoded	base	U+0067	LATIN SMALL LETTER G	Other	1760					0	U+0067
+1470	h	encoded	base	U+0068	LATIN SMALL LETTER H	Other	1771					0	U+0068
+1471	i	encoded	base	U+0069	LATIN SMALL LETTER I	Other	880					0	U+0069
+1472	j	encoded	base	U+006A	LATIN SMALL LETTER J	Other	852					0	U+006A
+1473	k	encoded	base	U+006B	LATIN SMALL LETTER K	Other	1666					0	U+006B
+1474	l	encoded	base	U+006C	LATIN SMALL LETTER L	Other	880					0	U+006C
+1475	m	encoded	base	U+006D	LATIN SMALL LETTER M	Other	2607					0	U+006D
+1476	n	encoded	base	U+006E	LATIN SMALL LETTER N	Other	1771					0	U+006E
+1477	o	encoded	base	U+006F	LATIN SMALL LETTER O	Other	1655					0	U+006F
+1478	p	encoded	base	U+0070	LATIN SMALL LETTER P	Other	1760					0	U+0070
+1479	q	encoded	base	U+0071	LATIN SMALL LETTER Q	Other	1760					0	U+0071
+1480	r	encoded	base	U+0072	LATIN SMALL LETTER R	Other	1314					0	U+0072
+1481	s	encoded	base	U+0073	LATIN SMALL LETTER S	Other	1411					0	U+0073
+1482	t	encoded	base	U+0074	LATIN SMALL LETTER T	Other	1105					0	U+0074
+1483	u	encoded	base	U+0075	LATIN SMALL LETTER U	Other	1771					0	U+0075
+1484	v	encoded	base	U+0076	LATIN SMALL LETTER V	Other	1554					0	U+0076
+1485	w	encoded	base	U+0077	LATIN SMALL LETTER W	Other	2354					0	U+0077
+1486	x	encoded	base	U+0078	LATIN SMALL LETTER X	Other	1551					0	U+0078
+1487	y	encoded	base	U+0079	LATIN SMALL LETTER Y	Other	1554					0	U+0079
+1488	z	encoded	base	U+007A	LATIN SMALL LETTER Z	Other	1449					0	U+007A
+1489	braceleft	encoded	base	U+007B	LEFT CURLY BRACKET	Other	1749					0	U+007B
+1490	bar	encoded	base	U+007C	VERTICAL LINE	Other	927					0	U+007C
+1491	braceright	encoded	base	U+007D	RIGHT CURLY BRACKET	Other	1749					0	U+007D
+1492	asciitilde	encoded	base	U+007E	TILDE	Other	2304					0	U+007E
+1493	nonbreakingspace	encoded	base	U+00A0	NO-BREAK SPACE	Consonant_Placeholder	1749					0	U+00A0
+1494	exclamdown	encoded	base	U+00A1	INVERTED EXCLAMATION MARK	Other	1105					0	U+00A1
+1495	cent	encoded	base	U+00A2	CENT SIGN	Other	1749					0	U+00A2
+1496	sterling	encoded	base	U+00A3	POUND SIGN	Other	1749					0	U+00A3
+1497	currency	encoded	base	U+00A4	CURRENCY SIGN	Other	1749					0	U+00A4
+1498	yen	encoded	base	U+00A5	YEN SIGN	Other	1749					0	U+00A5
+1499	brokenbar	encoded	base	U+00A6	BROKEN BAR	Other	927					0	U+00A6
+1500	section	encoded	base	U+00A7	SECTION SIGN	Other	1375					0	U+00A7
+1501	dieresis	encoded	base	U+00A8	DIAERESIS	Other	1375					0	U+00A8
+1502	copyright	encoded	base	U+00A9	COPYRIGHT SIGN	Other	2750					0	U+00A9
+1503	ordfeminine	encoded	base	U+00AA	FEMININE ORDINAL INDICATOR	Other	1306					0	U+00AA
+1504	guillemotleft	encoded	base	U+00AB	LEFT-POINTING DOUBLE ANGLE QUOTATION MARK	Other	1683					0	U+00AB
+1505	logicalnot	encoded	base	U+00AC	NOT SIGN	Other	2304					0	U+00AC
+1506	sfthyphen	encoded	base	U+00AD	SOFT HYPHEN	Other	929					0	U+00AD
+1507	registered	encoded	base	U+00AE	REGISTERED SIGN	Other	2750					0	U+00AE
+1508	macron	encoded	base	U+00AF	MACRON	Other	1375					0	U+00AF
+1509	degree	encoded	base	U+00B0	DEGREE SIGN	Other	1375					0	U+00B0
+1510	plusminus	encoded	base	U+00B1	PLUS-MINUS SIGN	Other	2304					0	U+00B1
+1511	twosuperior	encoded	base	U+00B2	SUPERSCRIPT TWO	Syllable_Modifier	1103					0	U+00B2
+1512	threesuperior	encoded	base	U+00B3	SUPERSCRIPT THREE	Syllable_Modifier	1103					0	U+00B3
+1513	acute	encoded	base	U+00B4	ACUTE ACCENT	Other	1375					0	U+00B4
+1514	mu	encoded	base	U+00B5	MICRO SIGN	Other	1787					0	U+00B5
+1515	paragraph	encoded	base	U+00B6	PILCROW SIGN	Other	1749					0	U+00B6
+1516	periodcentered	encoded	base	U+00B7	MIDDLE DOT	Other	874					0	U+00B7
+1517	cedilla	encoded	base	U+00B8	CEDILLA	Other	1375					0	U+00B8
+1518	onesuperior	encoded	base	U+00B9	SUPERSCRIPT ONE	Other	1103					0	U+00B9
+1519	ordmasculine	encoded	base	U+00BA	MASCULINE ORDINAL INDICATOR	Other	1292					0	U+00BA
+1520	guillemotright	encoded	base	U+00BB	RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK	Other	1683					0	U+00BB
+1521	questiondown	encoded	base	U+00BF	INVERTED QUESTION MARK	Other	1474					0	U+00BF
+1522	Agrave	encoded	base	U+00C0	LATIN CAPITAL LETTER A WITH GRAVE	Other	1985					0	U+00C0
+1523	Aacute	encoded	base	U+00C1	LATIN CAPITAL LETTER A WITH ACUTE	Other	1985					0	U+00C1
+1524	Acircumflex	encoded	base	U+00C2	LATIN CAPITAL LETTER A WITH CIRCUMFLEX	Other	1985					0	U+00C2
+1525	Atilde	encoded	base	U+00C3	LATIN CAPITAL LETTER A WITH TILDE	Other	1985					0	U+00C3
+1526	Adieresis	encoded	base	U+00C4	LATIN CAPITAL LETTER A WITH DIAERESIS	Other	1985					0	U+00C4
+1527	Aring	encoded	base	U+00C5	LATIN CAPITAL LETTER A WITH RING ABOVE	Other	1985					0	U+00C5
+1528	AE	encoded	base	U+00C6	LATIN CAPITAL LETTER AE	Other	2753					0	U+00C6
+1529	Ccedilla	encoded	base	U+00C7	LATIN CAPITAL LETTER C WITH CEDILLA	Other	2104					0	U+00C7
+1530	Egrave	encoded	base	U+00C8	LATIN CAPITAL LETTER E WITH GRAVE	Other	2007					0	U+00C8
+1531	Eacute	encoded	base	U+00C9	LATIN CAPITAL LETTER E WITH ACUTE	Other	2007					0	U+00C9
+1532	Ecircumflex	encoded	base	U+00CA	LATIN CAPITAL LETTER E WITH CIRCUMFLEX	Other	2007					0	U+00CA
+1533	Edieresis	encoded	base	U+00CB	LATIN CAPITAL LETTER E WITH DIAERESIS	Other	2007					0	U+00CB
+1534	Igrave	encoded	base	U+00CC	LATIN CAPITAL LETTER I WITH GRAVE	Other	1086					0	U+00CC
+1535	Iacute	encoded	base	U+00CD	LATIN CAPITAL LETTER I WITH ACUTE	Other	1086					0	U+00CD
+1536	Icircumflex	encoded	base	U+00CE	LATIN CAPITAL LETTER I WITH CIRCUMFLEX	Other	1086					0	U+00CE
+1537	Idieresis	encoded	base	U+00CF	LATIN CAPITAL LETTER I WITH DIAERESIS	Other	1086					0	U+00CF
+1538	Eth	encoded	base	U+00D0	LATIN CAPITAL LETTER ETH	Other	2219					0	U+00D0
+1539	Ntilde	encoded	base	U+00D1	LATIN CAPITAL LETTER N WITH TILDE	Other	2406					0	U+00D1
+1540	Ograve	encoded	base	U+00D2	LATIN CAPITAL LETTER O WITH GRAVE	Other	2255					0	U+00D2
+1541	Oacute	encoded	base	U+00D3	LATIN CAPITAL LETTER O WITH ACUTE	Other	2255					0	U+00D3
+1542	Ocircumflex	encoded	base	U+00D4	LATIN CAPITAL LETTER O WITH CIRCUMFLEX	Other	2255					0	U+00D4
+1543	Otilde	encoded	base	U+00D5	LATIN CAPITAL LETTER O WITH TILDE	Other	2255					0	U+00D5
+1544	Odieresis	encoded	base	U+00D6	LATIN CAPITAL LETTER O WITH DIAERESIS	Other	2255					0	U+00D6
+1545	multiply	encoded	base	U+00D7	MULTIPLICATION SIGN	Consonant_Placeholder	2304					0	U+00D7
+1546	Oslash	encoded	base	U+00D8	LATIN CAPITAL LETTER O WITH STROKE	Other	2255					0	U+00D8
+1547	Ugrave	encoded	base	U+00D9	LATIN CAPITAL LETTER U WITH GRAVE	Other	2318					0	U+00D9
+1548	Uacute	encoded	base	U+00DA	LATIN CAPITAL LETTER U WITH ACUTE	Other	2318					0	U+00DA
+1549	Ucircumflex	encoded	base	U+00DB	LATIN CAPITAL LETTER U WITH CIRCUMFLEX	Other	2318					0	U+00DB
+1550	Udieresis	encoded	base	U+00DC	LATIN CAPITAL LETTER U WITH DIAERESIS	Other	2318					0	U+00DC
+1551	Yacute	encoded	base	U+00DD	LATIN CAPITAL LETTER Y WITH ACUTE	Other	1815					0	U+00DD
+1552	Thorn	encoded	base	U+00DE	LATIN CAPITAL LETTER THORN	Other	1859					0	U+00DE
+1553	germandbls	encoded	base	U+00DF	LATIN SMALL LETTER SHARP S	Other	1837					0	U+00DF
+1554	agrave	encoded	base	U+00E0	LATIN SMALL LETTER A WITH GRAVE	Other	1639					0	U+00E0
+1555	aacute	encoded	base	U+00E1	LATIN SMALL LETTER A WITH ACUTE	Other	1639					0	U+00E1
+1556	acircumflex	encoded	base	U+00E2	LATIN SMALL LETTER A WITH CIRCUMFLEX	Other	1639					0	U+00E2
+1557	atilde	encoded	base	U+00E3	LATIN SMALL LETTER A WITH TILDE	Other	1639					0	U+00E3
+1558	adieresis	encoded	base	U+00E4	LATIN SMALL LETTER A WITH DIAERESIS	Other	1639					0	U+00E4
+1559	aring	encoded	base	U+00E5	LATIN SMALL LETTER A WITH RING ABOVE	Other	1639					0	U+00E5
+1560	ae	encoded	base	U+00E6	LATIN SMALL LETTER AE	Other	2585					0	U+00E6
+1561	ccedilla	encoded	base	U+00E7	LATIN SMALL LETTER C WITH CEDILLA	Other	1540					0	U+00E7
+1562	egrave	encoded	base	U+00E8	LATIN SMALL LETTER E WITH GRAVE	Other	1628					0	U+00E8
+1563	eacute	encoded	base	U+00E9	LATIN SMALL LETTER E WITH ACUTE	Other	1628					0	U+00E9
+1564	ecircumflex	encoded	base	U+00EA	LATIN SMALL LETTER E WITH CIRCUMFLEX	Other	1628					0	U+00EA
+1565	edieresis	encoded	base	U+00EB	LATIN SMALL LETTER E WITH DIAERESIS	Other	1628					0	U+00EB
+1566	igrave	encoded	base	U+00EC	LATIN SMALL LETTER I WITH GRAVE	Other	880					0	U+00EC
+1567	iacute	encoded	base	U+00ED	LATIN SMALL LETTER I WITH ACUTE	Other	880					0	U+00ED
+1568	icircumflex	encoded	base	U+00EE	LATIN SMALL LETTER I WITH CIRCUMFLEX	Other	880					0	U+00EE
+1569	idieresis	encoded	base	U+00EF	LATIN SMALL LETTER I WITH DIAERESIS	Other	880					0	U+00EF
+1570	eth	encoded	base	U+00F0	LATIN SMALL LETTER ETH	Other	1655					0	U+00F0
+1571	ntilde	encoded	base	U+00F1	LATIN SMALL LETTER N WITH TILDE	Other	1771					0	U+00F1
+1572	ograve	encoded	base	U+00F2	LATIN SMALL LETTER O WITH GRAVE	Other	1655					0	U+00F2
+1573	oacute	encoded	base	U+00F3	LATIN SMALL LETTER O WITH ACUTE	Other	1655					0	U+00F3
+1574	ocircumflex	encoded	base	U+00F4	LATIN SMALL LETTER O WITH CIRCUMFLEX	Other	1655					0	U+00F4
+1575	otilde	encoded	base	U+00F5	LATIN SMALL LETTER O WITH TILDE	Other	1655					0	U+00F5
+1576	odieresis	encoded	base	U+00F6	LATIN SMALL LETTER O WITH DIAERESIS	Other	1655					0	U+00F6
+1577	divide	encoded	base	U+00F7	DIVISION SIGN	Other	2304					0	U+00F7
+1578	oslash	encoded	base	U+00F8	LATIN SMALL LETTER O WITH STROKE	Other	1655					0	U+00F8
+1579	ugrave	encoded	base	U+00F9	LATIN SMALL LETTER U WITH GRAVE	Other	1771					0	U+00F9
+1580	uacute	encoded	base	U+00FA	LATIN SMALL LETTER U WITH ACUTE	Other	1771					0	U+00FA
+1581	ucircumflex	encoded	base	U+00FB	LATIN SMALL LETTER U WITH CIRCUMFLEX	Other	1771					0	U+00FB
+1582	udieresis	encoded	base	U+00FC	LATIN SMALL LETTER U WITH DIAERESIS	Other	1771					0	U+00FC
+1583	yacute	encoded	base	U+00FD	LATIN SMALL LETTER Y WITH ACUTE	Other	1554					0	U+00FD
+1584	thorn	encoded	base	U+00FE	LATIN SMALL LETTER THORN	Other	1760					0	U+00FE
+1585	ydieresis	encoded	base	U+00FF	LATIN SMALL LETTER Y WITH DIAERESIS	Other	1554					0	U+00FF
+1586	Amacron	encoded	base	U+0100	LATIN CAPITAL LETTER A WITH MACRON	Other	1985					0	U+0100
+1587	amacron	encoded	base	U+0101	LATIN SMALL LETTER A WITH MACRON	Other	1639					0	U+0101
+1588	Abreve	encoded	base	U+0102	LATIN CAPITAL LETTER A WITH BREVE	Other	1985					0	U+0102
+1589	abreve	encoded	base	U+0103	LATIN SMALL LETTER A WITH BREVE	Other	1639					0	U+0103
+1590	Aogonek	encoded	base	U+0104	LATIN CAPITAL LETTER A WITH OGONEK	Other	1985					0	U+0104
+1591	aogonek	encoded	base	U+0105	LATIN SMALL LETTER A WITH OGONEK	Other	1639					0	U+0105
+1592	Cacute	encoded	base	U+0106	LATIN CAPITAL LETTER C WITH ACUTE	Other	2104					0	U+0106
+1593	cacute	encoded	base	U+0107	LATIN SMALL LETTER C WITH ACUTE	Other	1540					0	U+0107
+1594	Ccircumflex	encoded	base	U+0108	LATIN CAPITAL LETTER C WITH CIRCUMFLEX	Other	2104					0	U+0108
+1595	ccircumflex	encoded	base	U+0109	LATIN SMALL LETTER C WITH CIRCUMFLEX	Other	1540					0	U+0109
+1596	Cdotaccent	encoded	base	U+010A	LATIN CAPITAL LETTER C WITH DOT ABOVE	Other	2104					0	U+010A
+1597	cdotaccent	encoded	base	U+010B	LATIN SMALL LETTER C WITH DOT ABOVE	Other	1540					0	U+010B
+1598	Ccaron	encoded	base	U+010C	LATIN CAPITAL LETTER C WITH CARON	Other	2104					0	U+010C
+1599	ccaron	encoded	base	U+010D	LATIN SMALL LETTER C WITH CARON	Other	1540					0	U+010D
+1600	Dcaron	encoded	base	U+010E	LATIN CAPITAL LETTER D WITH CARON	Other	2205					0	U+010E
+1601	dcaron	encoded	base	U+010F	LATIN SMALL LETTER D WITH CARON	Other	1760					0	U+010F
+1602	Dcroat	encoded	base	U+0110	LATIN CAPITAL LETTER D WITH STROKE	Other	2219					0	U+0110
+1603	dcroat	encoded	base	U+0111	LATIN SMALL LETTER D WITH STROKE	Other	1760					0	U+0111
+1604	Emacron	encoded	base	U+0112	LATIN CAPITAL LETTER E WITH MACRON	Other	2007					0	U+0112
+1605	emacron	encoded	base	U+0113	LATIN SMALL LETTER E WITH MACRON	Other	1628					0	U+0113
+1606	Ebreve	encoded	base	U+0114	LATIN CAPITAL LETTER E WITH BREVE	Other	2007					0	U+0114
+1607	ebreve	encoded	base	U+0115	LATIN SMALL LETTER E WITH BREVE	Other	1628					0	U+0115
+1608	Edotaccent	encoded	base	U+0116	LATIN CAPITAL LETTER E WITH DOT ABOVE	Other	2007					0	U+0116
+1609	edotaccent	encoded	base	U+0117	LATIN SMALL LETTER E WITH DOT ABOVE	Other	1628					0	U+0117
+1610	Eogonek	encoded	base	U+0118	LATIN CAPITAL LETTER E WITH OGONEK	Other	2007					0	U+0118
+1611	eogonek	encoded	base	U+0119	LATIN SMALL LETTER E WITH OGONEK	Other	1628					0	U+0119
+1612	Ecaron	encoded	base	U+011A	LATIN CAPITAL LETTER E WITH CARON	Other	2007					0	U+011A
+1613	ecaron	encoded	base	U+011B	LATIN SMALL LETTER E WITH CARON	Other	1628					0	U+011B
+1614	Gcircumflex	encoded	base	U+011C	LATIN CAPITAL LETTER G WITH CIRCUMFLEX	Other	2197					0	U+011C
+1615	gcircumflex	encoded	base	U+011D	LATIN SMALL LETTER G WITH CIRCUMFLEX	Other	1760					0	U+011D
+1616	Gbreve	encoded	base	U+011E	LATIN CAPITAL LETTER G WITH BREVE	Other	2197					0	U+011E
+1617	gbreve	encoded	base	U+011F	LATIN SMALL LETTER G WITH BREVE	Other	1760					0	U+011F
+1618	Gdotaccent	encoded	base	U+0120	LATIN CAPITAL LETTER G WITH DOT ABOVE	Other	2197					0	U+0120
+1619	gdotaccent	encoded	base	U+0121	LATIN SMALL LETTER G WITH DOT ABOVE	Other	1760					0	U+0121
+1620	Gcommaaccent	encoded	base	U+0122	LATIN CAPITAL LETTER G WITH CEDILLA	Other	2197					0	U+0122
+1621	gcommaaccent	encoded	base	U+0123	LATIN SMALL LETTER G WITH CEDILLA	Other	1760					0	U+0123
+1622	Hcircumflex	encoded	base	U+0124	LATIN CAPITAL LETTER H WITH CIRCUMFLEX	Other	2398					0	U+0124
+1623	hcircumflex	encoded	base	U+0125	LATIN SMALL LETTER H WITH CIRCUMFLEX	Other	1771					0	U+0125
+1624	Hbar	encoded	base	U+0126	LATIN CAPITAL LETTER H WITH STROKE	Other	2398					0	U+0126
+1625	hbar	encoded	base	U+0127	LATIN SMALL LETTER H WITH STROKE	Other	1771					0	U+0127
+1626	Itilde	encoded	base	U+0128	LATIN CAPITAL LETTER I WITH TILDE	Other	1086					0	U+0128
+1627	itilde	encoded	base	U+0129	LATIN SMALL LETTER I WITH TILDE	Other	880					0	U+0129
+1628	Imacron	encoded	base	U+012A	LATIN CAPITAL LETTER I WITH MACRON	Other	1086					0	U+012A
+1629	imacron	encoded	base	U+012B	LATIN SMALL LETTER I WITH MACRON	Other	880					0	U+012B
+1630	Ibreve	encoded	base	U+012C	LATIN CAPITAL LETTER I WITH BREVE	Other	1086					0	U+012C
+1631	ibreve	encoded	base	U+012D	LATIN SMALL LETTER I WITH BREVE	Other	880					0	U+012D
+1632	Iogonek	encoded	base	U+012E	LATIN CAPITAL LETTER I WITH OGONEK	Other	1086					0	U+012E
+1633	iogonek	encoded	base	U+012F	LATIN SMALL LETTER I WITH OGONEK	Other	880					0	U+012F
+1634	Idotaccent	encoded	base	U+0130	LATIN CAPITAL LETTER I WITH DOT ABOVE	Other	1086					0	U+0130
+1635	dotlessi	encoded	base	U+0131	LATIN SMALL LETTER DOTLESS I	Other	880		ı	U+0131		0	U+0131
+1636	IJ	encoded	base	U+0132	LATIN CAPITAL LIGATURE IJ	Other	2203					0	U+0132
+1637	ij	encoded	base	U+0133	LATIN SMALL LIGATURE IJ	Other	1466					0	U+0133
+1638	Jcircumflex	encoded	base	U+0134	LATIN CAPITAL LETTER J WITH CIRCUMFLEX	Other	1103					0	U+0134
+1639	jcircumflex	encoded	base	U+0135	LATIN SMALL LETTER J WITH CIRCUMFLEX	Other	852					0	U+0135
+1640	Kcommaaccent	encoded	base	U+0136	LATIN CAPITAL LETTER K WITH CEDILLA	Other	2054					0	U+0136
+1641	kcommaaccent	encoded	base	U+0137	LATIN SMALL LETTER K WITH CEDILLA	Other	1666					0	U+0137
+1642	kgreenlandic	encoded	base	U+0138	LATIN SMALL LETTER KRA	Other	1666					0	U+0138
+1643	Lacute	encoded	base	U+0139	LATIN CAPITAL LETTER L WITH ACUTE	Other	1826					0	U+0139
+1644	lacute	encoded	base	U+013A	LATIN SMALL LETTER L WITH ACUTE	Other	880					0	U+013A
+1645	Lcommaaccent	encoded	base	U+013B	LATIN CAPITAL LETTER L WITH CEDILLA	Other	1826					0	U+013B
+1646	lcommaaccent	encoded	base	U+013C	LATIN SMALL LETTER L WITH CEDILLA	Other	880					0	U+013C
+1647	Lcaron	encoded	base	U+013D	LATIN CAPITAL LETTER L WITH CARON	Other	1826					0	U+013D
+1648	lcaron	encoded	base	U+013E	LATIN SMALL LETTER L WITH CARON	Other	1100					0	U+013E
+1649	Ldot	encoded	base	U+013F	LATIN CAPITAL LETTER L WITH MIDDLE DOT	Other	1845					0	U+013F
+1650	ldot	encoded	base	U+0140	LATIN SMALL LETTER L WITH MIDDLE DOT	Other	1279					0	U+0140
+1651	Lslash	encoded	base	U+0141	LATIN CAPITAL LETTER L WITH STROKE	Other	1840					0	U+0141
+1652	lslash	encoded	base	U+0142	LATIN SMALL LETTER L WITH STROKE	Other	891					0	U+0142
+1653	Nacute	encoded	base	U+0143	LATIN CAPITAL LETTER N WITH ACUTE	Other	2406					0	U+0143
+1654	nacute	encoded	base	U+0144	LATIN SMALL LETTER N WITH ACUTE	Other	1771					0	U+0144
+1655	Ncommaaccent	encoded	base	U+0145	LATIN CAPITAL LETTER N WITH CEDILLA	Other	2406					0	U+0145
+1656	ncommaaccent	encoded	base	U+0146	LATIN SMALL LETTER N WITH CEDILLA	Other	1771					0	U+0146
+1657	Ncaron	encoded	base	U+0147	LATIN CAPITAL LETTER N WITH CARON	Other	2406					0	U+0147
+1658	ncaron	encoded	base	U+0148	LATIN SMALL LETTER N WITH CARON	Other	1771					0	U+0148
+1659	napostrophe	encoded	base	U+0149	LATIN SMALL LETTER N PRECEDED BY APOSTROPHE	Other	2381					0	U+0149
+1660	Eng	encoded	base	U+014A	LATIN CAPITAL LETTER ENG	Other	2406					0	U+014A
+1661	eng	encoded	base	U+014B	LATIN SMALL LETTER ENG	Other	1771					0	U+014B
+1662	Omacron	encoded	base	U+014C	LATIN CAPITAL LETTER O WITH MACRON	Other	2255					0	U+014C
+1663	omacron	encoded	base	U+014D	LATIN SMALL LETTER O WITH MACRON	Other	1655					0	U+014D
+1664	Obreve	encoded	base	U+014E	LATIN CAPITAL LETTER O WITH BREVE	Other	2255					0	U+014E
+1665	obreve	encoded	base	U+014F	LATIN SMALL LETTER O WITH BREVE	Other	1655					0	U+014F
+1666	Ohungarumlaut	encoded	base	U+0150	LATIN CAPITAL LETTER O WITH DOUBLE ACUTE	Other	2255					0	U+0150
+1667	ohungarumlaut	encoded	base	U+0151	LATIN SMALL LETTER O WITH DOUBLE ACUTE	Other	1655					0	U+0151
+1668	OE	encoded	base	U+0152	LATIN CAPITAL LIGATURE OE	Other	3127					0	U+0152
+1669	oe	encoded	base	U+0153	LATIN SMALL LIGATURE OE	Other	2720					0	U+0153
+1670	Racute	encoded	base	U+0154	LATIN CAPITAL LETTER R WITH ACUTE	Other	2071					0	U+0154
+1671	racute	encoded	base	U+0155	LATIN SMALL LETTER R WITH ACUTE	Other	1314					0	U+0155
+1672	Rcommaaccent	encoded	base	U+0156	LATIN CAPITAL LETTER R WITH CEDILLA	Other	2071					0	U+0156
+1673	rcommaaccent	encoded	base	U+0157	LATIN SMALL LETTER R WITH CEDILLA	Other	1314					0	U+0157
+1674	Rcaron	encoded	base	U+0158	LATIN CAPITAL LETTER R WITH CARON	Other	2071					0	U+0158
+1675	rcaron	encoded	base	U+0159	LATIN SMALL LETTER R WITH CARON	Other	1314					0	U+0159
+1676	Sacute	encoded	base	U+015A	LATIN CAPITAL LETTER S WITH ACUTE	Other	1884					0	U+015A
+1677	sacute	encoded	base	U+015B	LATIN SMALL LETTER S WITH ACUTE	Other	1411					0	U+015B
+1678	Scircumflex	encoded	base	U+015C	LATIN CAPITAL LETTER S WITH CIRCUMFLEX	Other	1884					0	U+015C
+1679	scircumflex	encoded	base	U+015D	LATIN SMALL LETTER S WITH CIRCUMFLEX	Other	1411					0	U+015D
+1680	Scedilla	encoded	base	U+015E	LATIN CAPITAL LETTER S WITH CEDILLA	Other	1884					0	U+015E
+1681	scedilla	encoded	base	U+015F	LATIN SMALL LETTER S WITH CEDILLA	Other	1411					0	U+015F
+1682	Scaron	encoded	base	U+0160	LATIN CAPITAL LETTER S WITH CARON	Other	1884					0	U+0160
+1683	scaron	encoded	base	U+0161	LATIN SMALL LETTER S WITH CARON	Other	1411					0	U+0161
+1684	Tcommaaccent	encoded	base	U+0162	LATIN CAPITAL LETTER T WITH CEDILLA	Other	1834					0	U+0162
+1685	tcommaaccent	encoded	base	U+0163	LATIN SMALL LETTER T WITH CEDILLA	Other	1105					0	U+0163
+1686	Tcaron	encoded	base	U+0164	LATIN CAPITAL LETTER T WITH CARON	Other	1834					0	U+0164
+1687	tcaron	encoded	base	U+0165	LATIN SMALL LETTER T WITH CARON	Other	1105					0	U+0165
+1688	Tbar	encoded	base	U+0166	LATIN CAPITAL LETTER T WITH STROKE	Other	1834					0	U+0166
+1689	tbar	encoded	base	U+0167	LATIN SMALL LETTER T WITH STROKE	Other	1105					0	U+0167
+1690	Utilde	encoded	base	U+0168	LATIN CAPITAL LETTER U WITH TILDE	Other	2318					0	U+0168
+1691	utilde	encoded	base	U+0169	LATIN SMALL LETTER U WITH TILDE	Other	1771					0	U+0169
+1692	Umacron	encoded	base	U+016A	LATIN CAPITAL LETTER U WITH MACRON	Other	2318					0	U+016A
+1693	umacron	encoded	base	U+016B	LATIN SMALL LETTER U WITH MACRON	Other	1771					0	U+016B
+1694	Ubreve	encoded	base	U+016C	LATIN CAPITAL LETTER U WITH BREVE	Other	2318					0	U+016C
+1695	ubreve	encoded	base	U+016D	LATIN SMALL LETTER U WITH BREVE	Other	1771					0	U+016D
+1696	Uring	encoded	base	U+016E	LATIN CAPITAL LETTER U WITH RING ABOVE	Other	2318					0	U+016E
+1697	uring	encoded	base	U+016F	LATIN SMALL LETTER U WITH RING ABOVE	Other	1771					0	U+016F
+1698	Uhungarumlaut	encoded	base	U+0170	LATIN CAPITAL LETTER U WITH DOUBLE ACUTE	Other	2318					0	U+0170
+1699	uhungarumlaut	encoded	base	U+0171	LATIN SMALL LETTER U WITH DOUBLE ACUTE	Other	1771					0	U+0171
+1700	Uogonek	encoded	base	U+0172	LATIN CAPITAL LETTER U WITH OGONEK	Other	2318					0	U+0172
+1701	uogonek	encoded	base	U+0173	LATIN SMALL LETTER U WITH OGONEK	Other	1771					0	U+0173
+1702	Wcircumflex	encoded	base	U+0174	LATIN CAPITAL LETTER W WITH CIRCUMFLEX	Other	2827					0	U+0174
+1703	wcircumflex	encoded	base	U+0175	LATIN SMALL LETTER W WITH CIRCUMFLEX	Other	2354					0	U+0175
+1704	Ycircumflex	encoded	base	U+0176	LATIN CAPITAL LETTER Y WITH CIRCUMFLEX	Other	1815					0	U+0176
+1705	ycircumflex	encoded	base	U+0177	LATIN SMALL LETTER Y WITH CIRCUMFLEX	Other	1554					0	U+0177
+1706	Ydieresis	encoded	base	U+0178	LATIN CAPITAL LETTER Y WITH DIAERESIS	Other	1815					0	U+0178
+1707	Zacute	encoded	base	U+0179	LATIN CAPITAL LETTER Z WITH ACUTE	Other	1911					0	U+0179
+1708	zacute	encoded	base	U+017A	LATIN SMALL LETTER Z WITH ACUTE	Other	1449					0	U+017A
+1709	Zdotaccent	encoded	base	U+017B	LATIN CAPITAL LETTER Z WITH DOT ABOVE	Other	1911					0	U+017B
+1710	zdotaccent	encoded	base	U+017C	LATIN SMALL LETTER Z WITH DOT ABOVE	Other	1449					0	U+017C
+1711	Zcaron	encoded	base	U+017D	LATIN CAPITAL LETTER Z WITH CARON	Other	1911					0	U+017D
+1712	zcaron	encoded	base	U+017E	LATIN SMALL LETTER Z WITH CARON	Other	1449					0	U+017E
+1713	longs	encoded	base	U+017F	LATIN SMALL LETTER LONG S	Other	1017					0	U+017F
+1714	florin	encoded	base	U+0192	LATIN SMALL LETTER F WITH HOOK	Other	1749					0	U+0192
+1715	uni01E2	encoded	base	U+01E2	LATIN CAPITAL LETTER AE WITH MACRON	Other	2753					0	U+01E2
+1716	uni01E3	encoded	base	U+01E3	LATIN SMALL LETTER AE WITH MACRON	Other	2585					0	U+01E3
+1717	uni01EA	encoded	base	U+01EA	LATIN CAPITAL LETTER O WITH OGONEK	Other	2255					0	U+01EA
+1718	uni01EB	encoded	base	U+01EB	LATIN SMALL LETTER O WITH OGONEK	Other	1655					0	U+01EB
+1719	uni01EC	encoded	base	U+01EC	LATIN CAPITAL LETTER O WITH OGONEK AND MACRON	Other	2255					0	U+01EC
+1720	uni01ED	encoded	base	U+01ED	LATIN SMALL LETTER O WITH OGONEK AND MACRON	Other	1655					0	U+01ED
+1721	Scommaaccent	encoded	base	U+0218	LATIN CAPITAL LETTER S WITH COMMA BELOW	Other	1884					0	U+0218
+1722	scommaaccent	encoded	base	U+0219	LATIN SMALL LETTER S WITH COMMA BELOW	Other	1411					0	U+0219
+1723	uni021A	encoded	base	U+021A	LATIN CAPITAL LETTER T WITH COMMA BELOW	Other	1834					0	U+021A
+1724	uni021B	encoded	base	U+021B	LATIN SMALL LETTER T WITH COMMA BELOW	Other	1105					0	U+021B
+1725	uni022E	encoded	base	U+022E	LATIN CAPITAL LETTER O WITH DOT ABOVE	Other	2255					0	U+022E
+1726	uni022F	encoded	base	U+022F	LATIN SMALL LETTER O WITH DOT ABOVE	Other	1655					0	U+022F
+1727	uni0232	encoded	base	U+0232	LATIN CAPITAL LETTER Y WITH MACRON	Other	1815					0	U+0232
+1728	uni0233	encoded	base	U+0233	LATIN SMALL LETTER Y WITH MACRON	Other	1554					0	U+0233
+1729	uni02BB	encoded	base	U+02BB	MODIFIER LETTER TURNED COMMA	Other	874					0	U+02BB
+1730	circumflex	encoded	base	U+02C6	MODIFIER LETTER CIRCUMFLEX ACCENT	Other	1375					0	U+02C6
+1731	caron	encoded	base	U+02C7	CARON	Other	1375					0	U+02C7
+1732	breve	encoded	base	U+02D8	BREVE	Other	1375					0	U+02D8
+1733	dotaccent	encoded	base	U+02D9	DOT ABOVE	Other	1375					0	U+02D9
+1734	ring	encoded	base	U+02DA	RING ABOVE	Other	1375					0	U+02DA
+1735	ogonek	encoded	base	U+02DB	OGONEK	Other	1375					0	U+02DB
+1736	tilde	encoded	base	U+02DC	SMALL TILDE	Other	1375					0	U+02DC
+1737	hungarumlaut	encoded	base	U+02DD	DOUBLE ACUTE ACCENT	Other	1375					0	U+02DD
+1738	uni0312	encoded	base	U+0312	COMBINING TURNED COMMA ABOVE	Other	0					0	U+0312
+1739	uni0326	encoded	base	U+0326	COMBINING COMMA BELOW	Other	0					0	U+0326
+1740	Omega	encoded	base	U+2126	OHM SIGN	Other	2280					0	U+2126
+1741	pi	encoded	base	U+03C0	GREEK SMALL LETTER PI	Other	1807					0	U+03C0
+1742	uni0400	encoded	base	U+0400	CYRILLIC CAPITAL LETTER IE WITH GRAVE	Other	2073					0	U+0400
+1743	afii10023	encoded	base	U+0401	CYRILLIC CAPITAL LETTER IO	Other	1950					0	U+0401
+1744	afii10051	encoded	base	U+0402	CYRILLIC CAPITAL LETTER DJE	Other	2197					0	U+0402
+1745	afii10052	encoded	base	U+0403	CYRILLIC CAPITAL LETTER GJE	Other	1977					0	U+0403
+1746	afii10053	encoded	base	U+0404	CYRILLIC CAPITAL LETTER UKRAINIAN IE	Other	2104					0	U+0404
+1747	afii10054	encoded	base	U+0405	CYRILLIC CAPITAL LETTER DZE	Other	1884					0	U+0405
+1748	afii10055	encoded	base	U+0406	CYRILLIC CAPITAL LETTER BYELORUSSIAN-UKRAINIAN I	Other	1086					0	U+0406
+1749	afii10056	encoded	base	U+0407	CYRILLIC CAPITAL LETTER YI	Other	1086					0	U+0407
+1750	afii10057	encoded	base	U+0408	CYRILLIC CAPITAL LETTER JE	Other	1103					0	U+0408
+1751	afii10058	encoded	base	U+0409	CYRILLIC CAPITAL LETTER LJE	Other	2929					0	U+0409
+1752	afii10059	encoded	base	U+040A	CYRILLIC CAPITAL LETTER NJE	Other	3074					0	U+040A
+1753	afii10060	encoded	base	U+040B	CYRILLIC CAPITAL LETTER TSHE	Other	2398					0	U+040B
+1754	afii10061	encoded	base	U+040C	CYRILLIC CAPITAL LETTER KJE	Other	2260					0	U+040C
+1755	uni040D	encoded	base	U+040D	CYRILLIC CAPITAL LETTER I WITH GRAVE	Other	2483					0	U+040D
+1756	afii10062	encoded	base	U+040E	CYRILLIC CAPITAL LETTER SHORT U	Other	2120					0	U+040E
+1757	afii10145	encoded	base	U+040F	CYRILLIC CAPITAL LETTER DZHE	Other	2398					0	U+040F
+1758	afii10017	encoded	base	U+0410	CYRILLIC CAPITAL LETTER A	Other	1985					0	U+0410
+1759	afii10018	encoded	base	U+0411	CYRILLIC CAPITAL LETTER BE	Other	2021					0	U+0411
+1760	afii10019	encoded	base	U+0412	CYRILLIC CAPITAL LETTER VE	Other	2021					0	U+0412
+1761	afii10020	encoded	base	U+0413	CYRILLIC CAPITAL LETTER GHE	Other	1908					0	U+0413
+1762	afii10021	encoded	base	U+0414	CYRILLIC CAPITAL LETTER DE	Other	2398					0	U+0414
+1763	afii10022	encoded	base	U+0415	CYRILLIC CAPITAL LETTER IE	Other	2007					0	U+0415
+1764	afii10024	encoded	base	U+0416	CYRILLIC CAPITAL LETTER ZHE	Other	3039					0	U+0416
+1765	afii10025	encoded	base	U+0417	CYRILLIC CAPITAL LETTER ZE	Other	1749					0	U+0417
+1766	afii10026	encoded	base	U+0418	CYRILLIC CAPITAL LETTER I	Other	2398					0	U+0418
+1767	afii10027	encoded	base	U+0419	CYRILLIC CAPITAL LETTER SHORT I	Other	2398					0	U+0419
+1768	afii10028	encoded	base	U+041A	CYRILLIC CAPITAL LETTER KA	Other	2054					0	U+041A
+1769	afii10029	encoded	base	U+041B	CYRILLIC CAPITAL LETTER EL	Other	2398					0	U+041B
+1770	afii10030	encoded	base	U+041C	CYRILLIC CAPITAL LETTER EM	Other	2816					0	U+041C
+1771	afii10031	encoded	base	U+041D	CYRILLIC CAPITAL LETTER EN	Other	2398					0	U+041D
+1772	afii10032	encoded	base	U+041E	CYRILLIC CAPITAL LETTER O	Other	2255					0	U+041E
+1773	afii10033	encoded	base	U+041F	CYRILLIC CAPITAL LETTER PE	Other	2398					0	U+041F
+1774	afii10034	encoded	base	U+0420	CYRILLIC CAPITAL LETTER ER	Other	1851					0	U+0420
+1775	afii10035	encoded	base	U+0421	CYRILLIC CAPITAL LETTER ES	Other	2104					0	U+0421
+1776	afii10036	encoded	base	U+0422	CYRILLIC CAPITAL LETTER TE	Other	1834					0	U+0422
+1777	afii10037	encoded	base	U+0423	CYRILLIC CAPITAL LETTER U	Other	2054					0	U+0423
+1778	afii10038	encoded	base	U+0424	CYRILLIC CAPITAL LETTER EF	Other	2698					0	U+0424
+1779	afii10039	encoded	base	U+0425	CYRILLIC CAPITAL LETTER HA	Other	1958					0	U+0425
+1780	afii10040	encoded	base	U+0426	CYRILLIC CAPITAL LETTER TSE	Other	2398					0	U+0426
+1781	afii10041	encoded	base	U+0427	CYRILLIC CAPITAL LETTER CHE	Other	2060					0	U+0427
+1782	afii10042	encoded	base	U+0428	CYRILLIC CAPITAL LETTER SHA	Other	2816					0	U+0428
+1783	afii10043	encoded	base	U+0429	CYRILLIC CAPITAL LETTER SHCHA	Other	2882					0	U+0429
+1784	afii10044	encoded	base	U+042A	CYRILLIC CAPITAL LETTER HARD SIGN	Other	2093					0	U+042A
+1785	afii10045	encoded	base	U+042B	CYRILLIC CAPITAL LETTER YERU	Other	2857					0	U+042B
+1786	afii10046	encoded	base	U+042C	CYRILLIC CAPITAL LETTER SOFT SIGN	Other	1897					0	U+042C
+1787	afii10047	encoded	base	U+042D	CYRILLIC CAPITAL LETTER E	Other	2104					0	U+042D
+1788	afii10048	encoded	base	U+042E	CYRILLIC CAPITAL LETTER YU	Other	3281					0	U+042E
+1789	afii10049	encoded	base	U+042F	CYRILLIC CAPITAL LETTER YA	Other	2321					0	U+042F
+1790	afii10065	encoded	base	U+0430	CYRILLIC SMALL LETTER A	Other	1639					0	U+0430
+1791	afii10066	encoded	base	U+0431	CYRILLIC SMALL LETTER BE	Other	1655					0	U+0431
+1792	afii10067	encoded	base	U+0432	CYRILLIC SMALL LETTER VE	Other	1543					0	U+0432
+1793	afii10068	encoded	base	U+0433	CYRILLIC SMALL LETTER GHE	Other	1479					0	U+0433
+1794	afii10069	encoded	base	U+0434	CYRILLIC SMALL LETTER DE	Other	1884					0	U+0434
+1795	afii10070	encoded	base	U+0435	CYRILLIC SMALL LETTER IE	Other	1628					0	U+0435
+1796	afii10072	encoded	base	U+0436	CYRILLIC SMALL LETTER ZHE	Other	2337					0	U+0436
+1797	afii10073	encoded	base	U+0437	CYRILLIC SMALL LETTER ZE	Other	1477					0	U+0437
+1798	afii10074	encoded	base	U+0438	CYRILLIC SMALL LETTER I	Other	1834					0	U+0438
+1799	afii10075	encoded	base	U+0439	CYRILLIC SMALL LETTER SHORT I	Other	1834					0	U+0439
+1800	afii10076	encoded	base	U+043A	CYRILLIC SMALL LETTER KA	Other	1666					0	U+043A
+1801	afii10077	encoded	base	U+043B	CYRILLIC SMALL LETTER EL	Other	1716					0	U+043B
+1802	afii10078	encoded	base	U+043C	CYRILLIC SMALL LETTER EM	Other	2310					0	U+043C
+1803	afii10079	encoded	base	U+043D	CYRILLIC SMALL LETTER EN	Other	1834					0	U+043D
+1804	afii10080	encoded	base	U+043E	CYRILLIC SMALL LETTER O	Other	1655					0	U+043E
+1805	afii10081	encoded	base	U+043F	CYRILLIC SMALL LETTER PE	Other	1834					0	U+043F
+1806	afii10082	encoded	base	U+0440	CYRILLIC SMALL LETTER ER	Other	1760					0	U+0440
+1807	afii10083	encoded	base	U+0441	CYRILLIC SMALL LETTER ES	Other	1540					0	U+0441
+1808	afii10084	encoded	base	U+0442	CYRILLIC SMALL LETTER TE	Other	1521					0	U+0442
+1809	afii10085	encoded	base	U+0443	CYRILLIC SMALL LETTER U	Other	1554					0	U+0443
+1810	afii10086	encoded	base	U+0444	CYRILLIC SMALL LETTER EF	Other	2027					0	U+0444
+1811	afii10087	encoded	base	U+0445	CYRILLIC SMALL LETTER HA	Other	1551					0	U+0445
+1812	afii10088	encoded	base	U+0446	CYRILLIC SMALL LETTER TSE	Other	1897					0	U+0446
+1813	afii10089	encoded	base	U+0447	CYRILLIC SMALL LETTER CHE	Other	1834					0	U+0447
+1814	afii10090	encoded	base	U+0448	CYRILLIC SMALL LETTER SHA	Other	2337					0	U+0448
+1815	afii10091	encoded	base	U+0449	CYRILLIC SMALL LETTER SHCHA	Other	2486					0	U+0449
+1816	afii10092	encoded	base	U+044A	CYRILLIC SMALL LETTER HARD SIGN	Other	1518					0	U+044A
+1817	afii10093	encoded	base	U+044B	CYRILLIC SMALL LETTER YERU	Other	2032					0	U+044B
+1818	afii10094	encoded	base	U+044C	CYRILLIC SMALL LETTER SOFT SIGN	Other	1353					0	U+044C
+1819	afii10095	encoded	base	U+044D	CYRILLIC SMALL LETTER E	Other	1540					0	U+044D
+1820	afii10096	encoded	base	U+044E	CYRILLIC SMALL LETTER YU	Other	2395					0	U+044E
+1821	afii10097	encoded	base	U+044F	CYRILLIC SMALL LETTER YA	Other	1779					0	U+044F
+1822	uni0450	encoded	base	U+0450	CYRILLIC SMALL LETTER IE WITH GRAVE	Other	1628					0	U+0450
+1823	afii10071	encoded	base	U+0451	CYRILLIC SMALL LETTER IO	Other	1628					0	U+0451
+1824	afii10099	encoded	base	U+0452	CYRILLIC SMALL LETTER DJE	Other	1708					0	U+0452
+1825	afii10100	encoded	base	U+0453	CYRILLIC SMALL LETTER GJE	Other	1479					0	U+0453
+1826	afii10101	encoded	base	U+0454	CYRILLIC SMALL LETTER UKRAINIAN IE	Other	1540					0	U+0454
+1827	afii10102	encoded	base	U+0455	CYRILLIC SMALL LETTER DZE	Other	1411					0	U+0455
+1828	afii10103	encoded	base	U+0456	CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I	Other	880					0	U+0456
+1829	afii10104	encoded	base	U+0457	CYRILLIC SMALL LETTER YI	Other	880					0	U+0457
+1830	afii10105	encoded	base	U+0458	CYRILLIC SMALL LETTER JE	Other	852					0	U+0458
+1831	afii10106	encoded	base	U+0459	CYRILLIC SMALL LETTER LJE	Other	2150					0	U+0459
+1832	afii10107	encoded	base	U+045A	CYRILLIC SMALL LETTER NJE	Other	2192					0	U+045A
+1833	afii10108	encoded	base	U+045B	CYRILLIC SMALL LETTER TSHE	Other	1771					0	U+045B
+1834	afii10109	encoded	base	U+045C	CYRILLIC SMALL LETTER KJE	Other	1666					0	U+045C
+1835	uni045D	encoded	base	U+045D	CYRILLIC SMALL LETTER I WITH GRAVE	Other	1834					0	U+045D
+1836	afii10110	encoded	base	U+045E	CYRILLIC SMALL LETTER SHORT U	Other	1554					0	U+045E
+1837	afii10193	encoded	base	U+045F	CYRILLIC SMALL LETTER DZHE	Other	1804					0	U+045F
+1838	afii10050	encoded	base	U+0490	CYRILLIC CAPITAL LETTER GHE WITH UPTURN	Other	1908					0	U+0490
+1839	afii10098	encoded	base	U+0491	CYRILLIC SMALL LETTER GHE WITH UPTURN	Other	1479					0	U+0491
+1840	Wgrave	encoded	base	U+1E80	LATIN CAPITAL LETTER W WITH GRAVE	Other	2827					0	U+1E80
+1841	wgrave	encoded	base	U+1E81	LATIN SMALL LETTER W WITH GRAVE	Other	2354					0	U+1E81
+1842	Wacute	encoded	base	U+1E82	LATIN CAPITAL LETTER W WITH ACUTE	Other	2827					0	U+1E82
+1843	wacute	encoded	base	U+1E83	LATIN SMALL LETTER W WITH ACUTE	Other	2354					0	U+1E83
+1844	Wdieresis	encoded	base	U+1E84	LATIN CAPITAL LETTER W WITH DIAERESIS	Other	2827					0	U+1E84
+1845	wdieresis	encoded	base	U+1E85	LATIN SMALL LETTER W WITH DIAERESIS	Other	2354					0	U+1E85
+1846	Ygrave	encoded	base	U+1EF2	LATIN CAPITAL LETTER Y WITH GRAVE	Other	1815					0	U+1EF2
+1847	ygrave	encoded	base	U+1EF3	LATIN SMALL LETTER Y WITH GRAVE	Other	1554					0	U+1EF3
+1848	uni1E0C	encoded	base	U+1E0C	LATIN CAPITAL LETTER D WITH DOT BELOW	Other	2205					0	U+1E0C
+1849	uni1E0D	encoded	base	U+1E0D	LATIN SMALL LETTER D WITH DOT BELOW	Other	1760					0	U+1E0D
+1850	uni1E24	encoded	base	U+1E24	LATIN CAPITAL LETTER H WITH DOT BELOW	Other	2398					0	U+1E24
+1851	uni1E25	encoded	base	U+1E25	LATIN SMALL LETTER H WITH DOT BELOW	Other	1771					0	U+1E25
+1852	uni1E34	encoded	base	U+1E34	LATIN CAPITAL LETTER K WITH LINE BELOW	Other	2054					0	U+1E34
+1853	uni1E35	encoded	base	U+1E35	LATIN SMALL LETTER K WITH LINE BELOW	Other	1666					0	U+1E35
+1854	uni1E36	encoded	base	U+1E36	LATIN CAPITAL LETTER L WITH DOT BELOW	Other	1826					0	U+1E36
+1855	uni1E37	encoded	base	U+1E37	LATIN SMALL LETTER L WITH DOT BELOW	Other	880					0	U+1E37
+1856	uni1E38	encoded	base	U+1E38	LATIN CAPITAL LETTER L WITH DOT BELOW AND MACRON	Other	1826					0	U+1E38
+1857	uni1E39	encoded	base	U+1E39	LATIN SMALL LETTER L WITH DOT BELOW AND MACRON	Other	880					0	U+1E39
+1858	uni1E3A	encoded	base	U+1E3A	LATIN CAPITAL LETTER L WITH LINE BELOW	Other	1826					0	U+1E3A
+1859	uni1E3B	encoded	base	U+1E3B	LATIN SMALL LETTER L WITH LINE BELOW	Other	880					0	U+1E3B
+1860	uni1E42	encoded	base	U+1E42	LATIN CAPITAL LETTER M WITH DOT BELOW	Other	2816					0	U+1E42
+1861	uni1E43	encoded	base	U+1E43	LATIN SMALL LETTER M WITH DOT BELOW	Other	2607					0	U+1E43
+1862	uni1E40	encoded	base	U+1E40	LATIN CAPITAL LETTER M WITH DOT ABOVE	Other	2816					0	U+1E40
+1863	uni1E41	encoded	base	U+1E41	LATIN SMALL LETTER M WITH DOT ABOVE	Other	2607					0	U+1E41
+1864	uni1E44	encoded	base	U+1E44	LATIN CAPITAL LETTER N WITH DOT ABOVE	Other	2406					0	U+1E44
+1865	uni1E45	encoded	base	U+1E45	LATIN SMALL LETTER N WITH DOT ABOVE	Other	1771					0	U+1E45
+1866	uni1E46	encoded	base	U+1E46	LATIN CAPITAL LETTER N WITH DOT BELOW	Other	2406					0	U+1E46
+1867	uni1E47	encoded	base	U+1E47	LATIN SMALL LETTER N WITH DOT BELOW	Other	1771					0	U+1E47
+1868	uni1E48	encoded	base	U+1E48	LATIN CAPITAL LETTER N WITH LINE BELOW	Other	2406					0	U+1E48
+1869	uni1E49	encoded	base	U+1E49	LATIN SMALL LETTER N WITH LINE BELOW	Other	1771					0	U+1E49
+1870	uni1E5A	encoded	base	U+1E5A	LATIN CAPITAL LETTER R WITH DOT BELOW	Other	2071					0	U+1E5A
+1871	uni1E5B	encoded	base	U+1E5B	LATIN SMALL LETTER R WITH DOT BELOW	Other	1314					0	U+1E5B
+1872	uni1E5C	encoded	base	U+1E5C	LATIN CAPITAL LETTER R WITH DOT BELOW AND MACRON	Other	2071					0	U+1E5C
+1873	uni1E5D	encoded	base	U+1E5D	LATIN SMALL LETTER R WITH DOT BELOW AND MACRON	Other	1314					0	U+1E5D
+1874	uni1E5E	encoded	base	U+1E5E	LATIN CAPITAL LETTER R WITH LINE BELOW	Other	2071					0	U+1E5E
+1875	uni1E5F	encoded	base	U+1E5F	LATIN SMALL LETTER R WITH LINE BELOW	Other	1314					0	U+1E5F
+1876	uni1E60	encoded	base	U+1E60	LATIN CAPITAL LETTER S WITH DOT ABOVE	Other	1884					0	U+1E60
+1877	uni1E61	encoded	base	U+1E61	LATIN SMALL LETTER S WITH DOT ABOVE	Other	1411					0	U+1E61
+1878	uni1E62	encoded	base	U+1E62	LATIN CAPITAL LETTER S WITH DOT BELOW	Other	1884					0	U+1E62
+1879	uni1E63	encoded	base	U+1E63	LATIN SMALL LETTER S WITH DOT BELOW	Other	1411					0	U+1E63
+1880	uni1E6C	encoded	base	U+1E6C	LATIN CAPITAL LETTER T WITH DOT BELOW	Other	1834					0	U+1E6C
+1881	uni1E6D	encoded	base	U+1E6D	LATIN SMALL LETTER T WITH DOT BELOW	Other	1105					0	U+1E6D
+1882	uni1E6E	encoded	base	U+1E6E	LATIN CAPITAL LETTER T WITH LINE BELOW	Other	1834					0	U+1E6E
+1883	uni1E6F	encoded	base	U+1E6F	LATIN SMALL LETTER T WITH LINE BELOW	Other	1105					0	U+1E6F
+1884	uni02B0	encoded	base	U+02B0	MODIFIER LETTER SMALL H	Other	1100					0	U+02B0
+1885	uni2010	encoded	base	U+2010	HYPHEN	Consonant_Placeholder	929					0	U+2010
+1886	uni2011	encoded	base	U+2011	NON-BREAKING HYPHEN	Consonant_Placeholder	929					0	U+2011
+1887	figuredash	encoded	base	U+2012	FIGURE DASH	Consonant_Placeholder	1375					0	U+2012
+1888	endash	encoded	base	U+2013	EN DASH	Consonant_Placeholder	1375					0	U+2013
+1889	emdash	encoded	base	U+2014	EM DASH	Consonant_Placeholder	2750					0	U+2014
+1890	afii00208	encoded	base	U+2015	HORIZONTAL BAR	Other	2750					0	U+2015
+1891	quoteleft	encoded	base	U+2018	LEFT SINGLE QUOTATION MARK	Other	874					0	U+2018
+1892	quoteright	encoded	base	U+2019	RIGHT SINGLE QUOTATION MARK	Other	874					0	U+2019
+1893	quotesinglbase	encoded	base	U+201A	SINGLE LOW-9 QUOTATION MARK	Other	874					0	U+201A
+1894	quotedblleft	encoded	base	U+201C	LEFT DOUBLE QUOTATION MARK	Other	1405					0	U+201C
+1895	quotedblright	encoded	base	U+201D	RIGHT DOUBLE QUOTATION MARK	Other	1405					0	U+201D
+1896	quotedblbase	encoded	base	U+201E	DOUBLE LOW-9 QUOTATION MARK	Other	1424					0	U+201E
+1897	dagger	encoded	base	U+2020	DAGGER	Other	1375					0	U+2020
+1898	daggerdbl	encoded	base	U+2021	DOUBLE DAGGER	Other	1375					0	U+2021
+1899	bullet	encoded	base	U+2022	BULLET	Other	1622					0	U+2022
+1900	guilsinglleft	encoded	base	U+2039	SINGLE LEFT-POINTING ANGLE QUOTATION MARK	Other	1100					0	U+2039
+1901	guilsinglright	encoded	base	U+203A	SINGLE RIGHT-POINTING ANGLE QUOTATION MARK	Other	1100					0	U+203A
+1902	Euro	encoded	base	U+20AC	EURO SIGN	Other	1749					0	U+20AC
+1903	trademark	encoded	base	U+2122	TRADE MARK SIGN	Other	2750					0	U+2122
+1904	minus	encoded	base	U+2212	MINUS SIGN	Other	2304					0	U+2212
+1905	fraction	encoded	base	U+2044	FRACTION SLASH	Other	459					0	U+2044
+1906	radical	encoded	base	U+221A	SQUARE ROOT	Other	1752					0	U+221A
+1907	infinity	encoded	base	U+221E	INFINITY	Other	2291					0	U+221E
+1908	integral	encoded	base	U+222B	INTEGRAL	Other	1433					0	U+222B
+1909	approxequal	encoded	base	U+2248	ALMOST EQUAL TO	Other	2304					0	U+2248
+1910	notequal	encoded	base	U+2260	NOT EQUAL TO	Other	2304					0	U+2260
+1911	lessequal	encoded	base	U+2264	LESS-THAN OR EQUAL TO	Other	2304					0	U+2264
+1912	greaterequal	encoded	base	U+2265	GREATER-THAN OR EQUAL TO	Other	2304					0	U+2265
+1913	fi	encoded	base	U+FB01	LATIN SMALL LIGATURE FI	Other	1834					0	U+FB01
+1914	fl	encoded	base	U+FB02	LATIN SMALL LIGATURE FL	Other	1834					0	U+FB02
+1915	dlLtcaron	component-only	mark				1375					0	
+1916	Dieresis	orphan	mark				1375					0	
+1917	Acute	component-only	mark				1375					0	
+1918	Tilde	component-only	mark				1375					0	
+1919	Grave	component-only	mark				1375					0	
+1920	Circumflex	component-only	mark				1375					0	
+1921	Caron	component-only	mark				1375					0	
+1922	Breve	component-only	mark				1375					0	
+1923	Hungarumlaut	component-only	mark				1375					0	
+1924	Doubleacute	orphan	mark				1375					0	
+1925	gravecomb	encoded	mark	U+0300	COMBINING GRAVE ACCENT	Other	0					0	U+0300
+1926	acutecomb	encoded	mark	U+0301	COMBINING ACUTE ACCENT	Other	0					0	U+0301
+1927	uni0302	encoded	mark	U+0302	COMBINING CIRCUMFLEX ACCENT	Other	0					0	U+0302
+1928	tildecomb	encoded	mark	U+0303	COMBINING TILDE	Other	0					0	U+0303
+1929	uni0304	encoded	mark	U+0304	COMBINING MACRON	Other	0					0	U+0304
+1930	uni0305	encoded	mark	U+0305	COMBINING OVERLINE	Other	0					0	U+0305
+1931	uni0306	encoded	mark	U+0306	COMBINING BREVE	Other	0					0	U+0306
+1932	uni0307	encoded	mark	U+0307	COMBINING DOT ABOVE	Other	0					0	U+0307
+1933	uni0308	encoded	mark	U+0308	COMBINING DIAERESIS	Other	0					0	U+0308
+1934	uni030B	encoded	mark	U+030B	COMBINING DOUBLE ACUTE ACCENT	Other	0					0	U+030B
+1935	uni030A	encoded	mark	U+030A	COMBINING RING ABOVE	Other	0					0	U+030A
+1936	uni030C	encoded	mark	U+030C	COMBINING CARON	Other	0					0	U+030C
+1937	hookabovecomb	encoded	mark	U+0309	COMBINING HOOK ABOVE	Other	0					0	U+0309
+1938	uni030D	encoded	mark	U+030D	COMBINING VERTICAL LINE ABOVE	Other	0					0	U+030D
+1939	uni030E	encoded	mark	U+030E	COMBINING DOUBLE VERTICAL LINE ABOVE	Other	0					0	U+030E
+1940	uni030F	encoded	mark	U+030F	COMBINING DOUBLE GRAVE ACCENT	Other	0					0	U+030F
+1941	uni0310	encoded	mark	U+0310	COMBINING CANDRABINDU	Other	0					0	U+0310
+1942	uni0311	encoded	mark	U+0311	COMBINING INVERTED BREVE	Other	0					0	U+0311
+1943	uni0316	encoded	mark	U+0316	COMBINING GRAVE ACCENT BELOW	Other	0					0	U+0316
+1944	uni0317	encoded	mark	U+0317	COMBINING ACUTE ACCENT BELOW	Other	0					0	U+0317
+1945	uni0320	encoded	mark	U+0320	COMBINING MINUS SIGN BELOW	Other	0					0	U+0320
+1946	uni0321	encoded	mark	U+0321	COMBINING PALATALIZED HOOK BELOW	Other	0					0	U+0321
+1947	uni0322	encoded	mark	U+0322	COMBINING RETROFLEX HOOK BELOW	Other	0					0	U+0322
+1948	dotbelowcomb	encoded	mark	U+0323	COMBINING DOT BELOW	Other	0					0	U+0323
+1949	uni0324	encoded	mark	U+0324	COMBINING DIAERESIS BELOW	Other	0					0	U+0324
+1950	uni0325	encoded	mark	U+0325	COMBINING RING BELOW	Other	0					0	U+0325
+1951	uni0327	encoded	mark	U+0327	COMBINING CEDILLA	Other	0					0	U+0327
+1952	uni0328	encoded	mark	U+0328	COMBINING OGONEK	Other	0					0	U+0328
+1953	uni0329	encoded	mark	U+0329	COMBINING VERTICAL LINE BELOW	Other	0					0	U+0329
+1954	uni032A	encoded	mark	U+032A	COMBINING BRIDGE BELOW	Other	0					0	U+032A
+1955	uni032B	encoded	mark	U+032B	COMBINING INVERTED DOUBLE ARCH BELOW	Other	0					0	U+032B
+1956	uni032C	encoded	mark	U+032C	COMBINING CARON BELOW	Other	0					0	U+032C
+1957	uni032D	encoded	mark	U+032D	COMBINING CIRCUMFLEX ACCENT BELOW	Other	0					0	U+032D
+1958	uni032E	encoded	mark	U+032E	COMBINING BREVE BELOW	Other	0					0	U+032E
+1959	uni032F	encoded	mark	U+032F	COMBINING INVERTED BREVE BELOW	Other	0					0	U+032F
+1960	uni0330	encoded	mark	U+0330	COMBINING TILDE BELOW	Other	0					0	U+0330
+1961	uni0331	encoded	mark	U+0331	COMBINING MACRON BELOW	Other	0					0	U+0331
+1962	uni0332	encoded	mark	U+0332	COMBINING LOW LINE	Other	0					0	U+0332
+1963	uni0333	encoded	mark	U+0333	COMBINING DOUBLE LOW LINE	Other	0					0	U+0333
+1964	uni0334	encoded	base	U+0334	COMBINING TILDE OVERLAY	Other	0					0	U+0334
+1965	uni0335	encoded	base	U+0335	COMBINING SHORT STROKE OVERLAY	Other	0					0	U+0335
+1966	uni0336	encoded	base	U+0336	COMBINING LONG STROKE OVERLAY	Other	0					0	U+0336
+1967	uni0337	encoded	base	U+0337	COMBINING SHORT SOLIDUS OVERLAY	Other	0					0	U+0337
+1968	uni0338	encoded	base	U+0338	COMBINING LONG SOLIDUS OVERLAY	Other	0					0	U+0338
+1969	uni033F	encoded	mark	U+033F	COMBINING DOUBLE OVERLINE	Other	0					0	U+033F
+1970	uni0340	encoded	mark	U+0340	COMBINING GRAVE TONE MARK	Other	0					0	U+0340
+1971	uni0341	encoded	mark	U+0341	COMBINING ACUTE TONE MARK	Other	0					0	U+0341
+1972	uni0342	encoded	mark	U+0342	COMBINING GREEK PERISPOMENI	Other	0					0	U+0342
+1973	uni0347	encoded	mark	U+0347	COMBINING EQUALS SIGN BELOW	Other	0					0	U+0347
+1974	uni0348	encoded	mark	U+0348	COMBINING DOUBLE VERTICAL LINE BELOW	Other	0					0	U+0348
+1975	uni0360	encoded	base	U+0360	COMBINING DOUBLE TILDE	Other	0					0	U+0360
+1976	uni0361	encoded	base	U+0361	COMBINING DOUBLE INVERTED BREVE	Other	0					0	U+0361
+1977	arrowleft	encoded	base	U+2190	LEFTWARDS ARROW	Other	1961					0	U+2190
+1978	arrowright	encoded	base	U+2192	RIGHTWARDS ARROW	Other	1961					0	U+2192
+1979	uni2116	encoded	base	U+2116	NUMERO SIGN	Other	2602					0	U+2116
