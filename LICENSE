@@ -23,6 +23,11 @@ SOFTWARE.
 ---
 
 Third-party material in this repository is NOT covered by the MIT License
-above and remains under its own license. In particular, the contents of
-`*/noto/` directories (Noto fonts and their sources) are licensed under the
-SIL Open Font License 1.1; see the `OFL.txt` file in each such directory.
+above and remains under its own license:
+
+- `*/noto/` (Noto fonts and their sources) and files derived from them,
+  such as `*/inventory/*.fea` (feature code extracted from those sources),
+  are licensed under the SIL Open Font License 1.1; see the `OFL.txt` file
+  in each `noto/` directory.
+- `data/ucd/` (Unicode Character Database files) is licensed under the
+  Unicode License v3; see https://www.unicode.org/license.txt.

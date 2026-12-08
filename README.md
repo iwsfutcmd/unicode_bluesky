@@ -15,10 +15,23 @@ code:
 
 | Directory | Script | Status |
 |-----------|--------|--------|
-| [`Deva/`](Deva/) | Devanagari | Setup; basis font imported |
+| [`Deva/`](Deva/) | Devanagari | Basis font imported; glyph inventory |
+
+Shared tooling (HarfBuzz shaping and tracing, glyph inventories) is in
+[`tools/`](tools/). Vendored Unicode Character Database files are in
+[`data/ucd/`](data/ucd/).
+
+## Setup
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+HarfBuzz comes bundled with `uharfbuzz`, so no system install is needed.
 
 ## License
 
 Original work in this repository is under the [MIT License](LICENSE).
-Third-party material (e.g. Noto fonts under `*/noto/`) keeps its own
-license — see the `OFL.txt` alongside it.
+Third-party material keeps its own license: Noto fonts and material
+derived from them are under the SIL OFL 1.1, and UCD files are under the
+Unicode License v3. See [`LICENSE`](LICENSE) for the list.

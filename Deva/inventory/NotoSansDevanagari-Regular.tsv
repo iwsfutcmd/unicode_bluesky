@@ -1,0 +1,846 @@
+gid	name	kind	gdef_class	codepoints	unicode_name	insc	advance	gsub_features	witness	witness_codepoints	witness_config	witness_count	gsub_derivation_glyph_order
+0	.notdef	orphan					600					0	
+1	NULL	orphan					0					0	
+2	CR	encoded		U+000D		Other	260					0	U+000D
+3	space	encoded		U+0020	SPACE	Other	260		क्‍	U+0915 U+094D U+200D		5332	U+0020
+4	nbspace	encoded		U+00A0	NO-BREAK SPACE	Consonant_Placeholder	260					0	U+00A0
+5	a-deva	encoded	base	U+0905	DEVANAGARI LETTER A	Vowel_Independent	764	abvs	अ	U+0905		89	U+0905
+6	aa-deva	encoded	base	U+0906	DEVANAGARI LETTER AA	Vowel_Independent	1022	abvs	आ	U+0906		95	U+0906
+7	i-deva	encoded	base	U+0907	DEVANAGARI LETTER I	Vowel_Independent	491	abvs	इ	U+0907		166	U+0907
+8	ii-deva	encoded	base	U+0908	DEVANAGARI LETTER II	Vowel_Independent	491					0	U+0908
+9	u-deva	encoded	base	U+0909	DEVANAGARI LETTER U	Vowel_Independent	548		उ	U+0909		83	U+0909
+10	uu-deva	encoded	base	U+090A	DEVANAGARI LETTER UU	Vowel_Independent	785		ऊ	U+090A		83	U+090A
+11	rVocalic-deva	encoded	base	U+090B	DEVANAGARI LETTER VOCALIC R	Vowel_Independent	853	abvs	ऋ	U+090B		195	U+090B
+12	rrVocalic-deva	encoded	base	U+0960	DEVANAGARI LETTER VOCALIC RR	Vowel_Independent	853	abvs	ॠ	U+0960		195	U+0960
+13	lVocalic-deva	encoded	base	U+090C	DEVANAGARI LETTER VOCALIC L	Vowel_Independent	699	abvs	ऌ	U+090C		195	U+090C
+14	llVocalic-deva	encoded	base	U+0961	DEVANAGARI LETTER VOCALIC LL	Vowel_Independent	699	abvs	ॡ	U+0961		195	U+0961
+15	e-deva	encoded	base	U+090F	DEVANAGARI LETTER E	Vowel_Independent	553	abvs	ए	U+090F		170	U+090F
+16	ai-deva	encoded	base	U+0910	DEVANAGARI LETTER AI	Vowel_Independent	553					0	U+0910
+17	o-deva	encoded	base	U+0913	DEVANAGARI LETTER O	Vowel_Independent	1023		ओ	U+0913		81	U+0913
+18	au-deva	encoded	base	U+0914	DEVANAGARI LETTER AU	Vowel_Independent	1023	abvs	औ	U+0914		81	U+0914
+19	aCandra-deva	encoded	base	U+0972	DEVANAGARI LETTER CANDRA A	Vowel_Independent	764		ॲ	U+0972		81	U+0972
+20	eCandra-deva	encoded	base	U+090D	DEVANAGARI LETTER CANDRA E	Vowel_Independent	553		ऍ	U+090D		81	U+090D
+21	oCandra-deva	encoded	base	U+0911	DEVANAGARI LETTER CANDRA O	Vowel_Independent	1023		ऑ	U+0911		81	U+0911
+22	aShort-deva	encoded	base	U+0904	DEVANAGARI LETTER SHORT A	Vowel_Independent	764		ऄ	U+0904		81	U+0904
+23	eShort-deva	encoded	base	U+090E	DEVANAGARI LETTER SHORT E	Vowel_Independent	553		ऎ	U+090E		81	U+090E
+24	oShort-deva	encoded	base	U+0912	DEVANAGARI LETTER SHORT O	Vowel_Independent	1023		ऒ	U+0912		81	U+0912
+25	ue-deva	encoded	base	U+0976	DEVANAGARI LETTER UE	Vowel_Independent	764		ॶ	U+0976		83	U+0976
+26	uue-deva	encoded	base	U+0977	DEVANAGARI LETTER UUE	Vowel_Independent	764		ॷ	U+0977		83	U+0977
+27	oe-deva	encoded	base	U+0973	DEVANAGARI LETTER OE	Vowel_Independent	764		ॳ	U+0973		81	U+0973
+28	ooe-deva	encoded	base	U+0974	DEVANAGARI LETTER OOE	Vowel_Independent	1023		ॴ	U+0974		81	U+0974
+29	ay-deva	encoded	base	U+A8FE	DEVANAGARI LETTER AY	Vowel_Independent	553		ꣾ	U+A8FE		83	U+A8FE
+30	aw-deva	encoded	base	U+0975	DEVANAGARI LETTER AW	Vowel_Independent	1023		ॵ	U+0975		81	U+0975
+31	aaMatra-deva	encoded	base	U+093E	DEVANAGARI VOWEL SIGN AA	Vowel_Dependent	259	abvs	ा	U+093E		15560	U+093E
+32	iMatra-deva	encoded	base	U+093F	DEVANAGARI VOWEL SIGN I	Vowel_Dependent	259		ि	U+093F		1404	U+093F
+33	iiMatra-deva	encoded	base	U+0940	DEVANAGARI VOWEL SIGN II	Vowel_Dependent	259		ी	U+0940		7824	U+0940
+34	uMatra-deva	encoded	mark	U+0941	DEVANAGARI VOWEL SIGN U	Vowel_Dependent	0	blws	ु	U+0941		6283	U+0941
+35	uuMatra-deva	encoded	mark	U+0942	DEVANAGARI VOWEL SIGN UU	Vowel_Dependent	0	blws	ू	U+0942		8220	U+0942
+36	rVocalicMatra-deva	encoded	mark	U+0943	DEVANAGARI VOWEL SIGN VOCALIC R	Vowel_Dependent	0	blws	ृ	U+0943		8344	U+0943
+37	rrVocalicMatra-deva	encoded	mark	U+0944	DEVANAGARI VOWEL SIGN VOCALIC RR	Vowel_Dependent	0	blws	ॄ	U+0944		7343	U+0944
+38	lVocalicMatra-deva	encoded	mark	U+0962	DEVANAGARI VOWEL SIGN VOCALIC L	Vowel_Dependent	0		ॢ	U+0962		5950	U+0962
+39	llVocalicMatra-deva	encoded	mark	U+0963	DEVANAGARI VOWEL SIGN VOCALIC LL	Vowel_Dependent	0		ॣ	U+0963		5950	U+0963
+40	eMatra-deva	encoded	mark	U+0947	DEVANAGARI VOWEL SIGN E	Vowel_Dependent	0	abvs	ऐ	U+0910		17120	U+0947
+41	aiMatra-deva	encoded	mark	U+0948	DEVANAGARI VOWEL SIGN AI	Vowel_Dependent	0		ै	U+0948		17039	U+0948
+42	oMatra-deva	encoded	base	U+094B	DEVANAGARI VOWEL SIGN O	Vowel_Dependent	259		ो	U+094B		9232	U+094B
+43	auMatra-deva	encoded	base	U+094C	DEVANAGARI VOWEL SIGN AU	Vowel_Dependent	259		ौ	U+094C		9232	U+094C
+44	eCandraMatra-deva	encoded	mark	U+0945	DEVANAGARI VOWEL SIGN CANDRA E	Vowel_Dependent	0		ॅ	U+0945		17040	U+0945
+45	oCandraMatra-deva	encoded	base	U+0949	DEVANAGARI VOWEL SIGN CANDRA O	Vowel_Dependent	259		ॉ	U+0949		9232	U+0949
+46	eShortMatra-deva	encoded	mark	U+0946	DEVANAGARI VOWEL SIGN SHORT E	Vowel_Dependent	0		ॆ	U+0946		17040	U+0946
+47	oShortMatra-deva	encoded	base	U+094A	DEVANAGARI VOWEL SIGN SHORT O	Vowel_Dependent	259		ॊ	U+094A		9232	U+094A
+48	ueMatra-deva	encoded	mark	U+0956	DEVANAGARI VOWEL SIGN UE	Vowel_Dependent	0		ॖ	U+0956		7634	U+0956
+49	uueMatra-deva	encoded	mark	U+0957	DEVANAGARI VOWEL SIGN UUE	Vowel_Dependent	0		ॗ	U+0957		7634	U+0957
+50	oeMatra-deva	encoded	mark	U+093A	DEVANAGARI VOWEL SIGN OE	Vowel_Dependent	0		ऺ	U+093A		17040	U+093A
+51	ooeMatra-deva	encoded	base	U+093B	DEVANAGARI VOWEL SIGN OOE	Vowel_Dependent	259		ऻ	U+093B		9232	U+093B
+52	ayMatra-deva	encoded	mark	U+A8FF	DEVANAGARI VOWEL SIGN AY	Vowel_Dependent	0		ꣿ	U+A8FF		17040	U+A8FF
+53	awMatra-deva	encoded	base	U+094F	DEVANAGARI VOWEL SIGN AW	Vowel_Dependent	259		ॏ	U+094F		9232	U+094F
+54	prishthaMatraE-deva	encoded		U+094E	DEVANAGARI VOWEL SIGN PRISHTHAMATRA E	Vowel_Dependent	273		ॎ	U+094E		22877	U+094E
+55	eLongCandra-deva	encoded	mark	U+0955	DEVANAGARI VOWEL SIGN CANDRA LONG E	Vowel_Dependent	0		ॕ	U+0955		22877	U+0955
+56	ka-deva	encoded	base	U+0915	DEVANAGARI LETTER KA	Consonant	768	blws	क	U+0915		92315	U+0915
+57	kha-deva	encoded	base	U+0916	DEVANAGARI LETTER KHA	Consonant	818	blws	ख	U+0916		17566	U+0916
+58	ga-deva	encoded	base	U+0917	DEVANAGARI LETTER GA	Consonant	563	blws	ग	U+0917		13666	U+0917
+59	gha-deva	encoded	base	U+0918	DEVANAGARI LETTER GHA	Consonant	591		घ	U+0918		8389	U+0918
+60	nga-deva	encoded	base	U+0919	DEVANAGARI LETTER NGA	Consonant	637		ङ	U+0919		19561	U+0919
+61	ca-deva	encoded	base	U+091A	DEVANAGARI LETTER CA	Consonant	635		च	U+091A		8498	U+091A
+62	cha-deva	encoded	base	U+091B	DEVANAGARI LETTER CHA	Consonant	701		छ	U+091B		9741	U+091B
+63	ja-deva	encoded	base	U+091C	DEVANAGARI LETTER JA	Consonant	742	blws	ज	U+091C		7442	U+091C
+64	jha-deva	encoded	base	U+091D	DEVANAGARI LETTER JHA	Consonant	756		झ	U+091D		8622	U+091D
+65	nya-deva	encoded	base	U+091E	DEVANAGARI LETTER NYA	Consonant	742		ञ	U+091E		8498	U+091E
+66	tta-deva	encoded	base	U+091F	DEVANAGARI LETTER TTA	Consonant	504		ट	U+091F		21398	U+091F
+67	ttha-deva	encoded	base	U+0920	DEVANAGARI LETTER TTHA	Consonant	581		ठ	U+0920		21401	U+0920
+68	dda-deva	encoded	base	U+0921	DEVANAGARI LETTER DDA	Consonant	535	blws	ड	U+0921		21101	U+0921
+69	ddha-deva	encoded	base	U+0922	DEVANAGARI LETTER DDHA	Consonant	563	blws	ढ	U+0922		20872	U+0922
+70	nna-deva	encoded	base	U+0923	DEVANAGARI LETTER NNA	Consonant	723		ण	U+0923		8504	U+0923
+71	ta-deva	encoded	base	U+0924	DEVANAGARI LETTER TA	Consonant	570		त	U+0924		8499	U+0924
+72	tha-deva	encoded	base	U+0925	DEVANAGARI LETTER THA	Consonant	639		थ	U+0925		8622	U+0925
+73	da-deva	encoded	base	U+0926	DEVANAGARI LETTER DA	Consonant	531		द	U+0926		18941	U+0926
+74	dha-deva	encoded	base	U+0927	DEVANAGARI LETTER DHA	Consonant	615		ध	U+0927		8381	U+0927
+75	na-deva	encoded	base	U+0928	DEVANAGARI LETTER NA	Consonant	555	blws	न	U+0928		6955	U+0928
+76	pa-deva	encoded	base	U+092A	DEVANAGARI LETTER PA	Consonant	568		प	U+092A		8622	U+092A
+77	pha-deva	encoded	base	U+092B	DEVANAGARI LETTER PHA	Consonant	771	blws	फ	U+092B		7190	U+092B
+78	ba-deva	encoded	base	U+092C	DEVANAGARI LETTER BA	Consonant	571		ब	U+092C		8505	U+092C
+79	bha-deva	encoded	base	U+092D	DEVANAGARI LETTER BHA	Consonant	703		भ	U+092D		8505	U+092D
+80	ma-deva	encoded	base	U+092E	DEVANAGARI LETTER MA	Consonant	598		म	U+092E		8265	U+092E
+81	ya-deva	encoded	base	U+092F	DEVANAGARI LETTER YA	Consonant	580	blws	य	U+092F		6222	U+092F
+82	ra-deva	encoded	base	U+0930	DEVANAGARI LETTER RA	Consonant	409	blws	र	U+0930		2729	U+0930
+83	la-deva	encoded	base	U+0932	DEVANAGARI LETTER LA	Consonant	678		ल	U+0932		8380	U+0932
+84	va-deva	encoded	base	U+0935	DEVANAGARI LETTER VA	Consonant	556		व	U+0935		8147	U+0935
+85	sha-deva	encoded	base	U+0936	DEVANAGARI LETTER SHA	Consonant	680		श	U+0936		8518	U+0936
+86	ssa-deva	encoded	base	U+0937	DEVANAGARI LETTER SSA	Consonant	578		ष	U+0937		8498	U+0937
+87	sa-deva	encoded	base	U+0938	DEVANAGARI LETTER SA	Consonant	676		स	U+0938		8622	U+0938
+88	ha-deva	encoded	base	U+0939	DEVANAGARI LETTER HA	Consonant	531		ह	U+0939		7932	U+0939
+89	lla-deva	encoded	base	U+0933	DEVANAGARI LETTER LLA	Consonant	760	blws	ळ	U+0933		9193	U+0933
+90	k_ssa-deva	shaped	base				717	akhn	क्ष	U+0915 U+094D U+0937		124	U+0915 U+094D U+0937
+91	j_nya-deva	shaped	base				641	akhn	ज्ञ	U+091C U+094D U+091E		124	U+091C U+094D U+091E
+92	gga-deva	encoded	base	U+097B	DEVANAGARI LETTER GGA	Consonant	564		ॻ	U+097B		8836	U+097B
+93	jja-deva	encoded	base	U+097C	DEVANAGARI LETTER JJA	Consonant	743		ॼ	U+097C		8836	U+097C
+94	ddda-deva	encoded	base	U+097E	DEVANAGARI LETTER DDDA	Consonant	541		ॾ	U+097E		22177	U+097E
+95	bba-deva	encoded	base	U+097F	DEVANAGARI LETTER BBA	Consonant	571		ॿ	U+097F		8836	U+097F
+96	zha-deva	encoded	base	U+0979	DEVANAGARI LETTER ZHA	Consonant	743		ॹ	U+0979		8836	U+0979
+97	yaheavy-deva	encoded	base	U+097A	DEVANAGARI LETTER HEAVY YA	Consonant	581		ॺ	U+097A		8836	U+097A
+98	marwaridda-deva	encoded	base	U+0978	DEVANAGARI LETTER MARWARI DDA	Consonant	555		ॸ	U+0978		20104	U+0978
+99	jha-deva.NEP	shaped	base				924	locl	झ	U+091D	lang=NEP	0	U+091D
+100	anusvara-deva	encoded	mark	U+0902	DEVANAGARI SIGN ANUSVARA	Bindu	0		ं	U+0902		5500	U+0902
+101	candraBindu-deva	encoded	mark	U+0901	DEVANAGARI SIGN CANDRABINDU	Bindu	0		ँ	U+0901		5501	U+0901
+102	visarga-deva	encoded		U+0903	DEVANAGARI SIGN VISARGA	Visarga	202	abvs blws psts	ः	U+0903		23732	U+0903
+103	halant-deva	encoded	mark	U+094D	DEVANAGARI SIGN VIRAMA	Virama	0		्	U+094D		99869	U+094D
+104	nukta-deva	encoded	mark	U+093C	DEVANAGARI SIGN NUKTA	Nukta	0	blws	़	U+093C		46982	U+093C
+105	avagraha-deva	encoded		U+093D	DEVANAGARI SIGN AVAGRAHA	Avagraha	467		ऽ	U+093D		1	U+093D
+106	glottalstop-deva	encoded		U+097D	DEVANAGARI LETTER GLOTTAL STOP	Consonant	469		ॽ	U+097D		22177	U+097D
+107	highspacingdot-deva	encoded		U+0971	DEVANAGARI SIGN HIGH SPACING DOT	Other	317		ॱ	U+0971		1	U+0971
+108	udatta-deva	encoded	mark	U+0951	DEVANAGARI STRESS SIGN UDATTA	Cantillation_Mark	0	abvs blws psts	॑	U+0951		3925	U+0951
+109	anudatta-deva	encoded	mark	U+0952	DEVANAGARI STRESS SIGN ANUDATTA	Cantillation_Mark	0	abvs blws psts	॒	U+0952		3207	U+0952
+110	grave-deva	encoded	mark	U+0953	DEVANAGARI GRAVE ACCENT	Other	0					0	U+0953
+111	acute-deva	encoded	mark	U+0954	DEVANAGARI ACUTE ACCENT	Other	0					0	U+0954
+112	invertedCandrabindu-deva	encoded	mark	U+0900	DEVANAGARI SIGN INVERTED CANDRABINDU	Bindu	0		ऀ	U+0900		24124	U+0900
+113	zero-deva	encoded	base	U+0966	DEVANAGARI DIGIT ZERO	Number	520		०	U+0966		1	U+0966
+114	one-deva	encoded	base	U+0967	DEVANAGARI DIGIT ONE	Number	520		१	U+0967		1	U+0967
+115	two-deva	encoded	base	U+0968	DEVANAGARI DIGIT TWO	Number	520		२	U+0968		1	U+0968
+116	three-deva	encoded	base	U+0969	DEVANAGARI DIGIT THREE	Number	520		३	U+0969		1	U+0969
+117	four-deva	encoded	base	U+096A	DEVANAGARI DIGIT FOUR	Number	520		४	U+096A		1	U+096A
+118	five-deva	encoded	base	U+096B	DEVANAGARI DIGIT FIVE	Number	520		५	U+096B		1	U+096B
+119	six-deva	encoded	base	U+096C	DEVANAGARI DIGIT SIX	Number	520		६	U+096C		1	U+096C
+120	seven-deva	encoded	base	U+096D	DEVANAGARI DIGIT SEVEN	Number	520		७	U+096D		1	U+096D
+121	eight-deva	encoded	base	U+096E	DEVANAGARI DIGIT EIGHT	Number	520		८	U+096E		1	U+096E
+122	nine-deva	encoded	base	U+096F	DEVANAGARI DIGIT NINE	Number	520		९	U+096F		1	U+096F
+123	five-deva.NEP	shaped	base				520	locl	५	U+096B	lang=NEP	0	U+096B
+124	eight-deva.NEP	shaped	base				520	locl	८	U+096E	lang=NEP	0	U+096E
+125	nine-deva.NEP	shaped	base				520	ss01	९	U+096F	+ss01	0	U+096F
+126	om-deva	encoded		U+0950	DEVANAGARI OM	Other	912		ॐ	U+0950		1	U+0950
+127	abbreviation-deva	encoded		U+0970	DEVANAGARI ABBREVIATION SIGN	Other	426		॰	U+0970		1	U+0970
+128	danda-deva	encoded		U+0964	DEVANAGARI DANDA	Other	379		।	U+0964		1	U+0964
+129	dbldanda-deva	encoded		U+0965	DEVANAGARI DOUBLE DANDA	Other	599		॥	U+0965		1	U+0965
+130	karshana-vedic	encoded	mark	U+1CD0	VEDIC TONE KARSHANA	Cantillation_Mark	0	abvs blws psts	᳐	U+1CD0		4072	U+1CD0
+131	shara-vedic	encoded	mark	U+1CD1	VEDIC TONE SHARA	Cantillation_Mark	0	abvs blws psts	᳑	U+1CD1		4074	U+1CD1
+132	prenkha-vedic	encoded	mark	U+1CD2	VEDIC TONE PRENKHA	Cantillation_Mark	0	abvs blws psts	᳒	U+1CD2		4074	U+1CD2
+133	nihshvasa-vedic	encoded		U+1CD3	VEDIC SIGN NIHSHVASA	Other	274	abvs blws psts	᳓	U+1CD3		1	U+1CD3
+134	yajurvedicSvarita-vedic	encoded	mark	U+1CD4	VEDIC SIGN YAJURVEDIC MIDLINE SVARITA	Cantillation_Mark	0	abvs blws psts	᳔	U+1CD4		4074	U+1CD4
+135	yajurvedicAggravatedIndependentSvarita-vedic	encoded	mark	U+1CD5	VEDIC TONE YAJURVEDIC AGGRAVATED INDEPENDENT SVARITA	Cantillation_Mark	0	abvs blws psts	᳕	U+1CD5		3207	U+1CD5
+136	yajurvedicIndependentSvarita-vedic	encoded	mark	U+1CD6	VEDIC TONE YAJURVEDIC INDEPENDENT SVARITA	Cantillation_Mark	0	abvs blws psts	᳖	U+1CD6		3207	U+1CD6
+137	yajurvedicKathakaSvarita-vedic	encoded	mark	U+1CD7	VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA	Cantillation_Mark	0	abvs blws psts	᳗	U+1CD7		3207	U+1CD7
+138	candraBelow-vedic	encoded	mark	U+1CD8	VEDIC TONE CANDRA BELOW	Cantillation_Mark	0	abvs blws psts	᳘	U+1CD8		3207	U+1CD8
+139	yajurvedicKathakaSvaritaSchroeder-vedic	encoded	mark	U+1CD9	VEDIC TONE YAJURVEDIC KATHAKA INDEPENDENT SVARITA SCHROEDER	Cantillation_Mark	0	abvs blws psts	᳙	U+1CD9		3207	U+1CD9
+140	doubleSvarita-vedic	encoded	mark	U+1CDA	VEDIC TONE DOUBLE SVARITA	Cantillation_Mark	0	abvs blws psts	᳚	U+1CDA		3925	U+1CDA
+141	tripleSvarita-vedic	encoded	mark	U+1CDB	VEDIC TONE TRIPLE SVARITA	Cantillation_Mark	0	abvs blws psts	᳛	U+1CDB		4074	U+1CDB
+142	kathakaAnudatta-vedic	encoded	mark	U+1CDC	VEDIC TONE KATHAKA ANUDATTA	Cantillation_Mark	0	abvs blws psts	᳜	U+1CDC		3207	U+1CDC
+143	dotBelow-vedic	encoded	mark	U+1CDD	VEDIC TONE DOT BELOW	Cantillation_Mark	0	abvs blws psts	᳝	U+1CDD		3207	U+1CDD
+144	twoDotsBelow-vedic	encoded	mark	U+1CDE	VEDIC TONE TWO DOTS BELOW	Cantillation_Mark	0	abvs blws psts	᳞	U+1CDE		3207	U+1CDE
+145	threeDotsBelow-vedic	encoded	mark	U+1CDF	VEDIC TONE THREE DOTS BELOW	Cantillation_Mark	0	abvs blws psts	᳟	U+1CDF		3207	U+1CDF
+146	rigvedicKashmiriIndependentSvarita-vedic	encoded		U+1CE0	VEDIC TONE RIGVEDIC KASHMIRI INDEPENDENT SVARITA	Cantillation_Mark	442	abvs blws psts	᳠	U+1CE0		4074	U+1CE0
+147	atharvavedicIndependentSvarita-vedic	encoded		U+1CE1	VEDIC TONE ATHARVAVEDIC INDEPENDENT SVARITA	Cantillation_Mark	396		᳡	U+1CE1		3753	U+1CE1
+148	visargaSvarita-vedic	encoded	mark	U+1CE2	VEDIC SIGN VISARGA SVARITA	Other	0		᳢	U+1CE2		4018	U+1CE2
+149	visargaUdatta-vedic	encoded	mark	U+1CE3	VEDIC SIGN VISARGA UDATTA	Other	184		᳣	U+1CE3		4074	U+1CE3
+150	reversedVisargaUdatta-vedic	encoded	mark	U+1CE4	VEDIC SIGN REVERSED VISARGA UDATTA	Other	185	abvs blws psts	᳤	U+1CE4		4074	U+1CE4
+151	visargaAnudatta-vedic	encoded	mark	U+1CE5	VEDIC SIGN VISARGA ANUDATTA	Other	185	abvs blws psts	᳥	U+1CE5		4074	U+1CE5
+152	reversedVisargaAnudatta-vedic	encoded	mark	U+1CE6	VEDIC SIGN REVERSED VISARGA ANUDATTA	Other	184		᳦	U+1CE6		4074	U+1CE6
+153	visargaUdattaTail-vedic	encoded	mark	U+1CE7	VEDIC SIGN VISARGA UDATTA WITH TAIL	Other	263		᳧	U+1CE7		4074	U+1CE7
+154	visargaAnudattaTail-vedic	encoded	mark	U+1CE8	VEDIC SIGN VISARGA ANUDATTA WITH TAIL	Other	205	abvs blws psts	᳨	U+1CE8		4074	U+1CE8
+155	anusvaraAntargomukha-vedic	encoded	base	U+1CE9	VEDIC SIGN ANUSVARA ANTARGOMUKHA	Other	798		ᳩ	U+1CE9		1	U+1CE9
+156	anusvaraBahirgomukha-vedic	encoded	base	U+1CEA	VEDIC SIGN ANUSVARA BAHIRGOMUKHA	Other	748		ᳪ	U+1CEA		1	U+1CEA
+157	anusvaraVamagomukha-vedic	encoded	base	U+1CEB	VEDIC SIGN ANUSVARA VAMAGOMUKHA	Other	751		ᳫ	U+1CEB		1	U+1CEB
+158	anusvaraVamagomukhaTail-vedic	encoded	base	U+1CEC	VEDIC SIGN ANUSVARA VAMAGOMUKHA WITH TAIL	Other	828		ᳬ	U+1CEC		1	U+1CEC
+159	tiryak-vedic	encoded	mark	U+1CED	VEDIC SIGN TIRYAK	Other	0	abvs blws psts	᳭	U+1CED		3207	U+1CED
+160	hexiformLongAnusvara-vedic	encoded	base	U+1CEE	VEDIC SIGN HEXIFORM LONG ANUSVARA	Other	539		ᳮ	U+1CEE		1	U+1CEE
+161	longAnusvara-vedic	encoded	base	U+1CEF	VEDIC SIGN LONG ANUSVARA	Other	460		ᳯ	U+1CEF		1	U+1CEF
+162	rthangLongAnusvara-vedic	encoded	base	U+1CF0	VEDIC SIGN RTHANG LONG ANUSVARA	Other	543		ᳰ	U+1CF0		1	U+1CF0
+163	anusvaraUbhayatoMukha-vedic	encoded		U+1CF1	VEDIC SIGN ANUSVARA UBHAYATO MUKHA	Other	503		ᳱ	U+1CF1		1	U+1CF1
+164	ardhavisarga-vedic	encoded		U+1CF2	VEDIC SIGN ARDHAVISARGA	Consonant_Dead	514		ᳲ	U+1CF2		1	U+1CF2
+165	rotatedArdhavisarga-vedic	encoded		U+1CF3	VEDIC SIGN ROTATED ARDHAVISARGA	Consonant_Dead	542		ᳳ	U+1CF3		1	U+1CF3
+166	candraAbove-vedic	encoded	mark	U+1CF4	VEDIC TONE CANDRA ABOVE	Cantillation_Mark	0	abvs blws psts	᳴	U+1CF4		4074	U+1CF4
+167	jihvamuliyaSign-vedic	encoded		U+1CF5	VEDIC SIGN JIHVAMULIYA	Consonant_With_Stacker	522					0	U+1CF5
+168	upadhmaniyaSign-vedic	encoded		U+1CF6	VEDIC SIGN UPADHMANIYA	Consonant_With_Stacker	628					0	U+1CF6
+169	ringAbove-vedic	encoded	mark	U+1CF8	VEDIC TONE RING ABOVE	Cantillation_Mark	0	abvs blws psts	᳸	U+1CF8		3925	U+1CF8
+170	doubleRingAbove-vedic	encoded	mark	U+1CF9	VEDIC TONE DOUBLE RING ABOVE	Cantillation_Mark	0	abvs blws psts	᳹	U+1CF9		3925	U+1CF9
+171	fractionOneQuarter-cinf	encoded		U+A830	NORTH INDIC FRACTION ONE QUARTER	Other	237		꠰	U+A830		1	U+A830
+172	fractionOneHalf-cinf	encoded		U+A831	NORTH INDIC FRACTION ONE HALF	Other	437		꠱	U+A831		1	U+A831
+173	fractionThreeQuarters-cinf	encoded		U+A832	NORTH INDIC FRACTION THREE QUARTERS	Other	637		꠲	U+A832		1	U+A832
+174	fractionOneSixteenth-cinf	encoded		U+A833	NORTH INDIC FRACTION ONE SIXTEENTH	Other	622		꠳	U+A833		1	U+A833
+175	fractionOneEighth-cinf	encoded		U+A834	NORTH INDIC FRACTION ONE EIGHTH	Other	622		꠴	U+A834		1	U+A834
+176	fractionThreeSixteenths-cinf	encoded		U+A835	NORTH INDIC FRACTION THREE SIXTEENTHS	Other	622		꠵	U+A835		1	U+A835
+177	quarterMark-cinf	encoded		U+A836	NORTH INDIC QUARTER MARK	Other	460		꠶	U+A836		1	U+A836
+178	placeholderMark-cinf	encoded		U+A837	NORTH INDIC PLACEHOLDER MARK	Other	509		꠷	U+A837		1	U+A837
+179	rupeeMark-cinf	encoded		U+A838	NORTH INDIC RUPEE MARK	Other	307		꠸	U+A838		1	U+A838
+180	quantityMark-cinf	encoded		U+A839	NORTH INDIC QUANTITY MARK	Other	337		꠹	U+A839		1	U+A839
+181	zerocomb-deva	encoded	mark	U+A8E0	COMBINING DEVANAGARI DIGIT ZERO	Cantillation_Mark	0	abvs blws psts	꣠	U+A8E0		4074	U+A8E0
+182	onecomb-deva	encoded	mark	U+A8E1	COMBINING DEVANAGARI DIGIT ONE	Cantillation_Mark	0	abvs blws psts	꣡	U+A8E1		4070	U+A8E1
+183	twocomb-deva	encoded	mark	U+A8E2	COMBINING DEVANAGARI DIGIT TWO	Cantillation_Mark	0	abvs blws psts	꣢	U+A8E2		4066	U+A8E2
+184	threecomb-deva	encoded	mark	U+A8E3	COMBINING DEVANAGARI DIGIT THREE	Cantillation_Mark	0	abvs blws psts	꣣	U+A8E3		4070	U+A8E3
+185	fourcomb-deva	encoded	mark	U+A8E4	COMBINING DEVANAGARI DIGIT FOUR	Cantillation_Mark	0	abvs blws psts	꣤	U+A8E4		4072	U+A8E4
+186	fivecomb-deva	encoded	mark	U+A8E5	COMBINING DEVANAGARI DIGIT FIVE	Cantillation_Mark	0	abvs blws psts	꣥	U+A8E5		4072	U+A8E5
+187	sixcomb-deva	encoded	mark	U+A8E6	COMBINING DEVANAGARI DIGIT SIX	Cantillation_Mark	0	abvs blws psts	꣦	U+A8E6		4074	U+A8E6
+188	sevencomb-deva	encoded	mark	U+A8E7	COMBINING DEVANAGARI DIGIT SEVEN	Cantillation_Mark	0	abvs blws psts	꣧	U+A8E7		4074	U+A8E7
+189	eightcomb-deva	encoded	mark	U+A8E8	COMBINING DEVANAGARI DIGIT EIGHT	Cantillation_Mark	0	abvs blws psts	꣨	U+A8E8		4074	U+A8E8
+190	ninecomb-deva	encoded	mark	U+A8E9	COMBINING DEVANAGARI DIGIT NINE	Cantillation_Mark	0	abvs blws psts	꣩	U+A8E9		4074	U+A8E9
+191	acomb-deva	encoded	mark	U+A8EA	COMBINING DEVANAGARI LETTER A	Cantillation_Mark	0	abvs blws psts	꣪	U+A8EA		4074	U+A8EA
+192	ucomb-deva	encoded	mark	U+A8EB	COMBINING DEVANAGARI LETTER U	Cantillation_Mark	0	abvs blws psts	꣫	U+A8EB		4072	U+A8EB
+193	kacomb-deva	encoded	mark	U+A8EC	COMBINING DEVANAGARI LETTER KA	Cantillation_Mark	0	abvs blws psts	꣬	U+A8EC		4072	U+A8EC
+194	nacomb-deva	encoded	mark	U+A8ED	COMBINING DEVANAGARI LETTER NA	Cantillation_Mark	0	abvs blws psts	꣭	U+A8ED		4074	U+A8ED
+195	pacomb-deva	encoded	mark	U+A8EE	COMBINING DEVANAGARI LETTER PA	Cantillation_Mark	0	abvs blws psts	꣮	U+A8EE		4074	U+A8EE
+196	racomb-deva	encoded	mark	U+A8EF	COMBINING DEVANAGARI LETTER RA	Cantillation_Mark	0	abvs blws psts	꣯	U+A8EF		4062	U+A8EF
+197	vicomb-deva	encoded	mark	U+A8F0	COMBINING DEVANAGARI LETTER VI	Cantillation_Mark	0	abvs blws psts	꣰	U+A8F0		4072	U+A8F0
+198	avagrahacomb-deva	encoded	mark	U+A8F1	COMBINING DEVANAGARI SIGN AVAGRAHA	Cantillation_Mark	0	abvs blws psts	꣱	U+A8F1		4072	U+A8F1
+199	spacingcandrabindu-deva	encoded	base	U+A8F2	DEVANAGARI SIGN SPACING CANDRABINDU	Bindu	490		ꣲ	U+A8F2		23858	U+A8F2
+200	candrabinduhalant-deva	encoded	base	U+A8F3	DEVANAGARI SIGN CANDRABINDU VIRAMA	Bindu	490		ꣳ	U+A8F3		23858	U+A8F3
+201	doublecandrabinduhalant-deva	encoded	base	U+A8F4	DEVANAGARI SIGN DOUBLE CANDRABINDU VIRAMA	Other	490		ꣴ	U+A8F4		1	U+A8F4
+202	candrabindutwo-deva	encoded	base	U+A8F5	DEVANAGARI SIGN CANDRABINDU TWO	Other	490		ꣵ	U+A8F5		1	U+A8F5
+203	candrabinduthree-deva	encoded	base	U+A8F6	DEVANAGARI SIGN CANDRABINDU THREE	Other	490		ꣶ	U+A8F6		1	U+A8F6
+204	candrabinduavagraha-deva	encoded	base	U+A8F7	DEVANAGARI SIGN CANDRABINDU AVAGRAHA	Other	490		ꣷ	U+A8F7		1	U+A8F7
+205	pushpika-deva	encoded		U+A8F8	DEVANAGARI SIGN PUSHPIKA	Other	730		꣸	U+A8F8		1	U+A8F8
+206	gapfiller-deva	encoded		U+A8F9	DEVANAGARI GAP FILLER	Other	672		꣹	U+A8F9		1	U+A8F9
+207	caret-deva	encoded	mark	U+A8FA	DEVANAGARI CARET	Other	0		꣺	U+A8FA		1	U+A8FA
+208	headstroke-deva	encoded		U+A8FB	DEVANAGARI HEADSTROKE	Other	696		ꣻ	U+A8FB		1	U+A8FB
+209	siddham-deva	encoded		U+A8FC	DEVANAGARI SIGN SIDDHAM	Other	795		꣼	U+A8FC		1	U+A8FC
+210	jainom-deva	encoded		U+A8FD	DEVANAGARI JAIN OM	Other	609		ꣽ	U+A8FD		1	U+A8FD
+211	headMark-deva	encoded		U+11B00	DEVANAGARI HEAD MARK	Other	536		𑬀	U+11B00		1	U+11B00
+212	headMarkWithHeadStroke-deva	encoded		U+11B01	DEVANAGARI HEAD MARK WITH HEADSTROKE	Other	536		𑬁	U+11B01		1	U+11B01
+213	signBhale-deva	encoded		U+11B02	DEVANAGARI SIGN BHALE	Other	528		𑬂	U+11B02		1	U+11B02
+214	signBhaleWithHook-deva	encoded		U+11B03	DEVANAGARI SIGN BHALE WITH HOOK	Other	528		𑬃	U+11B03		1	U+11B03
+215	signExtendedBhale-deva	encoded		U+11B04	DEVANAGARI SIGN EXTENDED BHALE	Other	717		𑬄	U+11B04		1	U+11B04
+216	signExtendedBhaleWithHook-deva	encoded		U+11B05	DEVANAGARI SIGN EXTENDED BHALE WITH HOOK	Other	717		𑬅	U+11B05		1	U+11B05
+217	signWesternFiveLikeBhale-deva	encoded		U+11B06	DEVANAGARI SIGN WESTERN FIVE-LIKE BHALE	Other	526		𑬆	U+11B06		1	U+11B06
+218	signWesternNineLikeBhale-deva	encoded		U+11B07	DEVANAGARI SIGN WESTERN NINE-LIKE BHALE	Other	728		𑬇	U+11B07		1	U+11B07
+219	signReversedNineLikeBhale-deva	encoded		U+11B08	DEVANAGARI SIGN REVERSED NINE-LIKE BHALE	Other	728		𑬈	U+11B08		1	U+11B08
+220	signMindu-deva	encoded		U+11B09	DEVANAGARI SIGN MINDU	Other	524		𑬉	U+11B09		1	U+11B09
+221	qa-deva	encoded	base	U+0958	DEVANAGARI LETTER QA	Consonant	768	nukt	क़	U+0958		3199	U+0958
+222	khha-deva	encoded	base	U+0959	DEVANAGARI LETTER KHHA	Consonant	818	nukt	ख़	U+0959		3451	U+0959
+223	ghha-deva	encoded	base	U+095A	DEVANAGARI LETTER GHHA	Consonant	563	nukt	ग़	U+095A		2864	U+095A
+224	za-deva	encoded	base	U+095B	DEVANAGARI LETTER ZA	Consonant	742	nukt	ज़	U+095B		2864	U+095B
+225	dddha-deva	encoded	base	U+095C	DEVANAGARI LETTER DDDHA	Consonant	535	nukt	ड़	U+095C		2358	U+095C
+226	rha-deva	encoded	base	U+095D	DEVANAGARI LETTER RHA	Consonant	563	nukt	ढ़	U+095D		2358	U+095D
+227	nnna-deva	encoded	base	U+0929	DEVANAGARI LETTER NNNA	Consonant	555	nukt	ऩ	U+0929		2864	U+0929
+228	fa-deva	encoded	base	U+095E	DEVANAGARI LETTER FA	Consonant	771	nukt	फ़	U+095E		3116	U+095E
+229	yya-deva	encoded	base	U+095F	DEVANAGARI LETTER YYA	Consonant	580	nukt	य़	U+095F		2864	U+095F
+230	rra-deva	encoded	base	U+0931	DEVANAGARI LETTER RRA	Consonant	409	nukt	ऱ	U+0931		6022	U+0931
+231	llla-deva	encoded	base	U+0934	DEVANAGARI LETTER LLLA	Consonant	760	nukt	ऴ	U+0934		2358	U+0934
+232	k-deva	shaped					609	half	क्क	U+0915 U+094D U+0915		11790	U+0915 U+094D
+233	kh-deva	shaped					648	half	ख्क	U+0916 U+094D U+0915		12037	U+0916 U+094D
+234	g-deva	shaped					281	half	ग्क	U+0917 U+094D U+0915		12037	U+0917 U+094D
+235	gh-deva	shaped					351	half	घ्क	U+0918 U+094D U+0915		12037	U+0918 U+094D
+236	c-deva	shaped					396	half	च्क	U+091A U+094D U+0915		11791	U+091A U+094D
+237	ch-deva	shaped					701	half	छ्क	U+091B U+094D U+0915		11800	U+091B U+094D
+238	j-deva	shaped					572	half	ज्क	U+091C U+094D U+0915		11539	U+091C U+094D
+239	jh-deva	shaped					497	half	झ्क	U+091D U+094D U+0915		12037	U+091D U+094D
+240	ny-deva	shaped					530	half	ञ्क	U+091E U+094D U+0915		11915	U+091E U+094D
+241	nn-deva	shaped					475	half	ण्क	U+0923 U+094D U+0915		12037	U+0923 U+094D
+242	t-deva	shaped					349	half	त्क	U+0924 U+094D U+0915		11792	U+0924 U+094D
+243	th-deva	shaped					386	half	थ्क	U+0925 U+094D U+0915		12037	U+0925 U+094D
+244	dh-deva	shaped					376	half	ध्क	U+0927 U+094D U+0915		12036	U+0927 U+094D
+245	n-deva	shaped					358	half	न्क	U+0928 U+094D U+0915		11419	U+0928 U+094D
+246	p-deva	shaped					308	half	प्क	U+092A U+094D U+0915		11915	U+092A U+094D
+247	ph-deva	shaped					612	half	फ्क	U+092B U+094D U+0915		12037	U+092B U+094D
+248	b-deva	shaped					401	half	ब्क	U+092C U+094D U+0915		11914	U+092C U+094D
+249	bh-deva	shaped					439	half	भ्क	U+092D U+094D U+0915		12037	U+092D U+094D
+250	m-deva	shaped					350	half	म्क	U+092E U+094D U+0915		11910	U+092E U+094D
+251	y-deva	shaped					328	half	य्क	U+092F U+094D U+0915		12037	U+092F U+094D
+252	l-deva	shaped					500	half	ल्क	U+0932 U+094D U+0915		12037	U+0932 U+094D
+253	v-deva	shaped					392	half	व्क	U+0935 U+094D U+0915		11794	U+0935 U+094D
+254	sh-deva	shaped					425	half	श्क	U+0936 U+094D U+0915		11303	U+0936 U+094D
+255	ss-deva	shaped					376	half	ष्क	U+0937 U+094D U+0915		11425	U+0937 U+094D
+256	s-deva	shaped					389	half	स्क	U+0938 U+094D U+0915		12037	U+0938 U+094D
+257	h-deva	shaped					452	half	ह्क	U+0939 U+094D U+0915		11334	U+0939 U+094D
+258	ll-deva	shaped					741	half	ळ्क	U+0933 U+094D U+0915		12037	U+0933 U+094D
+259	jh-deva.NEP	shaped					765	half	झ्क	U+091D U+094D U+0915	lang=NEP	0	U+091D U+094D
+260	k_ss-deva	shaped					465	half	क्ष्क	U+0915 U+094D U+0937 U+094D U+0915		124	U+0915 U+094D U+0937 U+094D
+261	j_ny-deva	shaped					418	half	ज्ञ्क	U+091C U+094D U+091E U+094D U+0915		124	U+091C U+094D U+091E U+094D
+262	gg-deva	shaped					281	half	ॻ्क	U+097B U+094D U+0915		12037	U+097B U+094D
+263	jj-deva	shaped					572	half	ॼ्क	U+097C U+094D U+0915		12037	U+097C U+094D
+264	bb-deva	shaped					401	half	ॿ्क	U+097F U+094D U+0915		12037	U+097F U+094D
+265	zh-deva	shaped					572	half	ॹ्क	U+0979 U+094D U+0915		12037	U+0979 U+094D
+266	y_heavy-deva	shaped					328	half	ॺ्क	U+097A U+094D U+0915		12037	U+097A U+094D
+267	q-deva	shaped					609	half pres	क़्क	U+0958 U+094D U+0915		270	U+0958 U+094D
+268	khh-deva	shaped					648	half pres	ख़्क	U+0959 U+094D U+0915		270	U+0959 U+094D
+269	ghh-deva	shaped					281	half pres	ग़्क	U+095A U+094D U+0915		270	U+095A U+094D
+270	gh_nukta-deva	shaped					351	half pres	घ़्क	U+0918 U+093C U+094D U+0915		135	U+0918 U+093C U+094D
+271	c_nukta-deva	shaped					396	half pres	च़्क	U+091A U+093C U+094D U+0915		135	U+091A U+093C U+094D
+272	ch_nukta-deva	shaped					701	half pres	छ़्क	U+091B U+093C U+094D U+0915		136	U+091B U+093C U+094D
+273	z-deva	shaped					572	half pres	ज़्क	U+095B U+094D U+0915		262	U+095B U+094D
+274	jh_nukta-deva	shaped					497	half pres	झ़्क	U+091D U+093C U+094D U+0915		135	U+091D U+093C U+094D
+275	ny_nukta-deva	shaped					540	half pres	ञ़्क	U+091E U+093C U+094D U+0915		135	U+091E U+093C U+094D
+276	nn_nukta-deva	shaped					467	half pres	ण़्क	U+0923 U+093C U+094D U+0915		135	U+0923 U+093C U+094D
+277	t_nukta-deva	shaped					349	half pres	त़्क	U+0924 U+093C U+094D U+0915		135	U+0924 U+093C U+094D
+278	th_nukta-deva	shaped					389	half pres	थ़्क	U+0925 U+093C U+094D U+0915		135	U+0925 U+093C U+094D
+279	dh_nukta-deva	shaped					362	half pres	ध़्क	U+0927 U+093C U+094D U+0915		135	U+0927 U+093C U+094D
+280	nnn-deva	shaped					358	half pres	ऩ्क	U+0929 U+094D U+0915		270	U+0929 U+094D
+281	p_nukta-deva	shaped					308	half pres	प़्क	U+092A U+093C U+094D U+0915		135	U+092A U+093C U+094D
+282	f-deva	shaped					612	half pres	फ़्क	U+095E U+094D U+0915		270	U+095E U+094D
+283	b_nukta-deva	shaped					401	half pres	ब़्क	U+092C U+093C U+094D U+0915		135	U+092C U+093C U+094D
+284	bh_nukta-deva	shaped	base				439	half pres	भ़्क	U+092D U+093C U+094D U+0915		135	U+092D U+093C U+094D
+285	m_nukta-deva	shaped					350	half pres	म़्क	U+092E U+093C U+094D U+0915		135	U+092E U+093C U+094D
+286	yy-deva	shaped					328	half pres	य़्क	U+095F U+094D U+0915		270	U+095F U+094D
+287	l_nukta-deva	shaped					500	half pres	ल़्क	U+0932 U+093C U+094D U+0915		135	U+0932 U+093C U+094D
+288	v_nukta-deva	shaped					392	half pres	व़्क	U+0935 U+093C U+094D U+0915		135	U+0935 U+093C U+094D
+289	sh_nukta-deva	shaped					407	half pres	श़्क	U+0936 U+093C U+094D U+0915		135	U+0936 U+093C U+094D
+290	ss_nukta-deva	shaped					376	half pres	ष़्क	U+0937 U+093C U+094D U+0915		135	U+0937 U+093C U+094D
+291	s_nukta-deva	shaped					389	half pres	स़्क	U+0938 U+093C U+094D U+0915		135	U+0938 U+093C U+094D
+292	h_nukta-deva	shaped					432	half pres	ह़्क	U+0939 U+093C U+094D U+0915		135	U+0939 U+093C U+094D
+293	ll_nukta-deva	shaped					741	half pres	ऴ्क	U+0934 U+094D U+0915		270	U+0934 U+094D
+294	jh_nukta-deva.NEP	shaped					765	half	झ़्क	U+091D U+093C U+094D U+0915	lang=NEP	0	U+091D U+093C U+094D
+295	k_ra-deva	shaped	base				768	blws pres rkrf	क्र	U+0915 U+094D U+0930		1358	U+0915 U+0930 U+094D
+296	kh_ra-deva	shaped	base				819	locl pres rkrf	ख्र	U+0916 U+094D U+0930		1350	U+0916 U+0930 U+094D
+297	g_ra-deva	shaped	base				564	blws locl pres rkrf	ग्र	U+0917 U+094D U+0930		1358	U+0917 U+0930 U+094D
+298	gh_ra-deva	shaped	base				591	blws locl pres rkrf	घ्र	U+0918 U+094D U+0930		1358	U+0918 U+0930 U+094D
+299	c_ra-deva	shaped	base				635	blws locl pres rkrf	च्र	U+091A U+094D U+0930		1358	U+091A U+0930 U+094D
+300	j_ra-deva	shaped	base				747	locl pres rkrf	ज्र	U+091C U+094D U+0930		1350	U+091C U+0930 U+094D
+301	jh_ra-deva	shaped	base				818	locl pres rkrf	झ्र	U+091D U+094D U+0930		1350	U+091D U+0930 U+094D
+302	ny_ra-deva	shaped	base				772	locl pres rkrf	ञ्र	U+091E U+094D U+0930		1349	U+091E U+0930 U+094D
+303	nn_ra-deva	shaped	base				723	locl pres rkrf	ण्र	U+0923 U+094D U+0930		1350	U+0923 U+0930 U+094D
+304	t_ra-deva	shaped	base				552	blws locl pres rkrf	त्र	U+0924 U+094D U+0930		1358	U+0924 U+0930 U+094D
+305	th_ra-deva	shaped	base				639	blws locl pres rkrf	थ्र	U+0925 U+094D U+0930		1358	U+0925 U+0930 U+094D
+306	d_ra-deva	shaped	base				531	blws rkrf	द्र	U+0926 U+094D U+0930		1482	U+0926 U+094D U+0930
+307	dh_ra-deva	shaped	base				615	blws locl pres rkrf	ध्र	U+0927 U+094D U+0930		1358	U+0927 U+0930 U+094D
+308	n_ra-deva	shaped	base				555	blws locl pres rkrf	न्र	U+0928 U+094D U+0930		1358	U+0928 U+0930 U+094D
+309	p_ra-deva	shaped	base				569	blws locl pres rkrf	प्र	U+092A U+094D U+0930		1358	U+092A U+0930 U+094D
+310	ph_ra-deva	shaped	base				771	blws locl pres rkrf	फ्र	U+092B U+094D U+0930		1358	U+092B U+0930 U+094D
+311	b_ra-deva	shaped	base				571	blws locl pres rkrf	ब्र	U+092C U+094D U+0930		1358	U+092C U+0930 U+094D
+312	bh_ra-deva	shaped	base				703	blws locl pres rkrf	भ्र	U+092D U+094D U+0930		1358	U+092D U+0930 U+094D
+313	m_ra-deva	shaped	base				598	blws locl pres rkrf	म्र	U+092E U+094D U+0930		1358	U+092E U+0930 U+094D
+314	y_ra-deva	shaped	base				580	blws locl pres rkrf	य्र	U+092F U+094D U+0930		1358	U+092F U+0930 U+094D
+315	l_ra-deva	shaped	base				689	blws locl pres rkrf	ल्र	U+0932 U+094D U+0930		1358	U+0932 U+0930 U+094D
+316	v_ra-deva	shaped	base				556	blws locl pres rkrf	व्र	U+0935 U+094D U+0930		1358	U+0935 U+0930 U+094D
+317	sh_ra-deva	shaped	base				708	blws locl pres rkrf	श्र	U+0936 U+094D U+0930		1358	U+0936 U+0930 U+094D
+318	ss_ra-deva	shaped	base				578	blws locl pres rkrf	ष्र	U+0937 U+094D U+0930		1357	U+0937 U+0930 U+094D
+319	s_ra-deva	shaped	base				686	locl pres rkrf	स्र	U+0938 U+094D U+0930		1350	U+0938 U+0930 U+094D
+320	h_ra-deva	shaped	base				531	blws locl pres rkrf	ह्र	U+0939 U+094D U+0930		1338	U+0939 U+0930 U+094D
+321	jh_ra-deva.NEP	shaped	base				924	blws half rkrf	झ्र	U+091D U+094D U+0930	lang=NEP	0	U+091D U+094D U+0930
+322	gg_ra-deva	shaped	base				564	locl pres rkrf	ॻ्र	U+097B U+094D U+0930		1350	U+097B U+0930 U+094D
+323	jj_ra-deva	shaped	base				747	locl pres rkrf	ॼ्र	U+097C U+094D U+0930		1350	U+097C U+0930 U+094D
+324	bb_ra-deva	shaped	base				571	locl pres rkrf	ॿ्र	U+097F U+094D U+0930		1350	U+097F U+0930 U+094D
+325	k_ss_ra-deva	shaped	base				743	locl pres rkrf	क्ष्र	U+0915 U+094D U+0937 U+094D U+0930		1	U+0915 U+094D U+0937 U+0930 U+094D
+326	j_ny_ra-deva	shaped	base				712	locl pres rkrf	ज्ञ्र	U+091C U+094D U+091E U+094D U+0930		1	U+091C U+094D U+091E U+0930 U+094D
+327	zh_ra-deva	shaped	base				733	locl pres rkrf	ॹ्र	U+0979 U+094D U+0930		1350	U+0979 U+0930 U+094D
+328	y_ra_heavy-deva	shaped	base				581	locl pres rkrf	ॺ्र	U+097A U+094D U+0930		1350	U+097A U+0930 U+094D
+329	k_ra-deva.SAN	shaped	base				766	locl pres rkrf	क्र	U+0915 U+094D U+0930	lang=SAN	0	U+0915 U+0930 U+094D
+330	q_ra-deva	shaped	base				768	locl pres rkrf	क़्र	U+0958 U+094D U+0930		73	U+0958 U+0930 U+094D
+331	khh_ra-deva	shaped	base				818	locl pres rkrf	ख़्र	U+0959 U+094D U+0930		81	U+0959 U+0930 U+094D
+332	ghh_ra-deva	shaped	base				564	rkrf	ग़्र	U+095A U+094D U+0930		73	U+095A U+094D U+0930
+333	gh_ra_nukta-deva	shaped	base				591	rkrf	घ़्र	U+0918 U+093C U+094D U+0930		72	U+0918 U+093C U+094D U+0930
+334	c_ra_nukta-deva	shaped	base				635	rkrf	च़्र	U+091A U+093C U+094D U+0930		72	U+091A U+093C U+094D U+0930
+335	z_ra-deva	shaped	base				747	locl pres rkrf	ज़्र	U+095B U+094D U+0930		81	U+095B U+0930 U+094D
+336	jh_ra_nukta-deva	shaped	base				818	rkrf	झ़्र	U+091D U+093C U+094D U+0930		80	U+091D U+093C U+094D U+0930
+337	ny_ra_nukta-deva	shaped	base				772	rkrf	ञ़्र	U+091E U+093C U+094D U+0930		80	U+091E U+093C U+094D U+0930
+338	nn_ra_nukta-deva	shaped	base				723	rkrf	ण़्र	U+0923 U+093C U+094D U+0930		80	U+0923 U+093C U+094D U+0930
+339	t_ra_nukta-deva	shaped	base				552	rkrf	त़्र	U+0924 U+093C U+094D U+0930		72	U+0924 U+093C U+094D U+0930
+340	th_ra_nukta-deva	shaped	base				639	rkrf	थ़्र	U+0925 U+093C U+094D U+0930		72	U+0925 U+093C U+094D U+0930
+341	d_ra_nukta-deva	shaped	base				531	rkrf	द़्र	U+0926 U+093C U+094D U+0930		73	U+0926 U+093C U+094D U+0930
+342	dh_ra_nukta-deva	shaped	base				615	rkrf	ध़्र	U+0927 U+093C U+094D U+0930		72	U+0927 U+093C U+094D U+0930
+343	nnn_ra-deva	shaped	base				555	rkrf	ऩ्र	U+0929 U+094D U+0930		73	U+0929 U+094D U+0930
+344	p_ra_nukta-deva	shaped	base				569	rkrf	प़्र	U+092A U+093C U+094D U+0930		72	U+092A U+093C U+094D U+0930
+345	f_ra-deva	shaped	base				771	locl pres rkrf	फ़्र	U+095E U+094D U+0930		73	U+095E U+0930 U+094D
+346	b_ra_nukta-deva	shaped	base				571	rkrf	ब़्र	U+092C U+093C U+094D U+0930		72	U+092C U+093C U+094D U+0930
+347	bh_ra_nukta-deva	shaped	base				703	rkrf	भ़्र	U+092D U+093C U+094D U+0930		72	U+092D U+093C U+094D U+0930
+348	m_ra_nukta-deva	shaped	base				598	rkrf	म़्र	U+092E U+093C U+094D U+0930		72	U+092E U+093C U+094D U+0930
+349	yy_ra-deva	shaped	base				580	locl pres rkrf	य़्र	U+095F U+094D U+0930		73	U+095F U+0930 U+094D
+350	l_ra_nukta-deva	shaped	base				689	rkrf	ल़्र	U+0932 U+093C U+094D U+0930		72	U+0932 U+093C U+094D U+0930
+351	v_ra_nukta-deva	shaped	base				556	rkrf	व़्र	U+0935 U+093C U+094D U+0930		72	U+0935 U+093C U+094D U+0930
+352	sh_ra_nukta-deva	shaped	base				708	rkrf	श़्र	U+0936 U+093C U+094D U+0930		72	U+0936 U+093C U+094D U+0930
+353	ss_ra_nukta-deva	shaped	base				578	rkrf	ष़्र	U+0937 U+093C U+094D U+0930		72	U+0937 U+093C U+094D U+0930
+354	s_ra_nukta-deva	shaped	base				686	rkrf	स़्र	U+0938 U+093C U+094D U+0930		80	U+0938 U+093C U+094D U+0930
+355	h_ra_nukta-deva	shaped	base				531	rkrf	ह़्र	U+0939 U+093C U+094D U+0930		73	U+0939 U+093C U+094D U+0930
+356	jh_ra_nukta-deva.NEP	shaped	base				924	half rkrf	झ़्र	U+091D U+093C U+094D U+0930	lang=NEP	0	U+091D U+093C U+094D U+0930
+357	k_r-deva	shaped					609	half pres	क्र्क	U+0915 U+094D U+0930 U+094D U+0915		124	U+0915 U+0930 U+094D U+094D
+358	kh_r-deva	shaped					648	half pres	ख्र्क	U+0916 U+094D U+0930 U+094D U+0915		124	U+0916 U+0930 U+094D U+094D
+359	g_r-deva	shaped					336	half pres	ग्र्क	U+0917 U+094D U+0930 U+094D U+0915		124	U+0917 U+0930 U+094D U+094D
+360	gh_r-deva	shaped					351	half pres	घ्र्क	U+0918 U+094D U+0930 U+094D U+0915		124	U+0918 U+0930 U+094D U+094D
+361	c_r-deva	shaped					396	half pres	च्र्क	U+091A U+094D U+0930 U+094D U+0915		124	U+091A U+0930 U+094D U+094D
+362	ch_r-deva	shaped					701	half pres	छ्र्क	U+091B U+094D U+0930 U+094D U+0915		124	U+091B U+0930 U+094D U+094D
+363	j_r-deva	shaped					606	half pres	ज्र्क	U+091C U+094D U+0930 U+094D U+0915		124	U+091C U+0930 U+094D U+094D
+364	jh_r-deva	shaped					648	half pres	झ्र्क	U+091D U+094D U+0930 U+094D U+0915		124	U+091D U+0930 U+094D U+094D
+365	ny_r-deva	shaped					601	half pres	ञ्र्क	U+091E U+094D U+0930 U+094D U+0915		123	U+091E U+0930 U+094D U+094D
+366	nn_r-deva	shaped					495	half pres	ण्र्क	U+0923 U+094D U+0930 U+094D U+0915		124	U+0923 U+0930 U+094D U+094D
+367	t_r-deva	shaped					382	half pres	त्र्क	U+0924 U+094D U+0930 U+094D U+0915		124	U+0924 U+0930 U+094D U+094D
+368	th_r-deva	shaped					389	half pres	थ्र्क	U+0925 U+094D U+0930 U+094D U+0915		124	U+0925 U+0930 U+094D U+094D
+369	dh_r-deva	shaped					362	half pres	ध्र्क	U+0927 U+094D U+0930 U+094D U+0915		124	U+0927 U+0930 U+094D U+094D
+370	n_r-deva	shaped					385	half pres	न्र्क	U+0928 U+094D U+0930 U+094D U+0915		124	U+0928 U+0930 U+094D U+094D
+371	p_r-deva	shaped					308	half pres	प्र्क	U+092A U+094D U+0930 U+094D U+0915		124	U+092A U+0930 U+094D U+094D
+372	ph_r-deva	shaped					612	half pres	फ्र्क	U+092B U+094D U+0930 U+094D U+0915		124	U+092B U+0930 U+094D U+094D
+373	b_r-deva	shaped					401	half pres	ब्र्क	U+092C U+094D U+0930 U+094D U+0915		124	U+092C U+0930 U+094D U+094D
+374	bh_r-deva	shaped					533	half pres	भ्र्क	U+092D U+094D U+0930 U+094D U+0915		124	U+092D U+0930 U+094D U+094D
+375	m_r-deva	shaped					428	half pres	म्र्क	U+092E U+094D U+0930 U+094D U+0915		124	U+092E U+0930 U+094D U+094D
+376	y_r-deva	shaped					328	half pres	य्र्क	U+092F U+094D U+0930 U+094D U+0915		124	U+092F U+0930 U+094D U+094D
+377	l_r-deva	shaped					500	half pres	ल्र्क	U+0932 U+094D U+0930 U+094D U+0915		124	U+0932 U+0930 U+094D U+094D
+378	v_r-deva	shaped					392	half pres	व्र्क	U+0935 U+094D U+0930 U+094D U+0915		124	U+0935 U+0930 U+094D U+094D
+379	sh_r-deva	shaped					537	half pres	श्र्क	U+0936 U+094D U+0930 U+094D U+0915		124	U+0936 U+0930 U+094D U+094D
+380	ss_r-deva	shaped					376	half pres	ष्र्क	U+0937 U+094D U+0930 U+094D U+0915		123	U+0937 U+0930 U+094D U+094D
+381	s_r-deva	shaped					555	half pres	स्र्क	U+0938 U+094D U+0930 U+094D U+0915		124	U+0938 U+0930 U+094D U+094D
+382	ll_r-deva	shaped					741	half pres	ळ्र्क	U+0933 U+094D U+0930 U+094D U+0915		124	U+0933 U+0930 U+094D U+094D
+383	jh_r-deva.NEP	component-only					765					0	
+384	gg_r-deva	shaped					292	half pres	ॻ्र्क	U+097B U+094D U+0930 U+094D U+0915		124	U+097B U+0930 U+094D U+094D
+385	jj_r-deva	shaped					507	half pres	ॼ्र्क	U+097C U+094D U+0930 U+094D U+0915		124	U+097C U+0930 U+094D U+094D
+386	bb_r-deva	shaped					339	half pres	ॿ्र्क	U+097F U+094D U+0930 U+094D U+0915		124	U+097F U+0930 U+094D U+094D
+387	k_ss_r-deva	shaped					586	half pres	क्ष्र्क	U+0915 U+094D U+0937 U+094D U+0930 U+094D U+0915		1	U+0915 U+094D U+0937 U+0930 U+094D U+094D
+388	j_ny_r-deva	shaped					547	half pres	ज्ञ्र्क	U+091C U+094D U+091E U+094D U+0930 U+094D U+0915		1	U+091C U+094D U+091E U+0930 U+094D U+094D
+389	zh_r-deva	shaped					606	half pres	ॹ्र्क	U+0979 U+094D U+0930 U+094D U+0915		124	U+0979 U+0930 U+094D U+094D
+390	y_r_heavy-deva	shaped					328	half pres	ॺ्र्क	U+097A U+094D U+0930 U+094D U+0915		124	U+097A U+0930 U+094D U+094D
+391	q_r-deva	shaped					609	half pres	क़्र्क	U+0958 U+094D U+0930 U+094D U+0915		2	U+0958 U+0930 U+094D U+094D
+392	khh_r-deva	shaped					648	half pres	ख़्र्क	U+0959 U+094D U+0930 U+094D U+0915		2	U+0959 U+0930 U+094D U+094D
+393	ghh_r-deva	shaped					336	half pres	ग़्र्क	U+095A U+094D U+0930 U+094D U+0915		2	U+095A U+094D U+0930 U+094D
+394	gh_r_nukta-deva	shaped					351	half pres	घ़्र्क	U+0918 U+093C U+094D U+0930 U+094D U+0915		1	U+0918 U+093C U+094D U+0930 U+094D
+395	c_r_nukta-deva	shaped					396	half pres	च़्र्क	U+091A U+093C U+094D U+0930 U+094D U+0915		1	U+091A U+093C U+094D U+0930 U+094D
+396	ch_r_nukta-deva	orphan					701					0	
+397	z_r-deva	shaped					606	half pres	ज़्र्क	U+095B U+094D U+0930 U+094D U+0915		2	U+095B U+0930 U+094D U+094D
+398	jh_r_nukta-deva	shaped					648	half pres	झ़्र्क	U+091D U+093C U+094D U+0930 U+094D U+0915		1	U+091D U+093C U+094D U+0930 U+094D
+399	ny_r_nukta-deva	shaped					601	half pres	ञ़्र्क	U+091E U+093C U+094D U+0930 U+094D U+0915		1	U+091E U+093C U+094D U+0930 U+094D
+400	nn_r_nukta-deva	shaped					495	half pres	ण़्र्क	U+0923 U+093C U+094D U+0930 U+094D U+0915		1	U+0923 U+093C U+094D U+0930 U+094D
+401	t_r_nukta-deva	shaped					382	half pres	त़्र्क	U+0924 U+093C U+094D U+0930 U+094D U+0915		1	U+0924 U+093C U+094D U+0930 U+094D
+402	th_r_nukta-deva	shaped					389	half pres	थ़्र्क	U+0925 U+093C U+094D U+0930 U+094D U+0915		1	U+0925 U+093C U+094D U+0930 U+094D
+403	dh_r_nukta-deva	shaped					362	half pres	ध़्र्क	U+0927 U+093C U+094D U+0930 U+094D U+0915		1	U+0927 U+093C U+094D U+0930 U+094D
+404	nnn_r-deva	shaped					385	half pres	ऩ्र्क	U+0929 U+094D U+0930 U+094D U+0915		2	U+0929 U+094D U+0930 U+094D
+405	p_r_nukta-deva	shaped					308	half pres	प़्र्क	U+092A U+093C U+094D U+0930 U+094D U+0915		1	U+092A U+093C U+094D U+0930 U+094D
+406	f_r-deva	shaped					612	half pres	फ़्र्क	U+095E U+094D U+0930 U+094D U+0915		2	U+095E U+0930 U+094D U+094D
+407	b_r_nukta-deva	shaped					401	half pres	ब़्र्क	U+092C U+093C U+094D U+0930 U+094D U+0915		1	U+092C U+093C U+094D U+0930 U+094D
+408	bh_r_nukta-deva	shaped					533	half pres	भ़्र्क	U+092D U+093C U+094D U+0930 U+094D U+0915		1	U+092D U+093C U+094D U+0930 U+094D
+409	m_r_nukta-deva	shaped					428	half pres	म़्र्क	U+092E U+093C U+094D U+0930 U+094D U+0915		1	U+092E U+093C U+094D U+0930 U+094D
+410	yy_r-deva	shaped					328	half pres	य़्र्क	U+095F U+094D U+0930 U+094D U+0915		2	U+095F U+0930 U+094D U+094D
+411	l_r_nukta-deva	shaped					500	half pres	ल़्र्क	U+0932 U+093C U+094D U+0930 U+094D U+0915		1	U+0932 U+093C U+094D U+0930 U+094D
+412	v_r_nukta-deva	shaped					392	half pres	व़्र्क	U+0935 U+093C U+094D U+0930 U+094D U+0915		1	U+0935 U+093C U+094D U+0930 U+094D
+413	sh_r_nukta-deva	shaped					537	half pres	श़्र्क	U+0936 U+093C U+094D U+0930 U+094D U+0915		1	U+0936 U+093C U+094D U+0930 U+094D
+414	ss_r_nukta-deva	shaped					376	half pres	ष़्र्क	U+0937 U+093C U+094D U+0930 U+094D U+0915		1	U+0937 U+093C U+094D U+0930 U+094D
+415	s_r_nukta-deva	shaped					555	half pres	स़्र्क	U+0938 U+093C U+094D U+0930 U+094D U+0915		1	U+0938 U+093C U+094D U+0930 U+094D
+416	ll_r_nukta-deva	shaped					741	half pres	ऴ्र्क	U+0934 U+094D U+0930 U+094D U+0915		2	U+0934 U+0930 U+094D U+094D
+417	jh_r_nukta-deva.NEP	orphan					765					0	
+418	k_ta-deva.SAN	shaped	base				835	locl pres	क्त	U+0915 U+094D U+0924	lang=NEP	0	U+0915 U+094D U+0924
+419	k_t-deva.SAN	shaped					682	half locl pres	क्त्क	U+0915 U+094D U+0924 U+094D U+0915	lang=SAN	0	U+0915 U+094D U+0924 U+094D
+420	k_t_ra-deva.SAN	shaped	base				769	locl pres rkrf	क्त्र	U+0915 U+094D U+0924 U+094D U+0930	lang=SAN	0	U+0915 U+094D U+0924 U+0930 U+094D
+421	ng_ya-deva	shaped	base				1190	cjct pres	ङ्य	U+0919 U+094D U+092F		123	U+0919 U+094D U+092F
+422	ng_ka-deva	shaped	base				633	cjct pres	ङ्क	U+0919 U+094D U+0915		1933	U+0919 U+094D U+0915
+423	ng_kha-deva	shaped	base				633	cjct pres	ङ्ख	U+0919 U+094D U+0916		116	U+0919 U+094D U+0916
+424	ng_ga-deva	shaped	base				633	cjct pres	ङ्ग	U+0919 U+094D U+0917		116	U+0919 U+094D U+0917
+425	ng_gha-deva	shaped	base				633	cjct pres	ङ्घ	U+0919 U+094D U+0918		116	U+0919 U+094D U+0918
+426	ng_ma-deva	shaped	base				633	cjct pres	ङ्म	U+0919 U+094D U+092E		116	U+0919 U+094D U+092E
+427	c_cha-deva	shaped	base				1069	cjct pres	च्छ	U+091A U+094D U+091B		125	U+091A U+094D U+091B
+428	c_ch_va-deva	shaped	base				1073	cjct pres	च्छ्व	U+091A U+094D U+091B U+094D U+0935		1	U+091A U+094D U+091B U+094D U+0935
+429	ch_ya-deva	shaped	base				1251	cjct pres	छ्य	U+091B U+094D U+092F		123	U+091B U+094D U+092F
+430	ch_va-deva	shaped	base				702	cjct pres	छ्व	U+091B U+094D U+0935		115	U+091B U+094D U+0935
+431	tt_tta-deva	shaped	base				489	cjct pres	ट्ट	U+091F U+094D U+091F		114	U+091F U+094D U+091F
+432	tt_ttha-deva	shaped	base				489	cjct pres	ट्ठ	U+091F U+094D U+0920		114	U+091F U+094D U+0920
+433	tt_ya-deva	shaped	base				1015	cjct pres	ट्य	U+091F U+094D U+092F		121	U+091F U+094D U+092F
+434	tth_ttha-deva	shaped	base				571	cjct pres	ठ्ठ	U+0920 U+094D U+0920		113	U+0920 U+094D U+0920
+435	tth_ya-deva	shaped	base				1129	cjct pres	ठ्य	U+0920 U+094D U+092F		120	U+0920 U+094D U+092F
+436	dd_dda-deva	shaped	base				542	cjct pres	ड्ड	U+0921 U+094D U+0921		115	U+0921 U+094D U+0921
+437	dd_ddha-deva	shaped	base				542	cjct pres	ड्ढ	U+0921 U+094D U+0922		115	U+0921 U+094D U+0922
+438	dd_ya-deva	shaped	base				1087	cjct pres	ड्य	U+0921 U+094D U+092F		122	U+0921 U+094D U+092F
+439	dd_r_ya-deva	shaped					1087	cjct pres	ड्र्य	U+0921 U+094D U+0930 U+094D U+092F		1	U+0921 U+0930 U+094D U+094D U+092F
+440	ddh_ddha-deva	shaped	base				554	cjct pres	ढ्ढ	U+0922 U+094D U+0922		113	U+0922 U+094D U+0922
+441	ddh_ya-deva	shaped	base				1108	cjct pres	ढ्य	U+0922 U+094D U+092F		120	U+0922 U+094D U+092F
+442	t_ta-deva	shaped	base				691	pres	त्त	U+0924 U+094D U+0924		123	U+0924 U+094D U+0924
+443	t_t-deva	shaped					470	pres	त्त्क	U+0924 U+094D U+0924 U+094D U+0915		123	U+0924 U+094D U+0924 U+094D
+444	d_ga-deva	shaped	base				533	cjct pres	द्ग	U+0926 U+094D U+0917		117	U+0926 U+094D U+0917
+445	d_gha-deva	shaped	base				692	cjct pres	द्घ	U+0926 U+094D U+0918		117	U+0926 U+094D U+0918
+446	d_da-deva	shaped	base				484	cjct pres	द्द	U+0926 U+094D U+0926		239	U+0926 U+094D U+0926
+447	d_d_ya-deva	shaped	base				1011	cjct pres	द्द्य	U+0926 U+094D U+0926 U+094D U+092F		1	U+0926 U+094D U+0926 U+094D U+092F
+448	d_dha-deva	shaped	base				799	cjct pres	द्ध	U+0926 U+094D U+0927		117	U+0926 U+094D U+0927
+449	d_dh_ya-deva	shaped	base				1323	cjct pres	द्ध्य	U+0926 U+094D U+0927 U+094D U+092F		1	U+0926 U+094D U+0927 U+094D U+092F
+450	d_ba-deva	shaped	base				580	cjct pres	द्ब	U+0926 U+094D U+092C		117	U+0926 U+094D U+092C
+451	d_bha-deva	shaped	base				789	cjct pres	द्भ	U+0926 U+094D U+092D		117	U+0926 U+094D U+092D
+452	d_ma-deva	shaped	base				733	cjct pres	द्म	U+0926 U+094D U+092E		123	U+0926 U+094D U+092E
+453	d_ya-deva	shaped	base				630	cjct pres	द्य	U+0926 U+094D U+092F		122	U+0926 U+094D U+092F
+454	d_y-deva	gsub-unwitnessed					379	half				0	U+0926 U+094D U+092F U+094D
+455	d_va-deva	shaped	base				575	cjct pres	द्व	U+0926 U+094D U+0935		117	U+0926 U+094D U+0935
+456	d_v_ya-deva	shaped	base				1121	cjct pres	द्व्य	U+0926 U+094D U+0935 U+094D U+092F		1	U+0926 U+094D U+0935 U+094D U+092F
+457	n_na-deva	shaped	base				570	pres	न्न	U+0928 U+094D U+0928		123	U+0928 U+094D U+0928
+458	p_na-deva	shaped	base				569	pres	प्न	U+092A U+094D U+0928		123	U+092A U+094D U+0928
+459	b_dha-deva	shaped	base				929	pres	ब्ध	U+092C U+094D U+0927		124	U+092C U+094D U+0927
+460	v_ya-deva	shaped	base				922	pres	व्य	U+0935 U+094D U+092F		121	U+0935 U+094D U+092F
+461	sh_ca-deva	shaped	base				693	pres	श्च	U+0936 U+094D U+091A		124	U+0936 U+094D U+091A
+462	sh_c-deva	shaped					512	pres	श्च्क	U+0936 U+094D U+091A U+094D U+0915		123	U+0936 U+094D U+091A U+094D
+463	sh_na-deva	shaped	base				707	pres	श्न	U+0936 U+094D U+0928		123	U+0936 U+094D U+0928
+464	sh_la-deva	shaped	base				1090	pres	श्ल	U+0936 U+094D U+0932		124	U+0936 U+094D U+0932
+465	sh_va-deva	shaped	base				688	pres	श्व	U+0936 U+094D U+0935		124	U+0936 U+094D U+0935
+466	sh_v-deva	shaped					512	pres	श्व्क	U+0936 U+094D U+0935 U+094D U+0915		124	U+0936 U+094D U+0935 U+094D
+467	ss_tta-deva	shaped	base				584	cjct pres	ष्ट	U+0937 U+094D U+091F		247	U+0937 U+094D U+091F
+468	ss_tt_ya-deva	shaped	base				1101	cjct pres	ष्ट्य	U+0937 U+094D U+091F U+094D U+092F		1	U+0937 U+094D U+091F U+094D U+092F
+469	ss_ttha-deva	shaped	base				589	cjct pres	ष्ठ	U+0937 U+094D U+0920		247	U+0937 U+094D U+0920
+470	ss_tth_ya-deva	shaped	base				1127	cjct pres	ष्ठ्य	U+0937 U+094D U+0920 U+094D U+092F		1	U+0937 U+094D U+0920 U+094D U+092F
+471	h_nna-deva	shaped	base				623	cjct pres	ह्ण	U+0939 U+094D U+0923		118	U+0939 U+094D U+0923
+472	h_na-deva	shaped	base				622	cjct pres	ह्न	U+0939 U+094D U+0928		118	U+0939 U+094D U+0928
+473	h_ma-deva	shaped	base				801	cjct pres	ह्म	U+0939 U+094D U+092E		118	U+0939 U+094D U+092E
+474	h_ya-deva	shaped	base				787	cjct pres	ह्य	U+0939 U+094D U+092F		118	U+0939 U+094D U+092F
+475	h_la-deva	shaped	base				616	cjct pres	ह्ल	U+0939 U+094D U+0932		118	U+0939 U+094D U+0932
+476	h_va-deva	shaped	base				623	cjct pres	ह्व	U+0939 U+094D U+0935		118	U+0939 U+094D U+0935
+477	h_m_ya-deva	shaped	base				1110	cjct pres	ह्म्य	U+0939 U+094D U+092E U+094D U+092F		1	U+0939 U+094D U+092E U+094D U+092F
+478	la-deva.MAR	shaped	base				699	locl	ल	U+0932	lang=MAR	0	U+0932
+479	l_ra-deva.MAR	shaped	base				699	blws rkrf	ल्र	U+0932 U+094D U+0930	lang=MAR	0	U+0932 U+094D U+0930
+480	l_ra_nukta-deva.MAR	shaped					699	rkrf	ल़्र	U+0932 U+093C U+094D U+0930	lang=MAR	0	U+0932 U+093C U+094D U+0930
+481	sh_la-deva.MAR	shaped	base				1090	pres	श्ल	U+0936 U+094D U+0932	lang=MAR	0	U+0936 U+094D U+0932
+482	sha-deva.MAR	shaped	base				672	locl	श	U+0936	lang=MAR	0	U+0936
+483	sh-deva.MAR	shaped	base				432	half	श्क	U+0936 U+094D U+0915	lang=MAR	0	U+0936 U+094D
+484	sh_nukta-deva.MAR	shaped	base				432	half	श़्क	U+0936 U+093C U+094D U+0915	lang=MAR	0	U+0936 U+093C U+094D
+485	r_ya-deva	shaped	base				943	cjct pres	र‍्य	U+0930 U+200D U+094D U+092F		1	U+0930 U+200D U+094D U+092F
+486	marwaridd_ddha-deva	shaped	base				659	cjct pres	ॸ्ढ	U+0978 U+094D U+0922		239	U+0978 U+094D U+0922
+487	marwaridd_ra-deva	shaped	base				555	locl pres rkrf	ॸ्र	U+0978 U+094D U+0930		1474	U+0978 U+0930 U+094D
+488	marwaridd_ya-deva	shaped	base				814	cjct pres	ॸ्य	U+0978 U+094D U+092F		122	U+0978 U+094D U+092F
+489	marwaridd_dda-deva	shaped	base				779	cjct pres	ॸ्ॸ	U+0978 U+094D U+0978		246	U+0978 U+094D U+0978
+490	da_uMatra-deva	shaped	base				531	blws	दु	U+0926 U+0941		166	U+0926 U+0941
+491	da_uuMatra-deva	shaped	base				531	blws	दू	U+0926 U+0942		166	U+0926 U+0942
+492	da_rVocalicMatra-deva	shaped	base				531	blws	दृ	U+0926 U+0943		166	U+0926 U+0943
+493	ra_uMatra-deva	shaped	base				598	blws	रु	U+0930 U+0941		112	U+0930 U+0941
+494	ra_uuMatra-deva	shaped	base				777	blws	रू	U+0930 U+0942		112	U+0930 U+0942
+495	ra_uMatra_nukta-deva	shaped	base				563	blws	ऱु	U+0931 U+0941		167	U+0931 U+0941
+496	ra_uuMatra_nukta-deva	shaped	base				787	blws	ऱू	U+0931 U+0942		167	U+0931 U+0942
+497	sha_rVocalicMatra-deva	shaped	base				696	blws	शृ	U+0936 U+0943		104	U+0936 U+0943
+498	ha_uMatra-deva	shaped	base				531	blws	हु	U+0939 U+0941		93	U+0939 U+0941
+499	ha_uuMatra-deva	shaped	base				531	blws	हू	U+0939 U+0942		93	U+0939 U+0942
+500	ha_rVocalicMatra-deva	shaped	base				550	blws	हृ	U+0939 U+0943		167	U+0939 U+0943
+501	ha_rrVocalicMatra-deva	shaped	base				550	blws	हॄ	U+0939 U+0944		167	U+0939 U+0944
+502	ha_uMatra_nukta-deva	shaped	base				531	blws	ह़ु	U+0939 U+093C U+0941		63	U+0939 U+093C U+0941
+503	ha_uuMatra_nukta-deva	shaped	base				531	blws	ह़ू	U+0939 U+093C U+0942		63	U+0939 U+093C U+0942
+504	h_ra_uMatra-deva	shaped	base				531	blws	ह्रु	U+0939 U+094D U+0930 U+0941		39	U+0939 U+0930 U+094D U+0941
+505	h_ra_uuMatra-deva	shaped	base				531	blws	ह्रू	U+0939 U+094D U+0930 U+0942		39	U+0939 U+0930 U+094D U+0942
+506	reph-deva	shaped	mark				0	abvs rphf	ई	U+0908		11598	U+0908
+507	eyelashReph-deva	shaped					379	akhn half pres	ऱ्क	U+0931 U+094D U+0915		313	U+0931 U+094D
+508	rakar-deva	shaped	mark				0	blwf	ङ्र	U+0919 U+094D U+0930		8689	U+0930 U+094D
+509	anusvara-deva.alt	shaped	mark				0	abvs	एं	U+090F U+0902		1	U+0902
+510	reph_anusvara-deva	shaped	mark				0	abvs pres	ईं	U+0908 U+0902		1441	U+0902
+511	reph_candraBindu-deva	shaped	mark				0	abvs pres	ईँ	U+0908 U+0901		1441	U+0901
+512	eMatra_anusvara-deva	shaped	mark				0	abvs	ऐं	U+0910 U+0902		2144	U+0902
+513	eMatra_candraBindu-deva	shaped	mark				0	abvs	ऐँ	U+0910 U+0901		2144	U+0901
+514	eMatra_reph-deva	shaped	mark				0	abvs	र्के	U+0930 U+094D U+0915 U+0947		1783	U+0908
+515	eMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कें	U+0930 U+094D U+0915 U+0947 U+0902		337	U+0902
+516	eMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्केँ	U+0930 U+094D U+0915 U+0947 U+0901		337	U+0901
+517	aiMatra_anusvara-deva	shaped	mark				0	abvs	औं	U+0914 U+0902		2143	U+0902
+518	aiMatra_candraBindu-deva	shaped	mark				0	abvs	औँ	U+0914 U+0901		2143	U+0901
+519	aiMatra_reph-deva	shaped	mark				0	abvs	र्कै	U+0930 U+094D U+0915 U+0948		1783	U+0908
+520	aiMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कैं	U+0930 U+094D U+0915 U+0948 U+0902		337	U+0902
+521	aiMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्कैँ	U+0930 U+094D U+0915 U+0948 U+0901		337	U+0901
+522	ayMatra_anusvara-deva	shaped	mark				0	abvs	ॵं	U+0975 U+0902		2144	U+0902
+523	ayMatra_candraBindu-deva	shaped	mark				0	abvs	ॵँ	U+0975 U+0901		2144	U+0901
+524	ayMatra_reph-deva	shaped	mark				0	abvs	र्कॏ	U+0930 U+094D U+0915 U+094F		1783	U+0908
+525	ayMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कꣿं	U+0930 U+094D U+0915 U+A8FF U+0902		337	U+0902
+526	ayMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्कꣿँ	U+0930 U+094D U+0915 U+A8FF U+0901		337	U+0901
+527	eCandraMatra_anusvara-deva	shaped	mark				0	abvs	ऍं	U+090D U+0902		2145	U+0902
+528	eCandraMatra_reph-deva	shaped	mark				0	abvs	र्कॅ	U+0930 U+094D U+0915 U+0945		1783	U+0908
+529	eCandraMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कॅं	U+0930 U+094D U+0915 U+0945 U+0902		337	U+0902
+530	eCandraMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्कॅँ	U+0930 U+094D U+0915 U+0945 U+0901		337	U+0901
+531	eCandraMatra_candraBindu-deva	shaped	mark				0	abvs	ऍँ	U+090D U+0901		2145	U+0901
+532	eShortMatra_anusvara-deva	shaped	mark				0	abvs	ऄं	U+0904 U+0902		2145	U+0902
+533	eShortMatra_candraBindu-deva	shaped	mark				0	abvs	ऄँ	U+0904 U+0901		2145	U+0901
+534	eShortMatra_reph-deva	shaped	mark				0	abvs	र्कॆ	U+0930 U+094D U+0915 U+0946		1783	U+0908
+535	eShortMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कॆं	U+0930 U+094D U+0915 U+0946 U+0902		337	U+0902
+536	eShortMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्कॆँ	U+0930 U+094D U+0915 U+0946 U+0901		337	U+0901
+537	oeMatra_anusvara-deva	shaped	mark				0	abvs	ॳं	U+0973 U+0902		2144	U+0902
+538	oeMatra_candraBindu-deva	shaped	mark				0	abvs	ॳँ	U+0973 U+0901		2144	U+0901
+539	oeMatra_reph-deva	shaped	mark				0	abvs	र्कऺ	U+0930 U+094D U+0915 U+093A		1783	U+0908
+540	oeMatra_reph_anusvara-deva	shaped	mark				0	abvs	र्कऺं	U+0930 U+094D U+0915 U+093A U+0902		337	U+0902
+541	oeMatra_reph_candraBindu-deva	shaped	mark				0	abvs	र्कऺँ	U+0930 U+094D U+0915 U+093A U+0901		337	U+0901
+542	iMatra-deva.01	shaped					259	pres	रि	U+0930 U+093F		212	U+093F
+543	iMatra-deva.02	shaped					259	pres	टि	U+091F U+093F		429	U+093F
+544	iMatra-deva.03	shaped					259	pres	ङि	U+0919 U+093F		1400	U+093F
+545	iMatra-deva.04	shaped					259	pres	कि	U+0915 U+093F		2589	U+093F
+546	iMatra-deva.05	shaped					259	pres	घि	U+0918 U+093F		1513	U+093F
+547	iMatra-deva.06	shaped					259	pres	चि	U+091A U+093F		454	U+093F
+548	iMatra-deva.07	shaped					259	pres	थि	U+0925 U+093F		424	U+093F
+549	iMatra-deva.08	shaped					259	pres	लि	U+0932 U+093F		853	U+093F
+550	iMatra-deva.09	shaped					259	pres	भि	U+092D U+093F		281	U+093F
+551	iMatra-deva.10	shaped					259	pres	जि	U+091C U+093F		1302	U+093F
+552	iMatra-deva.11	shaped					259	pres	खि	U+0916 U+093F		1330	U+093F
+553	iMatra-deva.12	shaped					259	pres	ग्चि	U+0917 U+094D U+091A U+093F		1330	U+093F
+554	iMatra-deva.13	shaped					259	pres	क्टि	U+0915 U+094D U+091F U+093F		1420	U+093F
+555	iMatra-deva.14	shaped					259	pres	क्कि	U+0915 U+094D U+0915 U+093F		1625	U+093F
+556	iMatra-deva.15	shaped					259	pres	क्खि	U+0915 U+094D U+0916 U+093F		855	U+093F
+557	iMatra_anusvara-deva.01	shaped					259	abvs	रिं	U+0930 U+093F U+0902		13	U+093F
+558	iMatra_anusvara-deva.02	shaped					259	abvs	टिं	U+091F U+093F U+0902		27	U+093F
+559	iMatra_anusvara-deva.03	shaped					259	abvs	ङिं	U+0919 U+093F U+0902		84	U+093F
+560	iMatra_anusvara-deva.04	shaped					259	abvs	किं	U+0915 U+093F U+0902		214	U+093F
+561	iMatra_anusvara-deva.05	shaped					259	abvs	घिं	U+0918 U+093F U+0902		87	U+093F
+562	iMatra_anusvara-deva.06	shaped					259	abvs	चिं	U+091A U+093F U+0902		32	U+093F
+563	iMatra_anusvara-deva.07	shaped					259	abvs	थिं	U+0925 U+093F U+0902		26	U+093F
+564	iMatra_anusvara-deva.08	shaped					259	abvs	लिं	U+0932 U+093F U+0902		53	U+093F
+565	iMatra_anusvara-deva.09	shaped					259	abvs	भिं	U+092D U+093F U+0902		17	U+093F
+566	iMatra_anusvara-deva.10	shaped					259	abvs	जिं	U+091C U+093F U+0902		84	U+093F
+567	iMatra_anusvara-deva.11	shaped					259	abvs	खिं	U+0916 U+093F U+0902		217	U+093F
+568	iMatra_anusvara-deva.12	shaped					259	abvs	ग्चिं	U+0917 U+094D U+091A U+093F U+0902		266	U+093F
+569	iMatra_anusvara-deva.13	shaped					259	abvs	क्टिं	U+0915 U+094D U+091F U+093F U+0902		284	U+093F
+570	iMatra_anusvara-deva.14	shaped					259	abvs	क्किं	U+0915 U+094D U+0915 U+093F U+0902		325	U+093F
+571	iMatra_anusvara-deva.15	shaped					259	abvs	क्खिं	U+0915 U+094D U+0916 U+093F U+0902		136	U+093F
+572	iMatra_candraBindu-deva.01	shaped					259	abvs	रिँ	U+0930 U+093F U+0901		13	U+093F
+573	iMatra_candraBindu-deva.02	shaped					259	abvs	टिँ	U+091F U+093F U+0901		27	U+093F
+574	iMatra_candraBindu-deva.03	shaped					259	abvs	ङिँ	U+0919 U+093F U+0901		84	U+093F
+575	iMatra_candraBindu-deva.04	shaped					259	abvs	किँ	U+0915 U+093F U+0901		214	U+093F
+576	iMatra_candraBindu-deva.05	shaped					259	abvs	घिँ	U+0918 U+093F U+0901		87	U+093F
+577	iMatra_candraBindu-deva.06	shaped					259	abvs	चिँ	U+091A U+093F U+0901		32	U+093F
+578	iMatra_candraBindu-deva.07	shaped					259	abvs	थिँ	U+0925 U+093F U+0901		26	U+093F
+579	iMatra_candraBindu-deva.08	shaped					259	abvs	लिँ	U+0932 U+093F U+0901		53	U+093F
+580	iMatra_candraBindu-deva.09	shaped					259	abvs	भिँ	U+092D U+093F U+0901		17	U+093F
+581	iMatra_candraBindu-deva.10	shaped					259	abvs	जिँ	U+091C U+093F U+0901		84	U+093F
+582	iMatra_candraBindu-deva.11	shaped					259	abvs	खिँ	U+0916 U+093F U+0901		217	U+093F
+583	iMatra_candraBindu-deva.12	shaped					259	abvs	ग्चिँ	U+0917 U+094D U+091A U+093F U+0901		266	U+093F
+584	iMatra_candraBindu-deva.13	shaped					259	abvs	क्टिँ	U+0915 U+094D U+091F U+093F U+0901		284	U+093F
+585	iMatra_candraBindu-deva.14	shaped					259	abvs	क्किँ	U+0915 U+094D U+0915 U+093F U+0901		325	U+093F
+586	iMatra_candraBindu-deva.15	shaped					259	abvs	क्खिँ	U+0915 U+094D U+0916 U+093F U+0901		136	U+093F
+587	iMatra_reph-deva.01	shaped					259	abvs	र्रि	U+0930 U+094D U+0930 U+093F		64	U+093F
+588	iMatra_reph-deva.02	shaped					259	abvs	र्टि	U+0930 U+094D U+091F U+093F		20	U+093F
+589	iMatra_reph-deva.03	shaped					259	abvs	र्ङि	U+0930 U+094D U+0919 U+093F		70	U+093F
+590	iMatra_reph-deva.04	shaped					259	abvs	र्कि	U+0930 U+094D U+0915 U+093F		600	U+093F
+591	iMatra_reph-deva.05	shaped					259	abvs	र्घि	U+0930 U+094D U+0918 U+093F		75	U+093F
+592	iMatra_reph-deva.06	shaped					259	abvs	र्चि	U+0930 U+094D U+091A U+093F		20	U+093F
+593	iMatra_reph-deva.07	shaped					259	abvs	र्थि	U+0930 U+094D U+0925 U+093F		20	U+093F
+594	iMatra_reph-deva.08	shaped					259	abvs	र्लि	U+0930 U+094D U+0932 U+093F		45	U+093F
+595	iMatra_reph-deva.09	shaped					259	abvs	र्भि	U+0930 U+094D U+092D U+093F		10	U+093F
+596	iMatra_reph-deva.10	shaped					259	abvs	र्जि	U+0930 U+094D U+091C U+093F		65	U+093F
+597	iMatra_reph-deva.11	shaped					259	abvs	र्खि	U+0930 U+094D U+0916 U+093F		260	U+093F
+598	iMatra_reph-deva.12	shaped					259	abvs	र्ग्चि	U+0930 U+094D U+0917 U+094D U+091A U+093F		0	U+093F
+599	iMatra_reph-deva.13	shaped					259	abvs	र्क्टि	U+0930 U+094D U+0915 U+094D U+091F U+093F		0	U+093F
+600	iMatra_reph-deva.14	shaped					259	abvs	र्क्कि	U+0930 U+094D U+0915 U+094D U+0915 U+093F		0	U+093F
+601	iMatra_reph-deva.15	shaped					259	abvs	र्क्खि	U+0930 U+094D U+0915 U+094D U+0916 U+093F		0	U+093F
+602	iMatra_reph_anusvara-deva.01	shaped					259	abvs	र्रिं	U+0930 U+094D U+0930 U+093F U+0902		3	U+093F
+603	iMatra_reph_anusvara-deva.02	shaped					259	abvs	र्टिं	U+0930 U+094D U+091F U+093F U+0902		4	U+093F
+604	iMatra_reph_anusvara-deva.03	shaped					259	abvs	र्ङिं	U+0930 U+094D U+0919 U+093F U+0902		14	U+093F
+605	iMatra_reph_anusvara-deva.04	shaped					259	abvs	र्किं	U+0930 U+094D U+0915 U+093F U+0902		120	U+093F
+606	iMatra_reph_anusvara-deva.05	shaped					259	abvs	र्घिं	U+0930 U+094D U+0918 U+093F U+0902		15	U+093F
+607	iMatra_reph_anusvara-deva.06	shaped					259	abvs	र्चिं	U+0930 U+094D U+091A U+093F U+0902		4	U+093F
+608	iMatra_reph_anusvara-deva.07	shaped					259	abvs	र्थिं	U+0930 U+094D U+0925 U+093F U+0902		4	U+093F
+609	iMatra_reph_anusvara-deva.08	shaped					259	abvs	र्लिं	U+0930 U+094D U+0932 U+093F U+0902		9	U+093F
+610	iMatra_reph_anusvara-deva.09	shaped					259	abvs	र्भिं	U+0930 U+094D U+092D U+093F U+0902		2	U+093F
+611	iMatra_reph_anusvara-deva.10	shaped					259	abvs	र्जिं	U+0930 U+094D U+091C U+093F U+0902		13	U+093F
+612	iMatra_reph_anusvara-deva.11	shaped					259	abvs	र्खिं	U+0930 U+094D U+0916 U+093F U+0902		52	U+093F
+613	iMatra_reph_anusvara-deva.12	shaped					259	abvs	र्ग्चिं	U+0930 U+094D U+0917 U+094D U+091A U+093F U+0902		0	U+093F
+614	iMatra_reph_anusvara-deva.13	shaped					259	abvs	र्क्टिं	U+0930 U+094D U+0915 U+094D U+091F U+093F U+0902		0	U+093F
+615	iMatra_reph_anusvara-deva.14	shaped					259	abvs	र्क्किं	U+0930 U+094D U+0915 U+094D U+0915 U+093F U+0902		0	U+093F
+616	iMatra_reph_anusvara-deva.15	shaped					259	abvs	र्क्खिं	U+0930 U+094D U+0915 U+094D U+0916 U+093F U+0902		0	U+093F
+617	iMatra_reph_candraBindu-deva.01	shaped					259	abvs	र्रिँ	U+0930 U+094D U+0930 U+093F U+0901		3	U+093F
+618	iMatra_reph_candraBindu-deva.02	shaped					259	abvs	र्टिँ	U+0930 U+094D U+091F U+093F U+0901		4	U+093F
+619	iMatra_reph_candraBindu-deva.03	shaped					259	abvs	र्ङिँ	U+0930 U+094D U+0919 U+093F U+0901		14	U+093F
+620	iMatra_reph_candraBindu-deva.04	shaped					259	abvs	र्किँ	U+0930 U+094D U+0915 U+093F U+0901		120	U+093F
+621	iMatra_reph_candraBindu-deva.05	shaped					259	abvs	र्घिँ	U+0930 U+094D U+0918 U+093F U+0901		15	U+093F
+622	iMatra_reph_candraBindu-deva.06	shaped					259	abvs	र्चिँ	U+0930 U+094D U+091A U+093F U+0901		4	U+093F
+623	iMatra_reph_candraBindu-deva.07	shaped					259	abvs	र्थिँ	U+0930 U+094D U+0925 U+093F U+0901		4	U+093F
+624	iMatra_reph_candraBindu-deva.08	shaped					259	abvs	र्लिँ	U+0930 U+094D U+0932 U+093F U+0901		9	U+093F
+625	iMatra_reph_candraBindu-deva.09	shaped					259	abvs	र्भिँ	U+0930 U+094D U+092D U+093F U+0901		2	U+093F
+626	iMatra_reph_candraBindu-deva.10	shaped					259	abvs	र्जिँ	U+0930 U+094D U+091C U+093F U+0901		13	U+093F
+627	iMatra_reph_candraBindu-deva.11	shaped					259	abvs	र्खिँ	U+0930 U+094D U+0916 U+093F U+0901		52	U+093F
+628	iMatra_reph_candraBindu-deva.12	shaped					259	abvs	र्ग्चिँ	U+0930 U+094D U+0917 U+094D U+091A U+093F U+0901		0	U+093F
+629	iMatra_reph_candraBindu-deva.13	shaped					259	abvs	र्क्टिँ	U+0930 U+094D U+0915 U+094D U+091F U+093F U+0901		0	U+093F
+630	iMatra_reph_candraBindu-deva.14	shaped					259	abvs	र्क्किँ	U+0930 U+094D U+0915 U+094D U+0915 U+093F U+0901		0	U+093F
+631	iMatra_reph_candraBindu-deva.15	shaped					259	abvs	र्क्खिँ	U+0930 U+094D U+0915 U+094D U+0916 U+093F U+0901		0	U+093F
+632	iiMatra-deva.01	shaped	base				259	psts	छी	U+091B U+0940		201	U+0940
+633	iiMatra-deva.02	shaped	base				259	psts	ङी	U+0919 U+0940		657	U+0940
+634	iiMatra-deva.03	shaped	base				259	psts	की	U+0915 U+0940		551	U+0940
+635	iiMatra_anusvara-deva	shaped	base				259	abvs	खीं	U+0916 U+0940 U+0902		80	U+0940 U+0902
+636	iiMatra_anusvara-deva.01	shaped	base				259	psts	छीं	U+091B U+0940 U+0902		2	U+0940 U+0902
+637	iiMatra_anusvara-deva.02	shaped	base				259	psts	ङीं	U+0919 U+0940 U+0902		7	U+0940 U+0902
+638	iiMatra_anusvara-deva.03	shaped	base				259	psts	कीं	U+0915 U+0940 U+0902		6	U+0940 U+0902
+639	iiMatra_candraBindu-deva	shaped	base				259	abvs	खीँ	U+0916 U+0940 U+0901		80	U+0940 U+0901
+640	iiMatra_candraBindu-deva.01	shaped	base				259	psts	छीँ	U+091B U+0940 U+0901		2	U+0940 U+0901
+641	iiMatra_candraBindu-deva.02	shaped	base				259	psts	ङीँ	U+0919 U+0940 U+0901		7	U+0940 U+0901
+642	iiMatra_candraBindu-deva.03	shaped	base				259	psts	कीँ	U+0915 U+0940 U+0901		6	U+0940 U+0901
+643	iiMatra_reph-deva	shaped	base				259	abvs	र्खी	U+0930 U+094D U+0916 U+0940		449	U+0940 U+0908
+644	iiMatra_reph-deva.01	shaped	base				259	psts	र्छी	U+0930 U+094D U+091B U+0940		10	U+0940 U+0908
+645	iiMatra_reph-deva.02	shaped	base				259	psts	र्ङी	U+0930 U+094D U+0919 U+0940		35	U+0940 U+0908
+646	iiMatra_reph-deva.03	shaped	base				259	psts	र्की	U+0930 U+094D U+0915 U+0940		30	U+0940 U+0908
+647	iiMatra_reph_anusvara-deva	shaped	base				259	abvs	र्खीं	U+0930 U+094D U+0916 U+0940 U+0902		80	U+0940 U+0902
+648	iiMatra_reph_anusvara-deva.01	shaped	base				259	psts	र्छीं	U+0930 U+094D U+091B U+0940 U+0902		2	U+0940 U+0902
+649	iiMatra_reph_anusvara-deva.02	shaped	base				259	psts	र्ङीं	U+0930 U+094D U+0919 U+0940 U+0902		7	U+0940 U+0902
+650	iiMatra_reph_anusvara-deva.03	shaped	base				259	psts	र्कीं	U+0930 U+094D U+0915 U+0940 U+0902		6	U+0940 U+0902
+651	iiMatra_reph_candraBindu-deva	shaped	base				259	abvs	र्खीँ	U+0930 U+094D U+0916 U+0940 U+0901		80	U+0940 U+0901
+652	iiMatra_reph_candraBindu-deva.01	shaped	base				259	psts	र्छीँ	U+0930 U+094D U+091B U+0940 U+0901		2	U+0940 U+0901
+653	iiMatra_reph_candraBindu-deva.02	shaped	base				259	psts	र्ङीँ	U+0930 U+094D U+0919 U+0940 U+0901		7	U+0940 U+0901
+654	iiMatra_reph_candraBindu-deva.03	shaped	base				259	psts	र्कीँ	U+0930 U+094D U+0915 U+0940 U+0901		6	U+0940 U+0901
+655	j-deva.alt	shaped					572	pres	ज्ज	U+091C U+094D U+091C		370	U+091C U+094D
+656	z-deva.alt	shaped					572	pres	ज़्ज	U+095B U+094D U+091C		8	U+095B U+094D
+657	n-deva.alt	shaped					267	pres	न्थ	U+0928 U+094D U+0925		502	U+0928 U+094D
+658	m-deva.alt	shaped					350	pres	म्भ	U+092E U+094D U+092D		127	U+092E U+094D
+659	nga-deva.alt	shaped	base				623	blws	ङ्रॄ	U+0919 U+094D U+0930 U+0944		186	U+0919
+660	cha-deva.alt	shaped	base				702	blws	छ्रॄ	U+091B U+094D U+0930 U+0944		186	U+091B
+661	tta-deva.alt	shaped	base				505	blws	ट्रॄ	U+091F U+094D U+0930 U+0944		186	U+091F
+662	ttha-deva.alt	shaped	base				586	blws	ठ्रॄ	U+0920 U+094D U+0930 U+0944		186	U+0920
+663	dda-deva.alt	shaped	base				542	blws	ड्रॄ	U+0921 U+094D U+0930 U+0944		186	U+0921
+664	ddha-deva.alt	shaped	base				564	blws	ढ्रॄ	U+0922 U+094D U+0930 U+0944		186	U+0922
+665	ha-deva.alt	shaped	base				531	blws	हॢ॒	U+0939 U+0962 U+0952		22	U+0939
+666	h_ra-deva.alt	shaped	base				532	blws	ह्रृ॒	U+0939 U+094D U+0930 U+0943 U+0952		44	U+0939 U+0930 U+094D
+667	d_da-deva.alt	shaped	base				484	blws	द्दु॒	U+0926 U+094D U+0926 U+0941 U+0952		0	U+0926 U+094D U+0926
+668	d_bha-deva.alt	shaped	base				793	blws	द्भु॒	U+0926 U+094D U+092D U+0941 U+0952		0	U+0926 U+094D U+092D
+669	lla-deva.alt	shaped	base				761	blws	ळ्रॄ	U+0933 U+094D U+0930 U+0944		186	U+0933
+670	visarga-deva.alt	shaped					262	abvs blws psts	कः᳣	U+0915 U+0903 U+1CE3		336	U+0903
+671	atharvavedicIndependentSvarita-vedic.alt	shaped					396	psts	ऋ᳡	U+090B U+1CE1		321	U+1CE1
+672	nukta-deva.alt	shaped	mark				0	blws	ऴु	U+0934 U+0941		2520	U+093C
+673	uMatra_Narrow-deva	shaped	mark				0	blws	झु	U+091D U+0941		1937	U+0941
+674	nukta_uMatra-deva	shaped	mark				0	blws	त़ु	U+0924 U+093C U+0941		146	U+0941
+675	nukta_uuMatra-deva	shaped	mark				0	blws	त़ू	U+0924 U+093C U+0942		146	U+0942
+676	nukta_rVocalicMatra-deva	shaped	mark				0	blws	ऴृ	U+0934 U+0943		776	U+0943
+677	nukta_rrVocalicMatra-deva	shaped	mark				0	blws	ऴॄ	U+0934 U+0944		775	U+0944
+678	nukta_lVocalicMatra-deva	shaped	mark				0	blws	ऩॢ	U+0929 U+0962		2454	U+0962
+679	nukta_llVocalicMatra-deva	shaped	mark				0	blws	ऩॣ	U+0929 U+0963		2454	U+0963
+680	nukta_ueMatra-deva	shaped	mark				0	blws	ऩॖ	U+0929 U+0956		1406	U+0956
+681	nukta_uueMatra-deva	shaped	mark				0	blws	ऩॗ	U+0929 U+0957		1406	U+0957
+682	nukta_halant-deva	shaped	mark				0	blws	ऴ्	U+0934 U+094D		955	U+094D
+683	rakar_uMatra-deva	shaped	mark				0	blws	ङ्रु	U+0919 U+094D U+0930 U+0941		451	U+0930 U+094D U+0941
+684	rakar_uuMatra-deva	shaped	mark				0	blws	ङ्रू	U+0919 U+094D U+0930 U+0942		451	U+0930 U+094D U+0942
+685	rakar_rVocalicMatra-deva	shaped	mark				0	blws	ङ्रृ	U+0919 U+094D U+0930 U+0943		451	U+0930 U+094D U+0943
+686	rakar_rrVocalicMatra-deva	shaped	mark				0	blws	ङ्रॄ	U+0919 U+094D U+0930 U+0944		374	U+0930 U+094D U+0944
+687	rakar_lVocalicMatra-deva	shaped	mark				0	blws	ङ्रॢ	U+0919 U+094D U+0930 U+0962		374	U+0930 U+094D U+0962
+688	rakar_llVocalicMatra-deva	shaped	mark				0	blws	ङ्रॣ	U+0919 U+094D U+0930 U+0963		374	U+0930 U+094D U+0963
+689	rakar_ueMatra-deva	shaped	mark				0	blws	ङ्रॖ	U+0919 U+094D U+0930 U+0956		451	U+0930 U+094D U+0956
+690	rakar_uueMatra-deva	shaped	mark				0	blws	ङ्रॗ	U+0919 U+094D U+0930 U+0957		451	U+0930 U+094D U+0957
+691	rakar_halant-deva	shaped	mark				0	blws	ङ्र्	U+0919 U+094D U+0930 U+094D		920	U+0930 U+094D U+094D
+692	nukta_rakar-deva	shaped	mark				0	blws	ऴ्र	U+0934 U+094D U+0930		1083	U+0930 U+094D
+693	nukta_rakar_uMatra-deva	shaped	mark				0	blws	ङ़्रु	U+0919 U+093C U+094D U+0930 U+0941		15	U+0930 U+094D U+0941
+694	nukta_rakar_uuMatra-deva	shaped	mark				0	blws	ङ़्रू	U+0919 U+093C U+094D U+0930 U+0942		15	U+0930 U+094D U+0942
+695	nukta_rakar_rVocalicMatra-deva	shaped	mark				0	blws	ङ़्रृ	U+0919 U+093C U+094D U+0930 U+0943		15	U+0930 U+094D U+0943
+696	nukta_rakar_rrVocalicMatra-deva	shaped	mark				0	blws	ङ़्रॄ	U+0919 U+093C U+094D U+0930 U+0944		15	U+0930 U+094D U+0944
+697	nukta_rakar_lVocalicMatra-deva	shaped	mark				0	blws	ङ़्रॢ	U+0919 U+093C U+094D U+0930 U+0962		15	U+0930 U+094D U+0962
+698	nukta_rakar_llVocalicMatra-deva	shaped	mark				0	blws	ङ़्रॣ	U+0919 U+093C U+094D U+0930 U+0963		15	U+0930 U+094D U+0963
+699	nukta_rakar_ueMatra-deva	shaped	mark				0	blws	ङ़्रॖ	U+0919 U+093C U+094D U+0930 U+0956		15	U+0930 U+094D U+0956
+700	nukta_rakar_uueMatra-deva	shaped	mark				0	blws	ङ़्रॗ	U+0919 U+093C U+094D U+0930 U+0957		15	U+0930 U+094D U+0957
+701	nukta_rakar_halant-deva	shaped	mark				0	blws	ड़्र्क	U+095C U+094D U+0930 U+094D U+0915		15	U+0930 U+094D U+094D
+702	uMatra-deva.alt	shaped	mark				0	blws	ऴु	U+0934 U+0941		642	U+0941
+703	uuMatra-deva.alt	shaped	mark				0	blws	ऴू	U+0934 U+0942		642	U+0942
+704	rrVocalicMatra-deva.alt	shaped	mark				0	blws	कॄ॒	U+0915 U+0944 U+0952		1271	U+0944
+705	lVocalicMatra-deva.alt	shaped	mark				0	blws	हॢ	U+0939 U+0962		1089	U+0962
+706	llVocalicMatra-deva.alt	shaped	mark				0	blws	हॣ	U+0939 U+0963		1089	U+0963
+707	nukta_rrVocalicMatra-deva.alt	shaped	mark				0	blws	ह़्रॄ	U+0939 U+093C U+094D U+0930 U+0944		1	U+0944
+708	nukta_lVocalicMatra-deva.alt	shaped	mark				0	blws	ह़ॢ	U+0939 U+093C U+0962		64	U+0962
+709	nukta_llVocalicMatra-deva.alt	shaped	mark				0	blws	ह़ॣ	U+0939 U+093C U+0963		64	U+0963
+710	ueMatra-deva.alt	shaped	mark				0	blws	ऴॖ	U+0934 U+0956		630	U+0956
+711	uueMatra-deva.alt	shaped	mark				0	blws	ऴॗ	U+0934 U+0957		630	U+0957
+712	udatta-deva.alt01	shaped	mark				0	psts	कि॑	U+0915 U+093F U+0951		133	U+0951
+713	doubleSvarita-vedic.alt01	shaped	mark				0	psts	कि᳚	U+0915 U+093F U+1CDA		133	U+1CDA
+714	ringAbove-vedic.alt01	shaped	mark				0	psts	कि᳸	U+0915 U+093F U+1CF8		133	U+1CF8
+715	doubleRingAbove-vedic.alt01	shaped	mark				0	psts	कि᳹	U+0915 U+093F U+1CF9		133	U+1CF9
+716	udatta-deva.alt02	shaped	mark				0	psts	किं॑	U+0915 U+093F U+0902 U+0951		3	U+0951
+717	doubleSvarita-vedic.alt02	shaped	mark				0	psts	किं᳚	U+0915 U+093F U+0902 U+1CDA		3	U+1CDA
+718	ringAbove-vedic.alt02	shaped	mark				0	psts	किं᳸	U+0915 U+093F U+0902 U+1CF8		3	U+1CF8
+719	doubleRingAbove-vedic.alt02	shaped	mark				0	psts	किं᳹	U+0915 U+093F U+0902 U+1CF9		3	U+1CF9
+720	udatta-deva.alt03	shaped	mark				0	psts	किँ॑	U+0915 U+093F U+0901 U+0951		3	U+0951
+721	doubleRingAbove-vedic.alt03	shaped	mark				0	psts	किँ᳹	U+0915 U+093F U+0901 U+1CF9		3	U+1CF9
+722	doubleSvarita-vedic.alt03	shaped	mark				0	psts	किँ᳚	U+0915 U+093F U+0901 U+1CDA		3	U+1CDA
+723	ringAbove-vedic.alt03	shaped	mark				0	psts	किँ᳸	U+0915 U+093F U+0901 U+1CF8		3	U+1CF8
+724	udatta-deva.alt04	shaped	mark				0	psts	र्कि॑	U+0930 U+094D U+0915 U+093F U+0951		7	U+0951
+725	doubleSvarita-vedic.alt04	shaped	mark				0	psts	र्कि᳚	U+0930 U+094D U+0915 U+093F U+1CDA		7	U+1CDA
+726	ringAbove-vedic.alt04	shaped	mark				0	psts	र्कि᳸	U+0930 U+094D U+0915 U+093F U+1CF8		7	U+1CF8
+727	doubleRingAbove-vedic.alt04	shaped	mark				0	psts	र्कि᳹	U+0930 U+094D U+0915 U+093F U+1CF9		7	U+1CF9
+728	udatta-deva.alt05	shaped	mark				0	psts	र्किँ॑	U+0930 U+094D U+0915 U+093F U+0901 U+0951		3	U+0951
+729	doubleRingAbove-vedic.alt05	shaped	mark				0	psts	र्किँ᳹	U+0930 U+094D U+0915 U+093F U+0901 U+1CF9		3	U+1CF9
+730	doubleSvarita-vedic.alt05	shaped	mark				0	psts	र्किँ᳚	U+0930 U+094D U+0915 U+093F U+0901 U+1CDA		3	U+1CDA
+731	ringAbove-vedic.alt05	shaped	mark				0	psts	र्किँ᳸	U+0930 U+094D U+0915 U+093F U+0901 U+1CF8		3	U+1CF8
+732	anudatta-deva.alt01	shaped	mark				0	blws	कु॒	U+0915 U+0941 U+0952		867	U+0952
+733	candraBelow-vedic.alt01	shaped	mark				0	blws	कु᳘	U+0915 U+0941 U+1CD8		867	U+1CD8
+734	dotBelow-vedic.alt01	shaped	mark				0	blws	कु᳝	U+0915 U+0941 U+1CDD		867	U+1CDD
+735	kathakaAnudatta-vedic.alt01	shaped	mark				0	blws	कु᳜	U+0915 U+0941 U+1CDC		867	U+1CDC
+736	threeDotsBelow-vedic.alt01	shaped	mark				0	blws	कु᳟	U+0915 U+0941 U+1CDF		867	U+1CDF
+737	twoDotsBelow-vedic.alt01	shaped	mark				0	blws	कु᳞	U+0915 U+0941 U+1CDE		867	U+1CDE
+738	yajurvedicAggravatedIndependentSvarita-vedic.alt01	shaped	mark				0	blws	कु᳕	U+0915 U+0941 U+1CD5		867	U+1CD5
+739	yajurvedicIndependentSvarita-vedic.alt01	shaped	mark				0	blws	कु᳖	U+0915 U+0941 U+1CD6		867	U+1CD6
+740	yajurvedicKathakaSvarita-vedic.alt01	shaped	mark				0	blws	कु᳗	U+0915 U+0941 U+1CD7		867	U+1CD7
+741	yajurvedicKathakaSvaritaSchroeder-vedic.alt01	shaped	mark				0	blws	कु᳙	U+0915 U+0941 U+1CD9		867	U+1CD9
+742	tiryak-vedic.alt01	shaped	mark				0	blws	कु᳭	U+0915 U+0941 U+1CED		867	U+1CED
+743	one_one-deva	shaped	mark				0	abvs	क꣡꣡	U+0915 U+A8E1 U+A8E1		2	U+A8E1 U+A8E1
+744	one_ra-deva	shaped	mark				0	abvs	क꣡꣯	U+0915 U+A8E1 U+A8EF		2	U+A8E1 U+A8EF
+745	two_karshana-deva	shaped	mark				0	abvs	क꣢᳐	U+0915 U+A8E2 U+1CD0		2	U+A8E2 U+1CD0
+746	two_u-deva	shaped	mark				0	abvs	क꣢꣫	U+0915 U+A8E2 U+A8EB		2	U+A8E2 U+A8EB
+747	two_ra-deva	shaped	mark				0	abvs	क꣢꣯	U+0915 U+A8E2 U+A8EF		2	U+A8E2 U+A8EF
+748	two_avagraha-deva	shaped	mark				0	abvs	क꣢꣱	U+0915 U+A8E2 U+A8F1		2	U+A8E2 U+A8F1
+749	three_ka-deva	shaped	mark				0	abvs	क꣣꣬	U+0915 U+A8E3 U+A8EC		2	U+A8E3 U+A8EC
+750	three_ra-deva	shaped	mark				0	abvs	क꣣꣯	U+0915 U+A8E3 U+A8EF		2	U+A8E3 U+A8EF
+751	four_ra-deva	shaped	mark				0	abvs	क꣤꣯	U+0915 U+A8E4 U+A8EF		2	U+A8E4 U+A8EF
+752	five_ra-deva	shaped	mark				0	abvs	क꣥꣯	U+0915 U+A8E5 U+A8EF		2	U+A8E5 U+A8EF
+753	vi_ra-deva	shaped	mark				0	abvs	क꣰꣯	U+0915 U+A8F0 U+A8EF		2	U+A8F0 U+A8EF
+754	visarga_svarita	shaped					262	psts	कः᳢	U+0915 U+0903 U+1CE2		56	U+0903 U+1CE2
+755	ha_uMatra_UI-deva	shaped	base				531	blws	हु॒	U+0939 U+0941 U+0952		11	U+0939 U+0941
+756	ha_uuMatra_UI-deva	shaped	base				531	blws	हू॒	U+0939 U+0942 U+0952		11	U+0939 U+0942
+757	h_ra_uMatra_UI-deva	shaped	base				531	blws	ह्रु॒	U+0939 U+094D U+0930 U+0941 U+0952		11	U+0939 U+0930 U+094D U+0941
+758	h_ra_uuMatra_UI-deva	shaped	base				531	blws	ह्रू॒	U+0939 U+094D U+0930 U+0942 U+0952		11	U+0939 U+0930 U+094D U+0942
+759	karshana-vedic.UI	orphan	mark				0					0	
+760	shara-vedic.UI	orphan	mark				0					0	
+761	prenkha-vedic.UI	orphan	mark				0					0	
+762	asteriskabovecomb.UI	orphan	mark				0					0	
+763	zerocomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+764	onecomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+765	twocomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+766	threecomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+767	fourcomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+768	fivecomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+769	sixcomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+770	sevencomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+771	eightcomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+772	ninecomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+773	acomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+774	ucomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+775	kacomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+776	nacomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+777	pacomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+778	racomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+779	vicomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+780	avagrahacomb-deva.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+781	candraAbove-vedic.UI	gsub-unwitnessed	mark				0	abvs blws psts				0	
+782	rakar_rrVocalicMatra_UI-deva	shaped	mark				0	blws	ङ्रॄ॒	U+0919 U+094D U+0930 U+0944 U+0952		77	U+0930 U+094D U+0944
+783	rakar_lVocalicMatra_UI-deva	shaped	mark				0	blws	ङ्रॢ॒	U+0919 U+094D U+0930 U+0962 U+0952		77	U+0930 U+094D U+0962
+784	rakar_llVocalicMatra_UI-deva	shaped	mark				0	blws	ङ्रॣ॒	U+0919 U+094D U+0930 U+0963 U+0952		77	U+0930 U+094D U+0963
+785	NullMark	shaped	mark				0	abvs blws psts	किँ	U+0915 U+093F U+0901		7738	U+0901
+786	zerowidthspace	encoded		U+200B	ZERO WIDTH SPACE	Other	0					0	U+200B
+787	zerowidthnonjoiner	encoded	mark	U+200C	ZERO WIDTH NON-JOINER	Non_Joiner	0					0	U+200C
+788	zerowidthjoiner	encoded	mark	U+200D	ZERO WIDTH JOINER	Joiner	0					0	U+200D
+789	dottedCircle	encoded	base	U+25CC	DOTTED CIRCLE	Consonant_Placeholder	510		ऀ	U+0900		3336	U+25CC
+790	rupeeIndian	encoded		U+20B9	INDIAN RUPEE SIGN	Other	551					0	U+20B9
+791	exclam	encoded		U+0021	EXCLAMATION MARK	Other	383					0	U+0021
+792	quotedbl	encoded		U+0022	QUOTATION MARK	Other	502					0	U+0022
+793	numbersign	encoded		U+0023	NUMBER SIGN	Other	653					0	U+0023
+794	percent	encoded		U+0025	PERCENT SIGN	Other	828					0	U+0025
+795	quotesingle	encoded		U+0027	APOSTROPHE	Other	326					0	U+0027
+796	parenleft	encoded		U+0028	LEFT PARENTHESIS	Other	354					0	U+0028
+797	parenright	encoded		U+0029	RIGHT PARENTHESIS	Other	354					0	U+0029
+798	asterisk	encoded		U+002A	ASTERISK	Other	607					0	U+002A
+799	plus	encoded		U+002B	PLUS SIGN	Other	551					0	U+002B
+800	comma	encoded		U+002C	COMMA	Other	268					0	U+002C
+801	hyphen	encoded		U+002D	HYPHEN-MINUS	Consonant_Placeholder	340					0	U+002D
+802	period	encoded		U+002E	FULL STOP	Other	268					0	U+002E
+803	slash	encoded		U+002F	SOLIDUS	Other	429					0	U+002F
+804	zero	encoded		U+0030	DIGIT ZERO	Number	551					0	U+0030
+805	one	encoded		U+0031	DIGIT ONE	Number	551					0	U+0031
+806	two	encoded		U+0032	DIGIT TWO	Number	551					0	U+0032
+807	three	encoded		U+0033	DIGIT THREE	Number	551					0	U+0033
+808	four	encoded		U+0034	DIGIT FOUR	Number	551					0	U+0034
+809	five	encoded		U+0035	DIGIT FIVE	Number	551					0	U+0035
+810	six	encoded		U+0036	DIGIT SIX	Number	551					0	U+0036
+811	seven	encoded		U+0037	DIGIT SEVEN	Number	551					0	U+0037
+812	eight	encoded		U+0038	DIGIT EIGHT	Number	551					0	U+0038
+813	nine	encoded		U+0039	DIGIT NINE	Number	551					0	U+0039
+814	colon	encoded		U+003A	COLON	Other	294					0	U+003A
+815	semicolon	encoded		U+003B	SEMICOLON	Other	294					0	U+003B
+816	less	encoded		U+003C	LESS-THAN SIGN	Other	551					0	U+003C
+817	equal	encoded		U+003D	EQUALS SIGN	Other	551					0	U+003D
+818	greater	encoded		U+003E	GREATER-THAN SIGN	Other	551					0	U+003E
+819	question	encoded		U+003F	QUESTION MARK	Other	518					0	U+003F
+820	bracketleft	encoded		U+005B	LEFT SQUARE BRACKET	Other	356					0	U+005B
+821	backslash	encoded		U+005C	REVERSE SOLIDUS	Other	429					0	U+005C
+822	bracketright	encoded		U+005D	RIGHT SQUARE BRACKET	Other	356					0	U+005D
+823	asciicircum	encoded		U+005E	CIRCUMFLEX ACCENT	Other	551					0	U+005E
+824	underscore	encoded		U+005F	LOW LINE	Other	411					0	U+005F
+825	braceleft	encoded		U+007B	LEFT CURLY BRACKET	Other	391					0	U+007B
+826	bar	encoded		U+007C	VERTICAL LINE	Other	540					0	U+007C
+827	braceright	encoded		U+007D	RIGHT CURLY BRACKET	Other	376					0	U+007D
+828	asciitilde	encoded		U+007E	TILDE	Other	551					0	U+007E
+829	uni2010	encoded		U+2010	HYPHEN	Consonant_Placeholder	340					0	U+2010
+830	uni00AD	encoded		U+00AD	SOFT HYPHEN	Other	340					0	U+00AD
+831	endash	encoded		U+2013	EN DASH	Consonant_Placeholder	500					0	U+2013
+832	emdash	encoded		U+2014	EM DASH	Consonant_Placeholder	1000					0	U+2014
+833	quoteleft	encoded		U+2018	LEFT SINGLE QUOTATION MARK	Other	312					0	U+2018
+834	quoteright	encoded		U+2019	RIGHT SINGLE QUOTATION MARK	Other	312					0	U+2019
+835	quotedblleft	encoded		U+201C	LEFT DOUBLE QUOTATION MARK	Other	500					0	U+201C
+836	quotedblright	encoded		U+201D	RIGHT DOUBLE QUOTATION MARK	Other	500					0	U+201D
+837	uni02BC	encoded		U+02BC	MODIFIER LETTER APOSTROPHE	Other	312		ʼ	U+02BC		1	U+02BC
+838	ellipsis	encoded		U+2026	HORIZONTAL ELLIPSIS	Other	804					0	U+2026
+839	multiply	encoded		U+00D7	MULTIPLICATION SIGN	Consonant_Placeholder	551					0	U+00D7
+840	divide	encoded		U+00F7	DIVISION SIGN	Other	551					0	U+00F7
+841	minus	encoded		U+2212	MINUS SIGN	Other	551					0	U+2212
+842	asteriskabovecomb	encoded	mark	U+20F0	COMBINING ASTERISK ABOVE	Cantillation_Mark	0		⃰	U+20F0		4074	U+20F0
+843	nukta-deva.sat	shaped	mark				0	locl	आ़	U+0906 U+093C	lang=SAT	0	U+093C
+844	eshortvowelsignrephanusvarade	orphan	mark				0					0	

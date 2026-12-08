@@ -1,0 +1,5 @@
+# Python >= 3.11
+fonttools==4.69.1
+uharfbuzz==0.57.0      # bundles HarfBuzz 15.0.0
+unicodedata2==18.0.0   # Unicode 18.0 character data (stdlib lags behind)
+glyphsLib==6.17.2      # reading .glyphspackage sources

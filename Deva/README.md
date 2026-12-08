@@ -13,6 +13,20 @@ should treat as atomic, which as composed, and which not at all.
 
 See [`noto/UPSTREAM.md`](noto/UPSTREAM.md) for exact provenance.
 
+## Contents
+
+| Path | What |
+|------|------|
+| [`noto/`](noto/) | Upstream snapshot: fonts, Glyphs sources (OFL) |
+| [`inventory/`](inventory/) | Generated glyph inventory, with a shaping witness for each glyph, and the font's feature code |
+| `Makefile` | `make` regenerates `inventory/` |
+
+To study how a particular string is shaped:
+
+```bash
+python3 ../tools/shape.py noto/fonts/NotoSansDevanagari-Regular.ttf "र्क्षिं" --trace
+```
+
 The files under `noto/` are an unmodified upstream snapshot and are
 licensed under the SIL OFL 1.1, not MIT. Anything we derive from them
 should live outside `noto/`.
