@@ -1,4 +1,4 @@
-# Glyph inventory: Noto Sans Devanagari
+# Glyph inventory: Noto Sans and Noto Serif Devanagari
 
 Generated from [`../noto/`](../noto/) by `make` in [`Deva/`](../). Do not
 edit these files by hand.
@@ -9,6 +9,9 @@ edit these files by hand.
 | [`NotoSansDevanagari-Regular.tsv`](NotoSansDevanagari-Regular.tsv) | One row per glyph, in glyph-ID order; for spreadsheets and `grep` |
 | [`NotoSansDevanagari-Regular.json`](NotoSansDevanagari-Regular.json) | Same, plus per-code-point Unicode properties, bounding boxes, mark sets, glyf components, and every GSUB source rule |
 | [`NotoSansDevanagari.fea`](NotoSansDevanagari.fea) | The font's OpenType feature code (from the Glyphs source) |
+
+The same four files exist for Noto Serif Devanagari (`NotoSerifDevanagari-Regular.*`,
+[`NotoSerifDevanagari.fea`](NotoSerifDevanagari.fea)).
 
 ## How each glyph is reached
 
@@ -54,7 +57,7 @@ witness is the string that actually works.
 | `witness_count` | How many test strings produce the glyph under default settings: a rough measure of how often it is used |
 | `gsub_derivation_glyph_order` | See above |
 
-## Findings so far (v2.007)
+## Findings so far: Sans (v2.007)
 
 - **845 glyphs**: 281 encoded, 534 reachable only through shaping, 20
   GSUB outputs that no string reaches, 1 used only as a component, 9
@@ -77,3 +80,22 @@ witness is the string that actually works.
 - Several witnesses are long. For example `iMatra_reph_anusvara-deva.15`
   needs `र्क्खिं` (7 code points): one visual unit, decided by the width
   of the whole conjunct.
+
+## Findings so far: Serif (`main`, version string 2.006)
+
+- **997 glyphs**: 282 encoded, 518 reachable only through shaping, 7 GSUB
+  outputs that no string reaches, 3 used only as components, **187
+  orphans**. So about one glyph in five can never appear in text.
+- The orphans are mostly glyphs drawn for a design that the feature code
+  does not use:
+  - half forms of ṅ, ṭ, ṭh, ḍ, ḍh and d;
+  - rakār forms such as `tt_ra`, `ng_ra` and `ch_ra`;
+  - precomposed nukta letters (`gha_nukta`, `cha_nukta`, …);
+  - an older set of Vedic accent position variants (`.alt1`–`.alt3`, `.ii*`);
+  - duplicates under older glyph names, e.g. `rephanusvara`, `kadeva` and
+    the misspelling `ghh_nuka`.
+- `d_y-deva` is dead here as well (lookup 109). The `.alt` forms of the
+  e-matra (`rclt`, lookup 177) are never reached either.
+- Exactly the same 20 language-specific glyphs as Sans. `nine-deva.NEP` is
+  reached only with `ss01` here as well.
+

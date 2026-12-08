@@ -15,7 +15,7 @@ code:
 
 | Directory | Script | Status |
 |-----------|--------|--------|
-| [`Deva/`](Deva/) | Devanagari | Basis font imported; glyph inventory; glyph typology |
+| [`Deva/`](Deva/) | Devanagari | Basis fonts imported (Noto Sans and Serif); glyph inventories; glyph typologies; explorer |
 
 Shared tooling (HarfBuzz shaping and tracing, glyph inventories) is in
 [`tools/`](tools/). Vendored Unicode Character Database files are in

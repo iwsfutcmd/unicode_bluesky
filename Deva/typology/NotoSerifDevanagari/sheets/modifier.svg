@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13000 1920" width="1000" height="147" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="60" x2="1240" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M650.0 332.0Q599.0 332.0 599.0 277.0Q599.0 222.0 650.0 222.0Q701.0 222.0 701.0 277.0Q701.0 332.0 650.0 332.0Z" fill="#000"/>
+<text x="650.0" y="1590" font-size="95" text-anchor="middle" fill="#333">anusvara-deva</text>
+<text x="650.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ṁ</text>
+<rect x="1320" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="1360" x2="2540" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M1940.5 249.0Q1895.5 249.0 1895.5 201.0Q1895.5 154.0 1940.5 154.0Q1984.5 154.0 1984.5 201.0Q1984.5 249.0 1940.5 249.0ZM1952.5 368.0Q1911.5 368.0 1871.0 347.5Q1830.5 327.0 1800.0 288.0Q1769.5 249.0 1755.5 194.0L1793.5 180.0Q1813.5 237.0 1849.0 270.0Q1884.5 303.0 1944.5 303.0Q1994.5 303.0 2028.0 272.0Q2061.5 241.0 2073.5 170.0L2144.5 189.0Q2128.5 280.0 2076.0 324.0Q2023.5 368.0 1952.5 368.0Z" fill="#000"/>
+<text x="1950.0" y="1590" font-size="95" text-anchor="middle" fill="#333">candraBindu-deva</text>
+<text x="1950.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">m̐</text>
+<rect x="2620" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="2660" x2="3840" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M3250.0 332.0Q3199.0 332.0 3199.0 277.0Q3199.0 222.0 3250.0 222.0Q3301.0 222.0 3301.0 277.0Q3301.0 332.0 3250.0 332.0Z" fill="#000"/>
+<text x="3250.0" y="1590" font-size="95" text-anchor="middle" fill="#333">anusvara-deva.alt</text>
+<text x="3250.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ṁ</text>
+<rect x="3920" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="3960" x2="5140" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M4539.5 294.0Q4512.5 294.0 4512.5 268.0Q4512.5 241.0 4539.5 241.0Q4565.5 241.0 4565.5 268.0Q4565.5 294.0 4539.5 294.0ZM4550.5 366.0Q4507.5 366.0 4481.0 340.0Q4454.5 314.0 4454.5 267.0L4486.5 260.0Q4486.5 291.0 4500.5 308.0Q4514.5 325.0 4539.5 325.0Q4563.5 325.0 4577.5 307.5Q4591.5 290.0 4591.5 260.0L4645.5 267.0Q4645.5 314.0 4619.5 340.0Q4593.5 366.0 4550.5 366.0Z" fill="#000"/>
+<text x="4550.0" y="1590" font-size="95" text-anchor="middle" fill="#333">candraBindu-deva.alt</text>
+<text x="4550.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">m̐</text>
+<rect x="5220" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="5260" x2="6440" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M5851.0 1234.0Q5798.0 1234.0 5798.0 1180.0Q5798.0 1127.0 5851.0 1127.0Q5902.0 1127.0 5902.0 1180.0Q5902.0 1234.0 5851.0 1234.0Z" fill="#000"/>
+<text x="5850.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nukta-deva</text>
+<text x="5850.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">̦</text>
+<rect x="6520" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="6560" x2="7740" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M7151.0 1234.0Q7098.0 1234.0 7098.0 1180.0Q7098.0 1127.0 7151.0 1127.0Q7202.0 1127.0 7202.0 1180.0Q7202.0 1234.0 7151.0 1234.0Z" fill="#000"/>
+<text x="7150.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nukta-deva.alt</text>
+<text x="7150.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">̦</text>
+<rect x="7820" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="7860" x2="9040" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M8451.0 1234.0Q8398.0 1234.0 8398.0 1180.0Q8398.0 1127.0 8451.0 1127.0Q8502.0 1127.0 8502.0 1180.0Q8502.0 1234.0 8451.0 1234.0Z" fill="#000"/>
+<text x="8450.0" y="1590" font-size="95" text-anchor="middle" fill="#333">nukta-deva.sat</text>
+<text x="8450.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">̦</text>
+<rect x="9120" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="9160" x2="10340" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M9871.0 1314.0Q9819.0 1249.0 9786.0 1218.0Q9753.0 1187.0 9729.5 1177.0Q9706.0 1167.0 9681.0 1167.0Q9646.0 1167.0 9620.0 1177.0L9596.0 1103.0Q9623.0 1093.0 9656.0 1093.0Q9688.0 1093.0 9713.0 1101.0Q9738.0 1109.0 9764.0 1130.0Q9790.0 1151.0 9823.0 1190.0Q9856.0 1229.0 9904.0 1291.0Z" fill="#000"/>
+<text x="9750.0" y="1590" font-size="95" text-anchor="middle" fill="#333">halant-deva</text>
+<text x="9750.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">·</text>
+<rect x="10420" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="10460" x2="11640" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M10924.0 495.0 10884.0 438.0V427.0H11176.0L11216.0 486.0V495.0ZM11052.0 731.0Q11028.0 731.0 11011.0 717.5Q10994.0 704.0 10994.0 669.0Q10994.0 633.0 11011.0 620.0Q11028.0 607.0 11052.0 607.0Q11075.0 607.0 11092.5 620.0Q11110.0 633.0 11110.0 669.0Q11110.0 704.0 11092.5 717.5Q11075.0 731.0 11052.0 731.0ZM11052.0 996.0Q11028.0 996.0 11011.0 983.0Q10994.0 970.0 10994.0 935.0Q10994.0 899.0 11011.0 886.0Q11028.0 873.0 11052.0 873.0Q11075.0 873.0 11092.5 886.0Q11110.0 899.0 11110.0 935.0Q11110.0 970.0 11092.5 983.0Q11075.0 996.0 11052.0 996.0Z" fill="#000"/>
+<text x="11050.0" y="1590" font-size="95" text-anchor="middle" fill="#333">visarga-deva</text>
+<text x="11050.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ḥ</text>
+<rect x="11720" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="11760" x2="12940" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M12350.0 681.0Q12326.0 681.0 12309.0 667.5Q12292.0 654.0 12292.0 619.0Q12292.0 583.0 12309.0 570.0Q12326.0 557.0 12350.0 557.0Q12373.0 557.0 12390.5 570.0Q12408.0 583.0 12408.0 619.0Q12408.0 654.0 12390.5 667.5Q12373.0 681.0 12350.0 681.0ZM12350.0 996.0Q12326.0 996.0 12309.0 983.0Q12292.0 970.0 12292.0 935.0Q12292.0 899.0 12309.0 886.0Q12326.0 873.0 12350.0 873.0Q12373.0 873.0 12390.5 886.0Q12408.0 899.0 12408.0 935.0Q12408.0 970.0 12390.5 983.0Q12373.0 996.0 12350.0 996.0Z" fill="#000"/>
+<text x="12350.0" y="1590" font-size="95" text-anchor="middle" fill="#333">visarga-deva.alt</text>
+<text x="12350.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">ḥ</text>
+</svg>

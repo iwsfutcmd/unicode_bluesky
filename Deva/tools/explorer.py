@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the glyph typology explorer: one self-contained HTML page.
 
-Reads ../typology/glyphs.json and the Regular font, draws every glyph from
+Reads each font's ../typology/<font>/glyphs.json and its Regular font, draws every glyph from
 its outlines (so unencoded variants can be shown individually), assembles
 the cross-product "system" grids, and writes ../explorer/index.html from
 explorer_template.html.
@@ -22,8 +22,12 @@ from fontTools.ttLib import TTFont
 
 HERE = Path(__file__).resolve().parent
 DEVA = HERE.parent
-FONT = DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf"
-TYPOLOGY = DEVA / "typology/glyphs.json"
+FONTS = [  # (id, label, font file, typology dir)
+    ("sans", "Sans", DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf",
+     DEVA / "typology/NotoSansDevanagari"),
+    ("serif", "Serif", DEVA / "noto/fonts/NotoSerifDevanagari-Regular.ttf",
+     DEVA / "typology/NotoSerifDevanagari"),
+]
 TEMPLATE = HERE / "explorer_template.html"
 OUT = DEVA / "explorer/index.html"
 
@@ -120,25 +124,29 @@ def systems(names: set[str], glyphs: list[dict]) -> dict:
             "vedic": vedic}
 
 
-def main() -> None:
-    tt = TTFont(FONT)
-    glyphs = json.loads(TYPOLOGY.read_text())
+def font_data(fid: str, label: str, font_path: Path, typ_dir: Path) -> dict:
+    tt = TTFont(font_path)
+    glyphs = json.loads((typ_dir / "glyphs.json").read_text())
     shapes = outlines(tt)
     names = {x["name"] for x in glyphs}
     rows = []
     for x in glyphs:
-        s = shapes[x["name"]]
+        sh = shapes[x["name"]]
         rows.append({
             "i": x["gid"], "n": x["name"], "t": x["type"], "s": x["subtype"], "f": x["form"],
             "v": x["value"], "c": x["composition"], "va": x["variant"], "vo": x["variant_of"],
-            "k": x["kind"], "w": x["witness"], "a": x["advance"], "b": s["b"], "d": s["d"],
+            "k": x["kind"], "w": x["witness"], "a": x["advance"], "b": sh["b"], "d": sh["d"],
         })
-    font = tt["name"].getDebugName(1) + " " + tt["name"].getDebugName(5).replace("Version ", "")
+    name = tt["name"].getDebugName(1)
+    version = tt["name"].getDebugName(5).replace("Version ", "").split(";")[0]
+    return {"id": fid, "label": label, "font": f"{name} {version}", "glyphs": rows,
+            "systems": systems(names, glyphs)}
+
+
+def main() -> None:
     data = {
-        "font": font,
         "types": [{"id": t, "title": ti, "desc": de} for t, ti, de in TYPES],
-        "glyphs": rows,
-        "systems": systems(names, glyphs),
+        "fonts": [font_data(*f) for f in FONTS],
     }
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*__DATA__*/null", blob)

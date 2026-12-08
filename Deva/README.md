@@ -5,7 +5,11 @@ Clean-slate encoding research for Devanagari (ISO 15924 `Deva`).
 ## Basis
 
 Our working basis is **Noto Sans Devanagari** as of upstream `main`
-(currently font version 2.007), in [`noto/`](noto/).
+(currently font version 2.007), in [`noto/`](noto/). We use
+**Noto Serif Devanagari**, also from `main`, as a second design to compare
+against. Glyphs that only one design has, or that one design draws but
+never uses, show which units are properties of the writing system and
+which are choices made by a font.
 Its glyph repertoire and shaping logic (GSUB/GPOS) give us a concrete
 inventory of the visual units a renderer actually has to produce today —
 a useful starting point for asking which of those units a novel encoding
@@ -17,12 +21,12 @@ See [`noto/UPSTREAM.md`](noto/UPSTREAM.md) for exact provenance.
 
 | Path | What |
 |------|------|
-| [`noto/`](noto/) | Upstream snapshot: fonts, Glyphs sources (OFL) |
-| [`inventory/`](inventory/) | Generated glyph inventory, with a shaping witness for each glyph, and the font's feature code |
-| [`typology/`](typology/) | Glyphs sorted by what they depict (ignoring Unicode), with specimen sheets; [`NOTES.md`](typology/NOTES.md) has observations |
-| [`explorer/`](explorer/) | Interactive explorer of the typology: open `explorer/index.html` in a browser (self-contained, works offline apart from web fonts) |
+| [`noto/`](noto/) | Upstream snapshot: Sans and Serif fonts, and their Glyphs sources (OFL) |
+| [`inventory/`](inventory/) | Generated glyph inventory of each font, with a shaping witness for each glyph, and each font's feature code |
+| [`typology/`](typology/) | Glyphs of each font sorted by what they depict (ignoring Unicode), with specimen sheets; [`NOTES.md`](typology/NOTES.md) has observations |
+| [`explorer/`](explorer/) | Interactive explorer of both typologies, switchable between Sans and Serif: open `explorer/index.html` in a browser (self-contained, works offline apart from web fonts) |
 | [`tools/`](tools/) | Devanagari-specific tools (`typology.py`, `explorer.py`) |
-| `Makefile` | `make` regenerates `inventory/` |
+| `Makefile` | `make` regenerates `inventory/`, `typology/` and `explorer/` for both fonts |
 
 To study how a particular string is shaped:
 

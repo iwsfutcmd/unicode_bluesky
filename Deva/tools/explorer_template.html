@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devanagari glyph typology</title>
-<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
+<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari and Noto Serif Devanagari, switchable between the two, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Display:wght@600;700&display=swap">
 <style>
@@ -31,6 +31,14 @@ nav{display:flex;flex-wrap:wrap;gap:4px;margin-top:18px}
 nav a{padding:10px 16px;min-height:44px;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent;font-weight:600}
 nav a[aria-current=page]{border-color:var(--red);color:var(--red)}
 nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,.tile:focus-visible{outline:3px solid var(--ind);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:6px;overflow:hidden;margin-left:auto}
+.seg button{font:600 15px "Noto Sans",sans-serif;padding:10px 18px;min-height:44px;border:0;background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.navrow{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-top:18px}
+.navrow nav{margin-top:0}
+.cmp{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:3px 10px;align-items:center;font-size:14px}
+.cmp .bar{height:11px}
+.cmp .sp{grid-column:1/-1;height:6px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0 8px}
 .fig-n{font:700 clamp(28px,3.6vw,40px)/1 "Noto Sans Display",sans-serif;font-variant-numeric:tabular-nums}
 .fig-l{color:var(--mute);font-size:14px}
@@ -91,9 +99,10 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <h1>Noto Sans Devanagari draws <span id="h-g">845</span> glyphs for <span id="h-d">623</span> distinct written units</h1>
+  <h1><span id="h-f">Noto Sans Devanagari</span> draws <span id="h-g">845</span> glyphs for <span id="h-d">623</span> distinct written units</h1>
   <p class="lede">Every glyph in the font, sorted by what it depicts, not by how Unicode encodes it. <span id="fontname"></span>.</p>
-  <nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a></nav>
+  <div class="navrow"><nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a></nav>
+  <div class="seg" role="group" aria-label="Font" id="seg"></div></div>
 </div></header>
 
 <main>
@@ -103,8 +112,9 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
   <div class="mosaic" id="mosaic"></div>
   <div class="two" style="margin-top:40px">
     <section><h2>Variants are mostly marks, not consonants</h2><p class="lede">Distinct units and variants per type.</p><div class="bars" id="bars-type"></div></section>
-    <section><h2>Most variants are i-sign lengths</h2><p class="lede">Why a variant exists.</p><div class="bars" id="bars-var"></div></section>
+    <section><h2 id="h-var">Most variants are i-sign lengths</h2><p class="lede">Why a variant exists.</p><div class="bars" id="bars-var"></div></section>
   </div>
+  <section style="margin-top:12px"><h2>Serif draws more than it uses</h2><p class="lede">Glyphs per type in each font: those some input produces (solid) and those nothing produces (red).</p><div class="cmp" id="cmp"></div></section>
 </div></div>
 
 <div id="v-systems" class="band" hidden><div class="wrap">
@@ -158,19 +168,21 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 <script>
 {
 const D = /*__DATA__*/null;
-const G = D.glyphs, byName = new Map(G.map(g => [g.n, g])), TYPES = D.types;
+const TYPES = D.types, FONTS = D.fonts;
+let FI = 0, F, G, byName, S;
+try { FI = Math.max(0, FONTS.findIndex(f => f.id === localStorage.getItem("deva-font"))); } catch (e) {}
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
 
-// Glyph outlines: defined once, used everywhere.
-$("defs").innerHTML = G.map(g => `<path id="p${g.i}" d="${g.d}"/>`).join("");
+// Glyph outlines: defined once per font, used everywhere.
+$("defs").innerHTML = FONTS.map((f, fi) => f.glyphs.map(g => `<path id="p${fi}_${g.i}" d="${g.d}"/>`).join("")).join("");
 const TOP = -1150, H = 1500;  // font units, y down: room for marks above and below
 function vb(g, minW = 1000) {
   if (!g.b) return `0 ${TOP} ${Math.max(g.a, minW)} ${H}`;
   const w = Math.max(g.b[2] - g.b[0] + 160, minW), cx = (g.b[0] + g.b[2]) / 2;
   return `${cx - w / 2} ${TOP} ${w} ${H}`;
 }
-const pic = (g, minW) => `<svg viewBox="${vb(g, minW)}" aria-hidden="true"><use href="#p${g.i}" fill="currentColor"/></svg>`;
+const pic = (g, minW) => `<svg viewBox="${vb(g, minW)}" aria-hidden="true"><use href="#p${FI}_${g.i}" fill="currentColor"/></svg>`;
 const cls = g => (g.k === "unreachable" ? "unr" : g.va ? "var" : "");
 const label = g => `${g.n}${g.v ? " — " + g.v : g.c ? " — " + g.c : ""}`;
 const tile = (name, minW) => {
@@ -178,9 +190,13 @@ const tile = (name, minW) => {
   return g ? `<button class="tile ${cls(g)}" data-g="${esc(g.n)}" title="${esc(label(g))}" aria-label="${esc(label(g))}">${pic(g, minW)}</button>` : "";
 };
 
+function render() {
+F = FONTS[FI]; G = F.glyphs; byName = new Map(G.map(g => [g.n, g])); S = F.systems;
+$("seg").innerHTML = FONTS.map((f, i) => `<button data-font="${i}" aria-pressed="${i === FI}">${esc(f.label)}</button>`).join("");
+$("h-f").textContent = F.font.replace(/ [\d.]+$/, "");
 // ---------- Overview ----------
 const n = G.length, nv = G.filter(g => g.va).length;
-$("h-g").textContent = n; $("h-d").textContent = n - nv; $("fontname").textContent = D.font;
+$("h-g").textContent = n; $("h-d").textContent = n - nv; $("fontname").textContent = F.font;
 const enc = G.filter(g => g.k === "encoded").length, unr = G.filter(g => g.k === "unreachable").length;
 $("figs").innerHTML = [[n, "glyphs in the font"], [n - nv, "distinct units"], [nv, "variants of another glyph"],
   [enc, "have their own code point"], [n - enc - unr, "only appear through shaping", "red"], [unr, "can't be produced at all"]]
@@ -198,12 +214,23 @@ $("bars-type").innerHTML = TYPES.map(t => {
 const reasons = {};
 G.filter(g => g.va).forEach(g => { const r = g.va.split(/ #|:/)[0]; reasons[r] = (reasons[r] || 0) + 1; });
 const rs = Object.entries(reasons).sort((a, b) => b[1] - a[1]), maxR = rs[0][1];
+$("h-var").textContent = rs[0][0] === "length" ? "Most variants are i-sign lengths" : `Most variants are ${rs[0][0]} variants`;
 $("bars-var").innerHTML = rs.map(([r, c]) => `<span>${esc(r)}</span><div class="bar"><span style="width:${100 * c / maxR}%;background:var(--ind)"></span></div><span class="num">${c}</span>`).join("");
 
+const maxC = Math.max(...FONTS.flatMap(f => TYPES.map(t => f.glyphs.filter(g => g.t === t.id).length)));
+$("cmp").innerHTML = TYPES.map(t => FONTS.map((f, i) => {
+  const gs = f.glyphs.filter(g => g.t === t.id), u = gs.filter(g => g.k === "unreachable").length, r = gs.length - u;
+  return `<span>${i ? "" : esc(t.title)}</span><div class="bar" title="${esc(f.label)}: ${r} produced, ${u} unreachable"><span style="width:${100 * r / maxC}%;background:${i ? "var(--ind)" : "var(--ink)"}"></span><span style="width:${100 * u / maxC}%;background:var(--red)"></span></div><span class="num">${esc(f.label)} ${gs.length}</span>`;
+}).join("")).join('<span class="sp"></span>');
+drawSystems(); drawGrid();
+if (!byName.has(selected)) selected = "k_ss_ra-deva";
+showDetail(selected);
+}
+
 // ---------- Systems ----------
-const S = D.systems;
 const cell = (name, minW) => name ? `<td>${tile(name, minW)}</td>` : `<td class="empty"></td>`;
 const filled = (rows, i) => rows.filter(r => r.cells[i]).length;
+function drawSystems() {
 {
   const heads = [["full", ""], ["half", ""], ["+ rakār", "full"], ["+ rakār", "half"], ["nukta", "full"], ["nukta", "half"], ["nukta + rakār", "full"], ["nukta + rakār", "half"]];
   $("t-cons").innerHTML = `<thead><tr><th></th>${heads.map((h, i) => `<th>${h[0]}<small>${h[1]} · ${filled(S.consonants, i)}</small></th>`).join("")}</tr></thead><tbody>` +
@@ -227,19 +254,23 @@ function drawAbove() {
       return cell(name || ls[0] || ls[1], 1300);
     }).join("")}</tr>`).join("") + "</tbody>";
 }
-$("len").addEventListener("input", drawAbove); drawAbove();
+$("len").oninput = drawAbove; drawAbove();
 $("ladder").innerHTML = S.above.find(r => r.label === "i").cells[0].map((name, i) => {
   const g = byName.get(name); if (!g) return "";
-  return `<figure><svg viewBox="-80 -1150 1900 1500" aria-hidden="true"><line x1="-80" x2="1820" y1="0" y2="0" stroke="var(--rule)" stroke-width="12"/><use href="#p${g.i}" fill="currentColor"/></svg><figcaption>${i ? "#" + i : "default"}</figcaption></figure>`;
+  return `<figure><svg viewBox="-80 -1150 1900 1500" aria-hidden="true"><line x1="-80" x2="1820" y1="0" y2="0" stroke="var(--rule)" stroke-width="12"/><use href="#p${FI}_${g.i}" fill="currentColor"/></svg><figcaption>${i ? "#" + i : "default"}</figcaption></figure>`;
 }).join("");
 $("t-below").innerHTML = `<thead><tr><th>sign</th>${["alone", "+ nukta", "+ rakār", "+ nukta + rakār"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
   S.below.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c, 1100)).join("")}</tr>`).join("") + "</tbody>";
+drawVedic();
+}
+function drawVedic() {
 $("t-vedic").innerHTML = `<thead><tr><th>accent</th>${["default", "over i", "over i + anusvāra", "over i + candrabindu", "over i + reph", "over i + reph + candrabindu"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
   S.vedic.map(r => `<tr><th scope="row">${esc(r.label)}</th>${r.cells.map(c => cell(c, 900)).join("")}</tr>`).join("") + "</tbody>";
+}
 
 // ---------- Browse ----------
 $("f-type").innerHTML = `<option value="">all types</option>` + TYPES.map(t => `<option value="${t.id}">${esc(t.title)}</option>`).join("");
-let selected = null;
+let selected = "k_ss_ra-deva";
 function filtered() {
   const t = $("f-type").value, v = $("f-var").value, k = $("f-kind").value, q = $("f-q").value.trim().toLowerCase();
   return G.filter(g => (!t || g.t === t) && (v === "all" || (v === "d") === !g.va) && (!k || g.k === k) &&
@@ -261,7 +292,7 @@ function showDetail(name) {
       <line x1="${x0}" x2="${w + 150}" y1="0" y2="0" stroke="var(--rule)" stroke-width="8"/>
       <line x1="0" x2="0" y1="${TOP}" y2="${TOP + H}" stroke="var(--rule)" stroke-width="6"/>
       <line x1="${g.a}" x2="${g.a}" y1="${TOP}" y2="${TOP + H}" stroke="var(--red)" stroke-width="6" stroke-dasharray="20 20"/>
-      <use href="#p${g.i}" fill="currentColor"/></svg>
+      <use href="#p${FI}_${g.i}" fill="currentColor"/></svg>
     <dl><dt>Glyph</dt><dd><code>${esc(g.n)}</code></dd>
     <dt>Type</dt><dd>${esc(t.title)}</dd><dt>Subtype</dt><dd>${esc(g.s)}</dd>
     ${g.v ? `<dt>Value</dt><dd>${esc(g.v)}</dd>` : ""}<dt>Parts</dt><dd>${esc(g.c)}</dd>
@@ -269,8 +300,17 @@ function showDetail(name) {
     <dt>Reached</dt><dd>${esc({encoded: "has its own code point", shaped: "only through shaping", unreachable: "no input produces it"}[g.k])}</dd>
     ${g.w && g.t !== "technical" ? `<dt>Example</dt><dd class="deva">${esc(g.w)}</dd>` : ""}
     <dt>Advance</dt><dd>${g.a} units <span style="color:var(--red)">(dashed line)</span></dd></dl>
+    ${otherFont(g)}
     ${fam.length ? `<p class="count">Same glyph family (${fam.length})</p><div class="tiles">${fam.map(x => tile(x.n)).join("")}</div>` : ""}`;
   document.querySelectorAll(".card").forEach(c => c.setAttribute("aria-pressed", c.dataset.g === name));
+}
+function otherFont(g) {
+  return FONTS.map((f, fi) => {
+    if (fi === FI) return "";
+    const o = f.glyphs.find(x => x.n === g.n);
+    if (!o) return `<p class="count">Not in ${esc(f.label)}.</p>`;
+    return `<p class="count">In ${esc(f.label)}${o.k === "unreachable" ? " (no input produces it there)" : ""}</p><button class="tile" data-font-switch="${fi}" data-g="${esc(o.n)}" style="width:88px;height:96px;color:${o.k === "unreachable" ? "var(--red)" : "var(--ink)"}" title="Switch to ${esc(f.label)}"><svg viewBox="${vb(o)}" aria-hidden="true"><use href="#p${fi}_${o.i}" fill="currentColor"/></svg></button>`;
+  }).join("");
 }
 ["f-type", "f-var", "f-kind"].forEach(id => $(id).addEventListener("change", drawGrid));
 $("f-q").addEventListener("input", drawGrid);
@@ -283,7 +323,10 @@ function route() {
   document.querySelectorAll("nav a").forEach(a => { if (a.getAttribute("href") !== "#" + v) a.removeAttribute("aria-current"); else a.setAttribute("aria-current", "page"); });
 }
 document.addEventListener("click", e => {
+  const fb = e.target.closest("[data-font]");
+  if (fb) { FI = +fb.dataset.font; try { localStorage.setItem("deva-font", FONTS[FI].id); } catch (err) {} render(); return; }
   const b = e.target.closest("[data-g]"); if (!b) return;
+  if (b.dataset.fontSwitch) { FI = +b.dataset.fontSwitch; selected = b.dataset.g; try { localStorage.setItem("deva-font", FONTS[FI].id); } catch (err) {} render(); return; }
   const name = b.dataset.g;
   if (location.hash !== "#browse") {
     $("f-type").value = ""; $("f-var").value = "all"; $("f-kind").value = ""; $("f-q").value = "";
@@ -293,7 +336,7 @@ document.addEventListener("click", e => {
   if (!b.classList.contains("card")) document.querySelector(`.card[data-g="${CSS.escape(name)}"]`)?.scrollIntoView({block: "center"});
 });
 window.addEventListener("hashchange", route);
-drawGrid(); showDetail("k_ss_ra-deva"); route();
+render(); route();
 }
 </script>
 </body>

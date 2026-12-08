@@ -1,7 +1,10 @@
 # Notes on the typology
 
-Hand-written observations on [`README.md`](README.md) (which is generated).
-Figures are for Noto Sans Devanagari 2.007.
+Hand-written observations on the generated typologies,
+[`NotoSansDevanagari/`](NotoSansDevanagari/README.md) and
+[`NotoSerifDevanagari/`](NotoSerifDevanagari/README.md).
+Figures are for Noto Sans Devanagari 2.007 unless a section says otherwise.
+The last section compares it with Noto Serif Devanagari.
 
 ## Size of the inventory
 
@@ -72,3 +75,41 @@ dimension in the glyph inventory, whatever the encoding does with them.
 - 30 `UI` variants (compact forms for tight line spacing) and 4 regional
   styles (Nepali, Marathi, Sanskrit, Santali; 22 glyphs in all) are style,
   not content. Any encoding would leave these to fonts and language tagging.
+
+## Sans vs. Serif
+
+Noto Serif Devanagari (`main`, version string 2.006) has 997 glyphs, 301 of
+them variants, which leaves 696 distinct units. 187 of its glyphs are
+orphans: nothing in the font produces them.
+
+- **The two fonts agree on almost every reachable unit.** 775 glyph names are
+  reachable in both. Among conjuncts that are not variants, only Sans has
+  `b_dha`, and only Serif has `l_ta`, `l_ya`, `ny_ca` and `s_ma`. Which
+  consonant pairs get a ligature is decided by the designer, and the
+  designers mostly agree.
+- **Half forms are where the fonts differ.** Serif draws 73 half forms but
+  uses only 59. The other 14 are drawn and never produced:
+  - ṅ, ṭ, ṭh, ḍ, ḍh and d;
+  - their nukta forms;
+  - ḍ̦, ḍ̦h, ṛh;
+  - `ghh_nuka`.
+  
+  In both fonts, ङ्क, ट्ट and द्ध therefore come out as a full letter plus a
+  visible virama, or as a ligature. Serif's designer drew the half forms
+  anyway, which shows that "half form or visible virama" is a decision
+  made by the font, not by the text.
+- **Serif keeps an older layer.** It still has:
+  - a second set of Vedic accent position variants;
+  - precomposed nukta letters (`gha_nukta`, `jha_nukta`, …), although the
+    shaper composes those from letter + nukta;
+  - duplicates under older names (`kadeva`, `rephanusvara`).
+  
+  None of these is reachable. They are the remains of earlier encodings and
+  earlier shaping models.
+- **Variants:**
+  - Both fonts have exactly 108 length variants: sixteen i-sign lengths
+    times the same reph and bindu combinations. The i-sign system is
+    identical in the two designs.
+  - Serif has 103 position variants against 31 in Sans. 61 of Serif's are
+    unreachable, so it has 42 working position variants.
+  - Sans has 30 `.UI` variants that Serif lacks.

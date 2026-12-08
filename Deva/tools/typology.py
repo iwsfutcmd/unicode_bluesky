@@ -13,14 +13,14 @@ the shaping witness from ../inventory: the consonants a name claims must be
 the consonants of the string that actually produces the glyph. Where the
 two disagree, the name is wrong and an override below takes precedence.
 
-Outputs (in ../typology/):
+Outputs (in ../typology/<font>/):
     glyphs.tsv     one row per glyph: type, subtype, composition, value, …
     glyphs.json    the same, plus parsed components
     README.md      the inventory organised by type, with specimen sheets
     sheets/*.svg   one specimen sheet per type
 
 Usage (from Deva/):
-    python3 tools/typology.py
+    python3 tools/typology.py --font FONT --inventory INVENTORY.json --out typology/NAME
 """
 
 from __future__ import annotations
@@ -44,9 +44,9 @@ DEVA = HERE.parent
 sys.path.insert(0, str(DEVA.parent / "tools"))
 import ucd  # noqa: E402
 
-FONT = DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf"
+FONT = DEVA / "noto/fonts/NotoSansDevanagari-Regular.ttf"  # defaults; see main()
 INVENTORY = DEVA / "inventory/NotoSansDevanagari-Regular.json"
-OUT = DEVA / "typology"
+OUT = DEVA / "typology/NotoSansDevanagari"
 
 # ---------------------------------------------------------------------------
 # Lexicon: glyph-name tokens → graphemic units, with ISO 15919 values.
@@ -200,12 +200,41 @@ class Glyph:
 SUFFIX = re.compile(r"^(?P<base>.*?)(?:-(?P<script>deva|vedic|cinf))?(?:\.(?P<var>\w+))?$")
 VARIANT_REASON = [
     (re.compile(r"^\d\d$"), "length: matches the width of the following consonant(s)"),
-    (re.compile(r"^alt0\d$"), "position: shifted to clear marks it stacks with"),
+    (re.compile(r"^alt0?\d$"), "position: shifted to clear marks it stacks with"),
+    (re.compile(r"^ii(candra|reph|rephc)?$"), "position: shifted to clear marks it stacks with"),
+    (re.compile(r"^short$"), "shape: contextual alternate"),
     (re.compile(r"^alt$"), "shape: contextual alternate"),
     (re.compile(r"^(NEP|MAR|SAN|sat)$"), "regional style"),
     (re.compile(r"^UI$"), "UI: compact form for tight line spacing"),
 ]
 REGION = {"NEP": "Nepali", "MAR": "Marathi", "SAN": "Sanskrit", "sat": "Santali"}
+
+
+LEGACY_TOKENS = {"rephanusvara": "reph_anusvara", "rephCandrabindu": "reph_candraBindu",
+                 "rephcandrabindu": "reph_candraBindu", "candrabindu": "candraBindu",
+                 "nuka": "nukta"}
+
+
+def normalize_name(name: str) -> tuple[str, str]:
+    """Bring irregular glyph names (common in Noto Serif) to the regular scheme.
+
+    Returns (normalized name, note). The note records what was irregular.
+    """
+    notes = []
+    n = name
+    if "-" not in n and re.search(r"[a-z]deva(\.\w+)?$", n) and "_" in n:
+        n = re.sub(r"deva(?=$|\.)", "-deva", n)  # one_radeva → one_ra-deva
+        notes.append("legacy duplicate name")
+    if n == "two_karshana":
+        n = "two_karshana-deva"
+    m = SUFFIX.match(n)
+    base = m.group("base")
+    toks = [LEGACY_TOKENS.get(t, t) for t in base.split("_")]
+    nb = "_".join(toks)
+    if nb != base:
+        n = n.replace(base, nb, 1)
+        notes.append("irregular spelling")
+    return n, "; ".join(notes)
 
 
 def parse_name(name: str):
@@ -227,10 +256,15 @@ def parse_name(name: str):
     for v in [var] + extra:
         if not v:
             continue
+        if re.fullmatch(r"\d\d", v) and not base.startswith(("iMatra", "iiMatra")):
+            labels.append(f"numbered alternate #{int(v)}")
+            continue
         for rx, why in VARIANT_REASON:
             if rx.match(v):
+                num = re.search(r"\d+$", v)
+                tag = f" #{int(num.group())}" if num else f" ({v})" if v.startswith("ii") else ""
                 labels.append(why + (f" ({REGION[v]})" if v in REGION else "")
-                              + (f" #{int(v[-2:])}" if why.startswith(("length", "position")) else ""))
+                              + (tag if why.startswith(("length", "position")) else ""))
                 break
         else:
             labels.append("narrow: fits under a narrow consonant" if v == "Narrow" else v)
@@ -283,8 +317,10 @@ def cons_value(part: str) -> tuple[str, str]:
 
 
 def classify(g: Glyph, inv: dict) -> None:
-    name = g.name
+    name, note = normalize_name(g.name)
     tokens, variant, variant_of = parse_name(name)
+    if "legacy duplicate" in note:
+        variant, variant_of = "; ".join(filter(None, ["unused duplicate (legacy name)", variant])), name
     g.variant, g.variant_of = variant, variant_of
     parts = OVERRIDES.get(name) or classify_tokens(tokens)
     g.parts = parts
@@ -575,9 +611,20 @@ def sheet_svg(glyphs: list[Glyph], gset, upem: int, cols: int = 10) -> str:
 # ---------------------------------------------------------------------------
 
 
-def main() -> None:
-    tt = TTFont(FONT)
-    inv = {g["name"]: g for g in json.loads(INVENTORY.read_text())["glyphs"]}
+def main(argv=None) -> None:
+    import argparse
+
+    global OUT
+    ap = argparse.ArgumentParser(description="Classify a Noto Devanagari font's glyphs.")
+    ap.add_argument("--font", type=Path, default=FONT)
+    ap.add_argument("--inventory", type=Path, default=INVENTORY,
+                    help="JSON from tools/glyph_inventory.py for the same font")
+    ap.add_argument("--out", type=Path, default=OUT)
+    args = ap.parse_args(argv)
+    OUT = args.out
+    STEM_CHAR.clear()
+    tt = TTFont(args.font)
+    inv = {g["name"]: g for g in json.loads(args.inventory.read_text())["glyphs"]}
     cmap = tt.getBestCmap()
     for cp, gname in cmap.items():
         m = SUFFIX.match(gname)
@@ -599,10 +646,17 @@ def main() -> None:
         g.check = check(g, g.witness)
         glyphs.append(g)
 
+    # an irregularly spelled glyph whose regular spelling also exists is a duplicate
+    real = {g.name for g in glyphs}
+    for g in glyphs:
+        norm, note = normalize_name(g.name)
+        if note == "irregular spelling" and norm in real and not g.variant:
+            g.variant, g.variant_of = "unused duplicate (irregular spelling)", norm
+
     unclassified = [g.name for g in glyphs if not g.type or g.subtype == "unclassified"]
     mismatches = [(g.name, g.check) for g in glyphs if g.check.startswith("MISMATCH")]
 
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "sheets").mkdir(exist_ok=True)
     cols = ["gid", "name", "type", "subtype", "form", "value", "composition", "variant",
             "variant_of", "kind", "witness", "advance"]
@@ -624,7 +678,8 @@ def main() -> None:
         (OUT / "sheets" / f"{t}.svg").write_text(sheet_svg(gs, gset, tt["head"].unitsPerEm),
                                                  encoding="utf-8")
 
-    (OUT / "README.md").write_text(readme(glyphs, by_type), encoding="utf-8")
+    family = tt["name"].getDebugName(1)
+    (OUT / "README.md").write_text(readme(glyphs, by_type, family), encoding="utf-8")
 
     print(Counter(g.type for g in glyphs), file=sys.stderr)
     if unclassified:
@@ -633,13 +688,14 @@ def main() -> None:
         print(*m, file=sys.stderr)
 
 
-def readme(glyphs: list[Glyph], by_type) -> str:
+def readme(glyphs: list[Glyph], by_type, family: str) -> str:
     n = len(glyphs)
     variants = sum(1 for g in glyphs if g.variant)
     L = [
-        "# Glyph typology: Noto Sans Devanagari",
+        f"# Glyph typology: {family}",
         "",
-        "Generated by [`tools/typology.py`](../tools/typology.py); do not edit by hand.",
+        "Generated by [`tools/typology.py`](../../tools/typology.py); do not edit by hand.",
+        "See [`../NOTES.md`](../NOTES.md) for observations.",
         "",
         "Every glyph in the font, sorted by **what it depicts**, not by how Unicode",
         "encodes it. Each glyph is analysed into graphemic parts: consonants in a given",

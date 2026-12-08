@@ -17,6 +17,7 @@ the UCD files in [`data/ucd/`](../data/ucd/).
 | `shape.py` | Shape a string and show the glyphs, clusters and positions. `--trace` prints the buffer after every reordering step and GSUB/GPOS lookup that changed it, labelled with its feature. `--svg` renders the result (`--direction ttb` for vertical). |
 | `glyph_inventory.py` | Dump every glyph in a font with its cmap mapping, GDEF class, GSUB provenance, and a *shaping witness*: the shortest generated string that HarfBuzz actually turns into that glyph. |
 | `extract_features.py` | Extract the OpenType feature code from a Glyphs source as a `.fea` file, exactly as the compiler sees it. |
+| `restore_glyph_names.py` | Put the source's glyph names back into a font built by gftools/fontmake, which renames them in `post`. Changes only the `post` table, and checks each glyph against the source and the cmap before renaming. |
 | `ucd.py` | Shared Unicode property lookups (Indic_Syllabic_Category, Indic_Positional_Category, Script_Extensions, …). |
 
 ## `shape.py` examples

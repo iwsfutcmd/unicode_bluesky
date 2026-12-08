@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13000 1920" width="1000" height="147" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="60" x2="1240" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M483.5 495.0 443.5 438.0V427.0H766.5L806.5 486.0V495.0ZM751.5 798.0Q704.5 798.0 643.0 778.0Q581.5 758.0 529.5 706.0L556.5 670.0Q591.5 696.0 633.0 708.0Q674.5 720.0 717.5 720.0Q783.5 720.0 834.5 700.0L856.5 782.0Q831.5 791.0 808.0 794.5Q784.5 798.0 751.5 798.0Z" fill="#000"/>
+<text x="650.0" y="1590" font-size="95" text-anchor="middle" fill="#333">eyelashReph-deva</text>
+<text x="650.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">r</text>
+<rect x="1320" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="1360" x2="2540" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M1834.0 1235.0 1765.0 1175.0 1947.0 1040.0 2135.0 1201.0 2102.0 1234.0 1973.0 1125.0Z" fill="#000"/>
+<text x="1950.0" y="1590" font-size="95" text-anchor="middle" fill="#333">rakar-deva</text>
+<text x="1950.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">r</text>
+<rect x="2620" y="20" width="1260" height="1880" fill="none" stroke="#ddd" stroke-width="8"/>
+<line x1="2660" x2="3840" y1="1050" y2="1050" stroke="#cde" stroke-width="6"/>
+<path d="M3247.0 435.0H3208.0Q3174.0 392.0 3154.5 353.0Q3135.0 314.0 3135.0 271.0Q3135.0 225.0 3164.5 194.5Q3194.0 164.0 3243.0 164.0Q3290.0 164.0 3319.0 188.0Q3348.0 212.0 3365.0 241.0L3345.0 258.0Q3330.0 244.0 3312.0 237.0Q3294.0 230.0 3276.0 230.0Q3242.0 230.0 3221.5 252.5Q3201.0 275.0 3201.0 313.0Q3201.0 345.0 3214.5 377.0Q3228.0 409.0 3247.0 435.0Z" fill="#000"/>
+<text x="3250.0" y="1590" font-size="95" text-anchor="middle" fill="#333">reph-deva</text>
+<text x="3250.0" y="1730" font-size="120" text-anchor="middle" fill="#06c">r</text>
+</svg>
