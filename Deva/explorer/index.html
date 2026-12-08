@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devanagari glyph typology</title>
-<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari and Noto Serif Devanagari, switchable between the two, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
+<meta name="claude:search" content="An interactive explorer of every glyph in Noto Sans Devanagari and Noto Serif Devanagari, switchable between the two, with a glyph-by-glyph comparison of where they differ, sorted by what each glyph depicts rather than by Unicode. A mosaic overview of all glyphs by type, grids showing how consonant forms, mark clusters and Vedic accent positions combine, and a searchable glyph browser with details. Resembles a type foundry's character-set specimen sheet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Display:wght@600;700&display=swap">
 <style>
@@ -94,14 +94,32 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
 [hidden]{display:none!important}
 @media(max-width:860px){.browse{grid-template-columns:minmax(0,1fr)}aside{position:static;order:-1}}
-@media(max-width:600px){.mrow{grid-template-columns:minmax(0,1fr)}.tile{width:26px;height:34px}.sys .tile{width:36px;height:44px}.sys.big .tile{width:48px;height:56px}}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:6px}
+.pair{border:1px solid var(--rule);border-radius:4px;padding:4px 4px 6px;font-size:12px;line-height:1.2;min-width:0}
+.pair .ab{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.pair .pane{height:64px;border:0;background:none;padding:0;color:var(--ink);cursor:pointer;border-radius:3px;min-width:0}
+.pair .pane svg{width:100%;height:100%;display:block}
+.pair .pane.unr{color:var(--red)}
+.pair .pane.none{border:1px dashed var(--rule);cursor:default;color:var(--mute);font-size:11px}
+.pair code{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute);font-size:11px}
+.pair span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mute);margin-top:3px}
+.pair.d-sans,.pair.d-serif{border-color:color-mix(in srgb,var(--red) 45%,var(--rule))}
+.cgroup{border-top:1px solid var(--rule);padding-top:10px;margin-top:18px}
+.cgroup h3{font-size:16px;margin:0 0 8px}.cgroup h3 small{font-weight:400;color:var(--mute);margin-inline-start:8px}
+.ckey{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:8px 0 4px}
+.cfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.cfigs button{text-align:start;background:none;border:1px solid var(--rule);border-radius:6px;padding:10px 12px;color:var(--ink);cursor:pointer;font:inherit}
+.cfigs button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.cfigs b{display:block;font:700 30px "Noto Sans Display",sans-serif}
+.cfigs small{color:var(--mute);font-size:13px}
+@media(max-width:600px){.pairs{grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}.pair .pane{height:54px}.mrow{grid-template-columns:minmax(0,1fr)}.tile{width:26px;height:34px}.sys .tile{width:36px;height:44px}.sys.big .tile{width:48px;height:56px}}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
   <h1><span id="h-f">Noto Sans Devanagari</span> draws <span id="h-g">845</span> glyphs for <span id="h-d">623</span> distinct written units</h1>
   <p class="lede">Every glyph in the font, sorted by what it depicts, not by how Unicode encodes it. <span id="fontname"></span>.</p>
-  <div class="navrow"><nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a></nav>
+  <div class="navrow"><nav aria-label="Views"><a href="#overview">Overview</a><a href="#systems">Systems</a><a href="#browse">Browse</a><a href="#compare">Compare</a></nav>
   <div class="seg" role="group" aria-label="Font" id="seg"></div></div>
 </div></header>
 
@@ -160,6 +178,18 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}
     <aside id="detail" aria-live="polite"></aside>
   </div>
 </div></div>
+<div id="v-compare" class="band" hidden><div class="wrap">
+  <h2>Sans and Serif, glyph by glyph</h2>
+  <p class="lede">Every glyph name in either font, as a pair: <b>Sans</b> on the start side, <b>Serif</b> on the end side, at the same scale (lone marks are enlarged). Glyphs that no input produces are red; a dashed box means the font has no glyph by that name. Select a glyph to open it in Browse.</p>
+  <div class="cfigs" id="cfigs"></div>
+  <div class="ctl">
+    <label for="c-type">Type</label><select id="c-type"></select>
+    <label for="c-var">Show</label><select id="c-var"><option value="all">all glyphs</option><option value="d">distinct units only</option><option value="v">variants only</option></select>
+    <input id="c-q" type="search" placeholder="Search name, value, parts" aria-label="Search pairs">
+  </div>
+  <p class="count" id="c-count"></p>
+  <div id="cmp-list"></div>
+</div></div>
 </main>
 <footer class="band"><div class="wrap">Generated from the glyph typology in <code>Deva/typology/</code> by <code>Deva/tools/explorer.py</code>. Values are ISO 15919; a comma below (ț) marks a nukta form with no standard reading; · marks a half form.</div></footer>
 
@@ -189,6 +219,67 @@ const tile = (name, minW) => {
   const g = byName.get(name);
   return g ? `<button class="tile ${cls(g)}" data-g="${esc(g.n)}" title="${esc(label(g))}" aria-label="${esc(label(g))}">${pic(g, minW)}</button>` : "";
 };
+
+// ---------- Compare (independent of the selected font) ----------
+const CMP_CATS = [
+  ["differ", "Differ", "used by one font only"],
+  ["sans", "Only Sans uses", "Serif lacks it or never produces it"],
+  ["serif", "Only Serif uses", "Sans lacks it or never produces it"],
+  ["neither", "Neither uses", "drawn, but nothing produces it"],
+  ["both", "Both use", "produced in both fonts"],
+  ["all", "All pairs", ""],
+];
+const PAIRS = (() => {
+  const maps = FONTS.map(f => new Map(f.glyphs.map(g => [g.n, g])));
+  const names = [...new Set(FONTS.flatMap(f => f.glyphs.map(g => g.n)))];
+  return names.map(n => {
+    const gs = maps.map(m => m.get(n)), live = gs.map(g => !!g && g.k !== "unreachable");
+    const ref = gs[0] || gs[1];
+    const cat = live[0] && live[1] ? "both" : live[0] ? "sans" : live[1] ? "serif" : "neither";
+    return {n, gs, cat, ref, t: ref.t, ord: (gs[0] ? gs[0].i : 10000 + gs[1].i)};
+  }).sort((a, b) => TYPES.findIndex(t => t.id === a.t) - TYPES.findIndex(t => t.id === b.t) || (a.ref.s > b.ref.s) - (a.ref.s < b.ref.s) || a.ord - b.ord);
+})();
+let cmpCat = "differ";
+$("c-type").innerHTML = `<option value="">all types</option>` + TYPES.map(t => `<option value="${t.id}">${esc(t.title)}</option>`).join("");
+function pairVb(gs) {
+  // One box for both glyphs, so the pair is always at the same scale.
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  gs.forEach(g => { if (g && g.b) { x0 = Math.min(x0, g.b[0]); y0 = Math.min(y0, g.b[1]); x1 = Math.max(x1, g.b[2]); y1 = Math.max(y1, g.b[3]); } });
+  if (x0 === Infinity) return `0 ${TOP} 1000 ${H}`;
+  const w = x1 - x0, h = y1 - y0, cx = (x0 + x1) / 2, cy = -(y0 + y1) / 2;  // cy in y-down units
+  if (w < 650 && h < 650) {  // a lone mark: zoom in on it
+    const S = Math.max(w, h, 300) + 200;
+    return `${cx - S / 2} ${cy - S / 2} ${S} ${S}`;
+  }
+  const top = Math.min(TOP, -y1 - 80), bot = Math.max(TOP + H, -y0 + 80);
+  const W = Math.max(w + 160, 1000);
+  return `${cx - W / 2} ${top} ${W} ${bot - top}`;
+}
+function drawCompare() {
+  const inCat = p => cmpCat === "all" || p.cat === cmpCat || (cmpCat === "differ" && (p.cat === "sans" || p.cat === "serif"));
+  $("cfigs").innerHTML = CMP_CATS.map(([id, t, d]) => {
+    const c = PAIRS.filter(p => id === "all" || p.cat === id || (id === "differ" && (p.cat === "sans" || p.cat === "serif"))).length;
+    return `<button data-cmp-cat="${id}" aria-pressed="${id === cmpCat}"><b>${c}</b>${esc(t)}${d ? `<br><small>${esc(d)}</small>` : ""}</button>`;
+  }).join("");
+  const t = $("c-type").value, v = $("c-var").value, q = $("c-q").value.trim().toLowerCase();
+  const ps = PAIRS.filter(p => inCat(p) && (!t || p.t === t) &&
+    (v === "all" || (v === "d") === !p.gs.some(g => g && g.va)) &&
+    (!q || p.gs.some(g => g && [g.n, g.v, g.c, g.s, g.va].some(x => (x || "").toLowerCase().includes(q)))));
+  $("c-count").textContent = `${ps.length} of ${PAIRS.length} glyph names`;
+  if (!ps.length) { $("cmp-list").innerHTML = `<p>No pairs match. Pick another category, type or search.</p>`; return; }
+  $("cmp-list").innerHTML = TYPES.map(ty => {
+    const tp = ps.filter(p => p.t === ty.id); if (!tp.length) return "";
+    return `<section class="cgroup"><h3>${esc(ty.title)}<small>${tp.length}</small></h3><div class="pairs">${tp.map(p => {
+      const box = p.vb || (p.vb = pairVb(p.gs));
+      const panes = p.gs.map((g, fi) => g
+        ? `<button class="pane ${g.k === "unreachable" ? "unr" : ""}" data-cmp-g="${esc(g.n)}" data-cmp-font="${fi}" title="${esc(FONTS[fi].label + ": " + label(g) + (g.k === "unreachable" ? " (no input produces it)" : ""))}" aria-label="${esc(FONTS[fi].label + ": " + label(g))}"><svg viewBox="${box}" aria-hidden="true"><use href="#p${fi}_${g.i}" fill="currentColor"/></svg></button>`
+        : `<div class="pane none" role="img" aria-label="${esc("Not in " + FONTS[fi].label)}"></div>`).join("");
+      return `<div class="pair d-${p.cat}"><div class="ab">${panes}</div><span>${esc(p.ref.v || "\u00a0")}</span><code title="${esc(p.n)}">${esc(p.n.replace(/-deva(?=\.|$)/, ""))}</code></div>`;
+    }).join("")}</div></section>`;
+  }).join("");
+}
+["c-type", "c-var"].forEach(id => $(id).addEventListener("change", drawCompare));
+$("c-q").addEventListener("input", drawCompare);
 
 function render() {
 F = FONTS[FI]; G = F.glyphs; byName = new Map(G.map(g => [g.n, g])); S = F.systems;
@@ -316,13 +407,25 @@ function otherFont(g) {
 $("f-q").addEventListener("input", drawGrid);
 
 // ---------- Routing and clicks ----------
-const VIEWS = ["overview", "systems", "browse"];
+const VIEWS = ["overview", "systems", "browse", "compare"];
 function route() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview";
   VIEWS.forEach(x => $("v-" + x).hidden = x !== v);
+  $("seg").hidden = v === "compare";
   document.querySelectorAll("nav a").forEach(a => { if (a.getAttribute("href") !== "#" + v) a.removeAttribute("aria-current"); else a.setAttribute("aria-current", "page"); });
 }
 document.addEventListener("click", e => {
+  const cc = e.target.closest("[data-cmp-cat]");
+  if (cc) { cmpCat = cc.dataset.cmpCat; drawCompare(); return; }
+  const cp = e.target.closest("[data-cmp-g]");
+  if (cp) {
+    FI = +cp.dataset.cmpFont; selected = cp.dataset.cmpG;
+    try { localStorage.setItem("deva-font", FONTS[FI].id); } catch (err) {}
+    $("f-type").value = ""; $("f-var").value = "all"; $("f-kind").value = ""; $("f-q").value = "";
+    render(); location.hash = "browse";
+    document.querySelector(`.card[data-g="${CSS.escape(selected)}"]`)?.scrollIntoView({block: "center"});
+    return;
+  }
   const fb = e.target.closest("[data-font]");
   if (fb) { FI = +fb.dataset.font; try { localStorage.setItem("deva-font", FONTS[FI].id); } catch (err) {} render(); return; }
   const b = e.target.closest("[data-g]"); if (!b) return;
@@ -336,7 +439,7 @@ document.addEventListener("click", e => {
   if (!b.classList.contains("card")) document.querySelector(`.card[data-g="${CSS.escape(name)}"]`)?.scrollIntoView({block: "center"});
 });
 window.addEventListener("hashchange", route);
-render(); route();
+render(); drawCompare(); route();
 }
 </script>
 </body>
