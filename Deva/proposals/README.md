@@ -27,6 +27,10 @@ them:
 5. **Keep sound as a property.** New units that are not "ra" in the
    encoding (reph, rakār) still record that they are /r/, for search,
    collation and transliteration.
+6. **Fonts are evidence, not constraints.** The fonts we studied show what
+   the script's users and typographers treat as units, and how much
+   rendering varies. What today's fonts can or cannot draw doesn't decide
+   anything: fonts for a new encoding will be made for it.
 
 ## Status
 
@@ -39,7 +43,9 @@ them:
 ## Prototype
 
 [`tools/proto.py`](tools/proto.py) converts Unicode text into the proposal's
-units and back:
+units and back. Its test corpus is the fonts' shaping witnesses, which
+cover every cluster the fonts know but are not real text; a corpus of
+running text is still to come.
 
 ```bash
 python3 proposals/tools/proto.py "कर्म क्रम वाऱ्याने विद्या जगत्"
