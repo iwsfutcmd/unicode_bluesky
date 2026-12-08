@@ -4,7 +4,8 @@ Clean-slate encoding research for Devanagari (ISO 15924 `Deva`).
 
 ## Basis
 
-Our working basis is **Noto Sans Devanagari v2.007**, in [`noto/`](noto/).
+Our working basis is **Noto Sans Devanagari** as of upstream `main`
+(currently font version 2.007), in [`noto/`](noto/).
 Its glyph repertoire and shaping logic (GSUB/GPOS) give us a concrete
 inventory of the visual units a renderer actually has to produce today —
 a useful starting point for asking which of those units a novel encoding
