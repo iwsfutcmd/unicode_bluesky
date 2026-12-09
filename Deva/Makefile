@@ -8,7 +8,7 @@ SIDDHANTA := siddhanta/fonts/Siddhanta.ttf
 
 all: $(foreach f,$(FAMILIES),inventory/$(f)-Regular.tsv inventory/$(f).fea typology/$(f)/glyphs.tsv typology/$(f)/glyphs.shaped.json) \
      typology/Shobhika/glyphs.tsv typology/Siddhanta/glyphs.tsv explorer/index.html analysis/examples.md \
-     analysis/conjunct_forms.md proposals/roundtrip.md
+     analysis/conjunct_forms.md proposals/roundtrip.md proposals/viz/index.html
 
 # ---- Glyph inventories -------------------------------------------------------
 inventory/%-Regular.tsv: noto/fonts/%-Regular.ttf ../tools/glyph_inventory.py ../tools/ucd.py
@@ -66,3 +66,6 @@ proposals/roundtrip.md: proposals/tools/proto.py $(ALL_INV)
 	$(PY) proposals/tools/proto.py --test
 	$(PY) proposals/tools/proto.py --roundtrip $@
 
+
+proposals/viz/index.html: proposals/tools/build_viz.py proposals/tools/viz_template.html proposals/tools/proto.js analysis/conjunct_forms.tsv
+	$(PY) proposals/tools/build_viz.py

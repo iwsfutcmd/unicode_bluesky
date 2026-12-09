@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devanagari encoding options</title>
+<meta name="claude:search" content="An interactive comparison of options for a new Devanagari text encoding, phonetic and visual. Type or pick a word or verse; it is drawn in a modern Hindi style and a stacked Sanskrit style, and each option's encoding is laid out unit by unit under every akṣara, with a verdict on whether the encoding changes when only the typographic tradition changes. Like a code chart crossed with a typesetter's composing stick.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+/* VOICE work: a design comparison for encoding colleagues, exact and dense
+   IDEA a typesetter's composing stick: one line of text set again and again from different sorts
+   PICTURE the text drawn in two traditions, then every option's units lined up under each akṣara
+   COLOUR white / night #0e1116, ink; metro colours give each kind of unit its own colour
+   TYPE Figtree 800 + Figtree; Devanagari in embedded Noto Sans Devanagari and Siddhanta
+   LAYOUT title + controls across the top, two renderings side by side, the full-width matrix, then the options in columns */
+@font-face{font-family:NotoDeva;src:url(data:font/ttf;base64,__FONT_HINDI__) format("truetype")}
+@font-face{font-family:Siddhanta;src:url(data:font/ttf;base64,__FONT_SANSKRIT__) format("truetype")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111418,#eef0f3);--mute:light-dark(#596170,#9aa3b2);--line:light-dark(#dfe3e8,#2a313c);--chip:light-dark(#eef1f5,#1d232c);--panel:light-dark(#f6f7f9,#151a21);--blue:#0a5cff;--red:#e6261f;--amber:#ffb400;--green:#00a05a;--violet:#7b3fe4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-weight:800;font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:0 0 12px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{color:var(--mute);font-size:17px}
+.deva{font-family:NotoDeva,"Noto Sans Devanagari",sans-serif}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px 20px;align-items:end;margin-top:18px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+#txt{width:100%;font:22px/1.3 NotoDeva,sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#txt:focus,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.seg{display:flex;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg button{font:600 15px Figtree,sans-serif;border:0;background:none;color:var(--ink);padding:0 16px;min-height:46px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.samples{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.samples button{font:18px/1 NotoDeva,sans-serif;padding:8px 12px;min-height:44px;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--ink);cursor:pointer}
+.samples button:hover{border-color:var(--ink)}
+.renders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.rp{border:1.5px solid var(--line);border-radius:10px;padding:14px 18px 18px;background:var(--panel)}
+.rp.on{border-color:var(--ink)}
+.rp .k{font-size:14px;color:var(--mute)}
+.rp .k b{color:var(--ink)}
+.rp .t{font-size:clamp(34px,5vw,56px);line-height:1.5;overflow-wrap:anywhere}
+.f-hindi{font-family:NotoDeva,sans-serif}.f-sanskrit{font-family:Siddhanta,NotoDeva,sans-serif}
+.scroll{overflow-x:auto;margin-top:18px;border-top:2px solid var(--ink)}
+table.mx{border-collapse:collapse}
+.mx th,.mx td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:middle;text-align:start}
+.mx th[scope=row]{position:sticky;left:0;background:var(--bg);z-index:1;width:200px;min-width:200px;font-weight:600}
+.mx thead th{font-weight:400;padding-block:6px 10px}
+.ak{font-size:40px;line-height:1.3;text-align:center;white-space:nowrap}
+.opt{display:flex;gap:10px;align-items:flex-start}
+.bd{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 15px Figtree,sans-serif;color:#fff;background:var(--c,#111)}
+.on2{font-size:15px;line-height:1.25}
+.vd{display:inline-block;margin-top:4px;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;white-space:nowrap}
+.vd.ok{background:color-mix(in srgb,var(--green) 18%,transparent);color:light-dark(#006b3c,#5fd39a)}
+.vd.half{background:color-mix(in srgb,var(--amber) 25%,transparent);color:light-dark(#7a5200,#ffd36b)}
+.vd.no{background:color-mix(in srgb,var(--red) 16%,transparent);color:light-dark(#b0170f,#ff8a84)}
+tr.rej td{opacity:.55}
+.cs{display:flex;gap:4px;flex-wrap:nowrap;justify-content:center}
+.c{display:inline-grid;place-items:center;min-width:30px;height:38px;padding:0 6px;border-radius:6px;background:var(--chip);font:22px/1 NotoDeva,sans-serif;white-space:nowrap}
+.c.w{font:600 13px/1 Figtree,sans-serif;letter-spacing:.01em}
+.c.vir0{background:var(--ink);color:var(--bg)}
+.c.fmt{background:none;border:1.5px dashed var(--mute);color:var(--mute)}
+.c.ra{background:var(--amber);color:#111}
+.c.vir{background:var(--red);color:#fff}
+.c.join{background:var(--blue);color:#fff}
+.c.req{background:none;border:2px solid var(--green);color:light-dark(#00703f,#5fd39a)}
+.c.hlf{background:var(--violet);color:#fff}
+.c.sub{background:none;border:2px solid var(--violet);color:var(--ink)}
+.c.lig{background:none;border:2px solid var(--ink)}
+.c.body{background:light-dark(#dcebff,#16304f)}
+.c.stem::after{content:"";width:4px;height:26px;border-radius:1px;background:currentColor}
+.c.stem{background:light-dark(#dcebff,#16304f)}
+.vis td,.vis th[scope=row]{background:color-mix(in srgb,var(--panel) 70%,var(--bg))}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px 24px;margin-top:18px}
+.legend div{display:flex;gap:10px;align-items:center;font-size:15px}
+.legend .c{flex:none}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--panel)}
+.card h3{display:flex;gap:10px;align-items:center;margin:0 0 6px;font-size:18px;line-height:1.2}
+.card .st{font-size:14px;font-weight:600;margin-bottom:8px}
+.card ul{margin:6px 0 0;padding-inline-start:18px;font-size:15px}
+.card li{margin-bottom:4px}
+.pro::marker{content:"+  ";color:var(--green);font-weight:800}
+.con::marker{content:"−  ";color:var(--red);font-weight:800}
+.sub2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:34px}
+.bs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.bs .st2{border:1px solid var(--line);border-radius:8px;padding:2px 12px;font-size:30px;line-height:1.5;min-width:44px;text-align:center;background:var(--panel)}
+.bs .ar{color:var(--mute);font-size:14px}
+.sp{border:1px solid var(--line);border-radius:8px;padding:6px 14px;margin-top:10px;background:var(--panel)}
+.sp .k{font-size:14px;color:var(--mute)}
+.sp .t{font-size:34px;line-height:1.5;overflow-wrap:anywhere}
+input[type=range]{width:100%;accent-color:var(--blue);min-height:44px}
+table.sc{border-collapse:collapse;font-size:14px;margin-top:6px}
+.sc th,.sc td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:start}
+.sc thead th{white-space:nowrap}
+.sc tbody th{font-weight:600;min-width:9em}
+.sc td{min-width:8.5em}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:1px}
+.l2{background:var(--green)}.l1{background:var(--amber)}.l0{background:var(--red)}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer p{max-width:none}
+@media(max-width:700px){.ctl{grid-template-columns:minmax(0,1fr)}.sub2{grid-template-columns:minmax(0,1fr)}.renders{grid-template-columns:minmax(0,1fr)}.mx th[scope=row]{width:130px;min-width:130px}.on2 small{display:none}.ak{font-size:32px}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>Devanagari encoding options</h1>
+  <p class="lede">The same text, drawn in two typographic traditions, and set in each proposed encoding unit by unit under every akṣara. An option keeps one spelling per word if switching the tradition leaves its units unchanged.</p>
+  <div class="ctl">
+   <div><label for="txt">Text</label><input id="txt" lang="sa" dir="ltr" autocomplete="off" spellcheck="false"></div>
+   <div><label id="stl">Tradition</label><div class="seg" role="group" aria-labelledby="stl" id="style"></div></div>
+   <div><label id="rpl">Reph stored</label><div class="seg" role="group" aria-labelledby="rpl" id="reph"><button type="button" data-r="0">First</button><button type="button" data-r="1">Last</button></div></div>
+  </div>
+  <div class="samples" id="samples" aria-label="Sample texts"></div>
+  <div class="renders" id="renders"></div>
+ </div>
+</header>
+
+<main class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2 id="finding">Encodings, akṣara by akṣara</h2>
+  <div class="scroll"><table class="mx" id="mx"></table></div>
+  <div class="legend" id="legend"></div>
+  <p class="note">The new units are working names with no code points yet. Where an option records the form of a cluster (B, C, D, F), the form comes from how that tradition's sample font draws the consonant pair (<code>analysis/conjunct_forms.tsv</code>): Noto Sans Devanagari for the modern Hindi style, Siddhanta for the stacked Sanskrit style. The fonts are examples of each tradition, not a constraint on the encoding. “Reph stored” switches every option between storing reph before its cluster and last in the akṣara (01, reopened); V1 and V2 always store it last.</p>
+  <div class="sub2">
+   <div>
+    <h2>Backspace, one stored unit at a time</h2>
+    <p>Each step removes the last unit in stored order; the akṣaras above stay in view.</p>
+    <div class="seg" role="group" aria-label="Option for backspace" id="bsopt"></div>
+    <div class="bs" id="bs" lang="sa"></div>
+   </div>
+   <div>
+    <h2>Letter-spacing</h2>
+    <p>With the akṣara in the text, spacing goes between akṣaras and never inside one; a visible virāma is a boundary, a joined cluster is not.</p>
+    <label for="ls">Spacing: <span id="lsv"></span></label><input type="range" id="ls" min="0" max="0.6" step="0.05" value="0.3">
+    <div class="sp"><div class="k">At akṣara boundaries, from the encoding</div><div class="t" id="sp1" lang="sa"></div></div>
+    <div class="sp"><div class="k">CSS letter-spacing on today's text, as this browser applies it</div><div class="t" id="sp2" lang="sa"></div></div>
+   </div>
+  </div>
+ </div>
+</main>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>The options</h2>
+  <p>Decided for every option: reph, rakār and eyelash ra are their own units, and a visible virāma that ends the akṣara is separate from joining consonants into one akṣara. Open: how the joining is encoded (A–F), where reph is stored, and whether the encoding follows the drawing (V1, V2).</p>
+  <h2 style="margin-top:22px">Against the goals</h2>
+  <div class="scroll" style="border:0;margin-top:0"><table class="sc" id="sc"></table></div>
+  <p class="note"><span class="dot l2"></span>meets the goal <span class="dot l1" style="margin-inline-start:14px"></span>partly <span class="dot l0" style="margin-inline-start:14px"></span>works against it. Goals from <code>proposals/README.md</code>; input is left to input methods and is not scored.</p>
+  <h2 style="margin-top:22px">Each option</h2>
+  <div class="opts" id="opts"></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>From the Devanagari research in <code>Deva/proposals/</code> (decisions 01 and 02). The conversion is the prototype <code>proposals/tools/proto.js</code>, checked against <code>proto.py</code> on 2,327 strings.</p>
+  <p>Fonts embedded unmodified: Noto Sans Devanagari, © Google, SIL Open Font License 1.1. Siddhanta 1.000, © Mihail Bayaryn, CC BY-NC-ND 3.0, used here for non-commercial research.</p>
+ </div>
+</footer>
+
+<script>
+{
+const D = /*DATA*/;
+/*PROTO*/
+const SAMPLES = ["षड्दर्शन", "वाङ्मय", "पङ्क्ति", "कुड्मल", "धर्मक्षेत्रे कुरुक्षेत्रे", "सिद्धि", "स्त्रियों", "वाऱ्याने", "वार्याने", "निर्ऋति", "क्र्य", "जगत्", "क्\u200Dष", "क्\u200Cष", "विद्या"];
+const SAMPLE_NOTE = {"क्\u200Dष": "+ZWJ", "क्\u200Cष": "+ZWNJ"};
+const OPTS = [
+  {id: "today", b: "U", c: "#5b6270", name: "Unicode today", sub: "U+094D does every job"},
+  {id: "A", b: "A", c: "var(--blue)", name: "One conjoiner", sub: "form left to the font"},
+  {id: "B", b: "B", c: "var(--green)", name: "Conjoiner + requests", sub: "requests ignored for matching"},
+  {id: "C", b: "C", c: "var(--amber)", name: "Half and stack joiners", sub: "two conjoiners"},
+  {id: "D", b: "D", c: "var(--red)", name: "Ligature units", sub: "rejected"},
+  {id: "E", b: "E", c: "var(--violet)", name: "Half letters", sub: "joining folded into the consonant"},
+  {id: "F", b: "F", c: "#3a2a6b", name: "Half + subjoined letters", sub: "the Tibetan model"},
+  {id: "V1", b: "V1", c: "#111418", name: "Visual order", sub: "A's units, stored as drawn", vis: true},
+  {id: "V2", b: "V2", c: "#111418", name: "Visual pieces", sub: "body + stem, in drawn order", vis: true},
+];
+const CARDS = {
+  A: {st: "Leaning: core", pro: ["One spelling per word: the tradition never changes the text", "Search, collation and segmentation read the cluster directly", "Presentation stays out of the text"], con: ["No plain-text way to ask for a form (today's ZWJ uses)", "An invisible character carries the cluster structure"]},
+  B: {st: "In reserve", pro: ["Same matching as A", "Gives today's ZWJ/ZWNJ control a defined meaning"], con: ["Two texts that look different can match, and the reverse", "Ignorable characters need rules for identifiers and spoofing"]},
+  C: {st: "Only if form proves to be spelling", pro: ["Records the Hindi/Sanskrit difference", "Eyelash ra would be ra + HALF"], con: ["The same word gets two spellings, one per tradition", "Every text has to commit to one style, though the same text is printed in both"]},
+  D: {st: "Rejected", pro: ["Full control"], con: ["The set of ligatures is open-ended and differs by tradition", "The encoding would have to fix one repertoire"]},
+  E: {st: "New: finalist with A", pro: ["Same information as A, so one spelling per word", "What users and font makers see is what is stored: one half form, one code point", "Eyelash ra is simply half ra; a standalone half form needs nothing special", "No invisible character"], con: ["Every consonant twice: about 40 more letters, and nukta letters need a rule", "“Half” is a misnomer where a tradition stacks or shows a virāma: it means “not last in the cluster”", "Rakār before a join needs a half rakār (क्र्य)", "Precedent with trouble: Malayalam chillus and Bengali khanda ta duplicated older sequences"]},
+  V1: {st: "Open (03): the i-sign question", pro: ["No reordering at all: stored order is drawn order", "Stored order is reading order", "Passes the tradition test"], con: ["Needs a prepend rule so that ि belongs to the following akṣara", "Backspace on कि removes क, unless editors delete by akṣara", "Search, sorting and transliteration must move ि back: Thai and Lao pay this in collation"]},
+  V2: {st: "Fails the tradition test", pro: ["A half form is just a body without its stem: no extra letters for stemmed consonants", "Visual spellings that Unicode forbids (अा for आ) become the normal ones"], con: ["Stemless letters (ङ छ ट ठ ड ढ द ह), ligatures and stacks don't split into body + stem", "The same word is spelled differently per tradition", "Phonology must be parsed back out for every use but display", "Kruti Dev and Zawgyi (Myanmar) show what visual encodings cost"]},
+  F: {st: "Fails the tradition test", pro: ["Draws exactly what a stacked tradition shows", "Tibetan precedent (U+0F90–U+0FBC)"], con: ["Like C, the same word is spelled differently per tradition", "Doubles the inventory again"]},
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[ch]);
+const MARK = /^[\p{M}]$/u;
+const isVowelLetter = c => (c >= "ऄ" && c <= "औ") || c === "ॠ" || c === "ॡ" || (c >= "ॲ" && c <= "ॷ");
+const isNew = u => u === P.RAKAR || u === P.VIRAMA || u === P.CONJOINER;
+const base = c => c.normalize("NFD")[0];
+let style = "hindi", rephLast = true;
+const TAILMARK = c => /^\u25CC?[\u0900-\u0903\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]$/u.test(c);
+function placeReph(cs, last) {  // reph after the vowel sign, before nasal and Vedic marks
+  const r = cs.findIndex(c => c.t === "reph");
+  if (!last || r < 0) return cs;
+  const out = cs.filter((_, k) => k !== r);
+  let at = out.length;
+  while (at > 0 && TAILMARK(out[at - 1].t)) at--;
+  out.splice(at, 0, {...cs[r], title: "Reph, stored last in the akṣara, where it is drawn"});
+  return out;
+}
+
+function aksharas(text) {
+  const us = P.toModel(text, true), gs = [];
+  us.forEach((x, k) => {
+    const prev = us[k - 1] && us[k - 1].u, prev2 = us[k - 2] && us[k - 2].u;
+    const glue = prev === P.CONJOINER || prev === P.REPH || prev === P.EYELASH || (prev === P.ZWJ && prev2 === P.CONJOINER);
+    const attach = isNew(x.u) || MARK.test(x.u) || x.u === P.ZWJ || x.u === P.ZWNJ;
+    if (gs.length && (attach || glue) && !gs[gs.length - 1].gap) gs[gs.length - 1].us.push(x);
+    else gs.push({us: [x], gap: /^\s$/.test(x.u)});
+  });
+  return gs;
+}
+
+// the consonants on either side of the conjoiner at index k
+function pairAt(us, k) {
+  let a = "", b = "";
+  for (let j = k - 1; j >= 0; j--) { const u = us[j].u; if (P.isCons(u)) { a = base(u); break; } if (u !== P.NUKTA && u !== P.RAKAR) break; }
+  for (let j = k + 1; j < us.length; j++) { const u = us[j].u; if (P.isCons(u)) { b = base(u); break; } if (u !== P.ZWJ) break; }
+  return D.forms[style][a + b] || "h";
+}
+
+const chip = (cls, t, title, word) => ({cls: cls + (word ? " w" : ""), t, title});
+const UNIT = {[P.REPH]: ["ra", "reph", "REPH: r before a consonant, drawn above"], [P.RAKAR]: ["ra", "rakār", "RAKAR: r after a consonant, drawn below"],
+  [P.EYELASH]: ["ra", "eyelash", "EYELASH: the half ra of Marathi and Nepali"], [P.VIRAMA]: ["vir", "virāma", "VIRAMA: no vowel, the akṣara ends here"],
+  [P.CONJOINER]: ["join", "join", "CONJOINER: joins the next consonant into this akṣara"]};
+const hex = c => "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0");
+
+const STEMMED = "खगघचजझञणतथधनपबभमयलवशषस";
+const STEM_SIGN = {"\u093E": [], "\u094B": ["\u25CC\u0947"], "\u094C": ["\u25CC\u0948"]};
+const STEM_VOWEL = {"\u0906": [], "\u0913": ["\u25CC\u0947"], "\u0914": ["\u25CC\u0948"]};
+function drawnOrder(cs) {  // i-sign to the front, reph last
+  const i = cs.filter(c => c.t === "\u25CC\u093F");
+  return [...i.map(c => ({...c, title: "I-sign, stored where it is drawn: before the cluster"})), ...placeReph(cs.filter(c => !i.includes(c)), true)];
+}
+function pieces(g) {
+  const us = g.us, out = [];
+  const stem = () => chip("stem", "", "STEM: the vertical bar");
+  const consonant = c => STEMMED.includes(base(c)) ? [chip("body", c + P.VIR + P.ZWJ, "BODY of " + hex(c) + ": the letter without its stem"), stem()] : [chip("", c, hex(c))];
+  for (let k = 0; k < us.length; k++) {
+    const u = us[k].u, nx = us[k + 1] && us[k + 1].u, c2 = us[k + 2] && us[k + 2].u;
+    if (P.isCons(u) && nx === P.CONJOINER) {
+      const f = pairAt(us, k + 1);
+      if (f === "l" && P.isCons(c2)) { out.push(chip("lig", u + P.VIR + c2, "A ligature: one drawn shape")); k += 2; continue; }
+      if (f === "s" && P.isCons(c2)) { out.push(chip("", u, hex(u)), chip("sub", c2 + "\u2193", "Drawn under the previous letter")); k += 2; continue; }
+      if (f === "v") { out.push(chip("", u, hex(u)), chip("", "\u25CC\u094D", "The virāma stroke, as drawn")); k += 1; continue; }
+      out.push(STEMMED.includes(base(u)) ? chip("body", u + P.VIR + P.ZWJ, "BODY of " + hex(u) + ": the letter without its stem") : chip("hlf", u + P.VIR + P.ZWJ, "Half shape of " + hex(u)));
+      k += 1; continue;
+    }
+    if (P.isCons(u)) { out.push(...consonant(u)); continue; }
+    if (u in STEM_SIGN) { out.push(stem(), ...STEM_SIGN[u].map(t => chip("", t, "Mark drawn on the stem"))); continue; }
+    if (u in STEM_VOWEL) { out.push(chip("", "\u0905", "U+0905"), stem(), ...STEM_VOWEL[u].map(t => chip("", t, "Mark drawn on the stem"))); continue; }
+    out.push(...encode0({us: [us[k]]}, "A"));
+  }
+  return drawnOrder(out);
+}
+
+function encode(g, opt) {
+  if (opt === "V1") return drawnOrder(encode0(g, "A"));
+  if (opt === "today" || opt === "V2") return encode0(g, opt);
+  return placeReph(encode0(g, opt), rephLast);
+}
+function encode0(g, opt) {
+  const us = g.us, out = [];
+  if (opt === "V2") return pieces(g);
+  if (opt === "today") {
+    for (const x of us) for (const c of x.src) {
+      if (c === P.VIR) out.push(chip("vir0", "◌्", "U+094D VIRAMA: no vowel, join, or a visible stroke"));
+      else if (c === P.ZWJ || c === P.ZWNJ) out.push(chip("fmt", c === P.ZWJ ? "ZWJ" : "ZWNJ", hex(c), true));
+      else out.push(chip("", MARK.test(c) ? "◌" + c : c, hex(c)));
+    }
+    return out;
+  }
+  for (let k = 0; k < us.length; k++) {
+    const u = us[k].u, f = u === P.CONJOINER ? pairAt(us, k) : "";
+    if (opt === "D" && P.isCons(u) && us[k + 1] && us[k + 1].u === P.CONJOINER && us[k + 2] && P.isCons(us[k + 2].u)
+        && us.filter(x => P.isCons(x.u)).length === 2 && "ls".includes(pairAt(us, k + 1))) {
+      out.push(chip("lig", u + P.VIR + us[k + 2].u, "One unit for the whole cluster"));
+      k += 2; continue;
+    }
+    if ((opt === "E" || opt === "F") && us[k + 1] && us[k + 1].u === P.CONJOINER && (P.isCons(u) || u === P.NUKTA || u === P.RAKAR)) {
+      const ff = pairAt(us, k + 1);
+      if (opt === "F" && ff === "s") { out.push(chip("", u)); continue; }  // the next consonant is written subjoined
+      if (u === P.NUKTA) { const prev = out.pop(); out.push(chip("hlf", prev.t + P.NUKTA + P.VIR + P.ZWJ, "Half letter (with nukta)")); }
+      else if (u === P.RAKAR) out.push(chip("hlf", "rakār½", "Half rakār: the body with rakār joins the next consonant", true));
+      else out.push(chip("hlf", u + P.VIR + P.ZWJ, "HALF " + hex(u) + ": this consonant is not the last of its cluster"));
+      k += 1; continue;
+    }
+    if (opt === "F" && P.isCons(u) && us[k - 1] && us[k - 1].u === P.CONJOINER && pairAt(us, k - 1) === "s") {
+      out.push(chip("sub", u + "↓", "SUBJOINED " + hex(u) + ": drawn under the previous consonant")); continue;
+    }
+    if ((opt === "E" || opt === "F") && u === P.EYELASH) { out.push(chip("hlf", P.RA + P.VIR + P.ZWJ, "Half ra: in this option, eyelash ra is simply the half letter of ra")); continue; }
+    if (UNIT[u]) {
+      let [cls, t, title] = UNIT[u];
+      if (opt === "C" && u === P.CONJOINER) { cls = "join"; t = f === "s" ? "join ↓" : "join →"; title = f === "s" ? "STACK: the next consonant goes under this one" : "HALF: the next consonant follows this one"; }
+      out.push(chip(cls, t, title, true));
+      if (opt === "B" && u === P.CONJOINER && f !== "l" && !(us[k + 1] && us[k + 1].u === P.ZWJ))
+        out.push(chip("req", {s: "stack", v: "open", h: "half", n: "half"}[f], "Optional form request, ignored for matching", true));
+      continue;
+    }
+    if (u === P.ZWJ) {
+      out.push(opt === "B" ? chip("req", "half", "Form request (today's ZWJ)", true) : chip("fmt", "ZWJ", "Today's half-form request: this option has no equivalent", true));
+      continue;
+    }
+    out.push(chip("", MARK.test(u) ? "◌" + u : u, hex(u)));
+  }
+  return out;
+}
+
+const key = cs => cs.map(c => c.cls + ":" + c.t).join("|");
+function verdict(gs, opt) {
+  if (opt === "today") return ["ok", "Same in both", 0];
+  const save = style, enc = {};
+  for (const s of ["hindi", "sanskrit"]) { style = s; enc[s] = gs.map(g => encode(g, opt)); }
+  style = save;
+  let diff = 0, reqDiff = 0;
+  gs.forEach((g, i) => {
+    const a = enc.hindi[i], b = enc.sanskrit[i];
+    if (key(a) !== key(b)) {
+      const strip = cs => key(cs.filter(c => !c.cls.startsWith("req")));
+      if (opt === "B" && strip(a) === strip(b)) reqDiff++; else diff++;
+    }
+  });
+  if (diff) return ["no", `Changes in ${diff} akṣara${diff > 1 ? "s" : ""}`, diff];
+  if (reqDiff) return ["half", "Same, requests differ", 0];
+  return ["ok", "Same in both", 0];
+}
+
+// backspace: the units in stored order, grouped into what one keystroke removes
+const BS_OPTS = ["today", "A", "E", "V1"];
+let bsOpt = "A";
+function backspaceStates(text, gs) {
+  if (bsOpt === "today") { const cs = [...text]; return cs.map((_, k) => cs.slice(0, cs.length - k).join("")).concat([""]); }
+  const all = [];
+  gs.forEach(g => { const ids = g.us.map(x => { all.push(x.u); return all.length - 1; }); g.ids = ids; });
+  const pieces = [];
+  for (const g of gs) {
+    let ps = g.ids.map(i => [i]);
+    if (bsOpt === "E") {
+      const merged = [];
+      for (const pc of ps) {
+        const u = all[pc[0]];
+        if (u === P.CONJOINER && merged.length) {
+          let last = merged.pop();
+          while (merged.length && [P.NUKTA, P.RAKAR].includes(all[last[0]])) last = merged.pop().concat(last);
+          merged.push(last.concat(pc));
+        } else merged.push(pc);
+      }
+      ps = merged;
+    }
+    const isI = pc => all[pc[0]] === "\u093F", isR = pc => all[pc[0]] === P.REPH;
+    if (bsOpt === "V1") ps = [...ps.filter(isI), ...ps.filter(pc => !isI(pc))];
+    if (bsOpt === "V1" || rephLast) {
+      const r = ps.filter(isR), rest = ps.filter(pc => !isR(pc));
+      let at = rest.length;
+      while (at > 0 && TAILMARK(all[rest[at - 1][0]])) at--;
+      rest.splice(at, 0, ...r); ps = rest;
+    }
+    pieces.push(...ps);
+  }
+  const states = [];
+  for (let k = 0; k <= pieces.length; k++) {
+    const keep = pieces.slice(0, pieces.length - k).flat().sort((a, b) => a - b);
+    states.push(P.toUnicode(keep.map(i => all[i])));
+  }
+  return states;
+}
+const SCORE = [
+  ["1. Less font magic", {today: [0, "Font decides reph, rakār, half forms, virāma"], A: [1, "Font picks only the form"], B: [1, "Font picks unless asked"], C: [2, "Text picks horizontal or vertical"], E: [1, "Font picks only the form"], F: [2, "Text picks"], V1: [1, "As A"], V2: [1, "Ligatures and stemless letters stay font-made"]}],
+  ["2. Grapheme ↔ code point", {today: [0, "One virāma, three meanings; invisible ZWJ/ZWNJ"], A: [1, "A half form is a letter + an invisible conjoiner"], B: [0, "More invisible characters"], C: [1, "Explicit, but invisible joiners"], E: [2, "One half form, one code point"], F: [2, "Explicit in both traditions"], V1: [2, "Stored order is reading order"], V2: [1, "Each mark a code point, each letter several"]}],
+  ["3. Akṣara from the text", {today: [1, "Joins even where a virāma shows"], A: [2, "Boundaries are in the text"], B: [2, "As A"], C: [2, "As A"], E: [2, "As A"], F: [2, "As A"], V1: [1, "Needs a prepend rule for ि"], V2: [0, "Parsed from pieces"]}],
+  ["4. Less reordering", {today: [0, "i-sign and reph"], A: [1, "i-sign; reph unless stored last"], B: [1, "As A"], C: [1, "As A"], E: [1, "As A"], F: [1, "As A"], V1: [2, "None"], V2: [2, "None"]}],
+  ["5. Editing and spacing", {today: [1, "Backspace by code point; spacing by grapheme"], A: [2, "Delete and space by akṣara"], B: [1, "Requests are extra invisible steps"], C: [2, "As A"], E: [2, "A half form goes in one step"], F: [2, "As E"], V1: [1, "Backspace on कि removes क"], V2: [0, "Backspace removes a stem"]}],
+  ["Tradition test", {today: [2, "Can't record a tradition"], A: [2, "Passes"], B: [2, "Passes, requests aside"], C: [0, "Fails"], E: [2, "Passes"], F: [0, "Fails"], V1: [2, "Passes"], V2: [0, "Fails"]}],
+  ["Inventory", {today: [2, "As is"], A: [2, "+1"], B: [1, "+1, plus requests"], C: [2, "+2"], E: [0, "About 40 half letters"], F: [0, "About 80"], V1: [2, "As A"], V2: [1, "Bodies, stem, and atoms"]}],
+];
+
+function render() {
+  const text = $("txt").value;
+  const gs = aksharas(text);
+  $("renders").innerHTML = D.styles.map(s => `<div class="rp ${s.key === style ? "on" : ""}"><div class="k"><b>${esc(s.label)}</b> · drawn with ${esc(s.font === "Noto Sans" ? "Noto Sans Devanagari" : s.font)}</div><div class="t f-${s.key}" lang="sa">${esc(text) || "&nbsp;"}</div></div>`).join("");
+  const vs = Object.fromEntries(OPTS.map(o => [o.id, verdict(gs, o.id)]));
+  const changing = OPTS.filter(o => vs[o.id][0] === "no").map(o => o.b);
+  $("finding").textContent = changing.length
+    ? `Switching tradition changes the encoding under ${changing.join(" and ").replace(/ and (?=.* and )/g, ", ")}`
+    : "In this text every option keeps one encoding across both traditions";
+  const head = `<thead><tr><th scope="row"></th>${gs.map(g => `<th class="ak f-${style}" lang="sa">${g.gap ? "␣" : esc(g.us.map(x => x.src).join(""))}</th>`).join("")}</tr></thead>`;
+  const body = OPTS.map(o => {
+    const [cls, txt] = vs[o.id];
+    return `<tr class="${o.id === "D" ? "rej" : o.vis ? "vis" : ""}"><th scope="row"><div class="opt"><span class="bd" style="--c:${o.c}">${o.b}</span><div class="on2">${esc(o.name)}<br><small>${esc(o.sub)}</small><br><span class="vd ${cls}">${esc(txt)}</span></div></div></th>${
+      gs.map(g => `<td>${g.gap ? "" : `<div class="cs">${encode(g, o.id).map(c => `<span class="c ${c.cls}" title="${esc(c.title || "")}" lang="sa">${esc(c.t)}</span>`).join("")}</div>`}</td>`).join("")}</tr>`;
+  }).join("");
+  $("mx").innerHTML = head + `<tbody>${body}</tbody>`;
+  document.querySelectorAll("#style button").forEach(b => b.setAttribute("aria-pressed", b.dataset.s === style));
+  document.querySelectorAll("#reph button").forEach(b => b.setAttribute("aria-pressed", (b.dataset.r === "1") === rephLast));
+  document.querySelectorAll("#bsopt button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === bsOpt));
+  const st = backspaceStates(text, gs).slice(0, 12);
+  $("bs").innerHTML = st.map((t, k) => `${k ? '<span class="ar">⌫</span>' : ""}<span class="st2 f-${style}">${t ? esc(t) : "∅"}</span>`).join("");
+  const v = +$("ls").value;
+  $("lsv").textContent = v.toFixed(2) + " em";
+  $("sp1").className = "t f-" + style; $("sp2").className = "t f-" + style;
+  $("sp1").innerHTML = gs.map(g => g.gap ? " " : `<span style="margin-inline-end:${v}em">${esc(g.us.map(x => x.src).join(""))}</span>`).join("");
+  $("sp2").style.letterSpacing = v + "em"; $("sp2").textContent = text;
+}
+
+$("style").innerHTML = D.styles.map(s => `<button type="button" data-s="${esc(s.key)}">${esc(s.label.replace(" style", ""))}</button>`).join("");
+$("style").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { style = b.dataset.s; render(); } });
+$("samples").innerHTML = SAMPLES.map((s, i) => `<button type="button" lang="sa" data-i="${i}" title="${esc([...s].map(hex).join(" "))}">${esc(s)}${SAMPLE_NOTE[s] ? ` <small style="font:600 13px Figtree,sans-serif">${esc(SAMPLE_NOTE[s])}</small>` : ""}</button>`).join("");
+$("samples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("txt").value = SAMPLES[+b.dataset.i]; render(); } });
+$("txt").addEventListener("input", render);
+$("reph").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { rephLast = b.dataset.r === "1"; render(); } });
+$("bsopt").innerHTML = BS_OPTS.map(id => { const o = OPTS.find(x => x.id === id); return `<button type="button" data-o="${id}">${esc(o.b)} ${esc(o.name)}</button>`; }).join("");
+$("bsopt").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { bsOpt = b.dataset.o; render(); } });
+$("ls").addEventListener("input", render);
+const SC_OPTS = ["today", "A", "B", "C", "E", "F", "V1", "V2"];
+$("sc").innerHTML = `<thead><tr><th scope="col">Goal</th>${SC_OPTS.map(id => { const o = OPTS.find(x => x.id === id); return `<th scope="col"><span class="bd" style="--c:${o.c};display:inline-grid;width:26px;height:26px;font-size:13px;vertical-align:middle">${esc(o.b)}</span> ${esc(o.name)}</th>`; }).join("")}</tr></thead><tbody>${
+  SCORE.map(([g, row]) => `<tr><th scope="row">${esc(g)}</th>${SC_OPTS.map(id => `<td><span class="dot l${row[id][0]}"></span>${esc(row[id][1])}</td>`).join("")}</tr>`).join("")}</tbody>`;
+$("legend").innerHTML = [
+  ["vir0", "◌्", "Unicode's virāma: no vowel, join, or a visible stroke"],
+  ["fmt w", "ZWJ", "Today's invisible hints"],
+  ["ra w", "reph", "Reph, rakār, eyelash ra (decided)"],
+  ["vir w", "virāma", "Visible virāma; the akṣara ends (decided)"],
+  ["join w", "join", "Conjoiner (A, B); C: join → half, join ↓ stack"],
+  ["req w", "stack", "B: optional form request"],
+  ["hlf", "क्‍", "E, F: a half letter"],
+  ["sub", "ष↓", "F: a subjoined letter"],
+  ["lig", "क्ष", "D, V2: one unit for the whole cluster"],
+  ["body", "स्\u200D", "V2: a letter's body without its stem"],
+  ["stem", "", "V2: the stem, also the ā-sign"],
+].map(([c, t, d]) => `<div><span class="c ${c}" lang="sa">${esc(t)}</span><span>${esc(d)}</span></div>`).join("");
+$("opts").innerHTML = OPTS.filter(o => CARDS[o.id]).map(o => {
+  const k = CARDS[o.id];
+  return `<div class="card"><h3><span class="bd" style="--c:${o.c}">${o.b}</span>${esc(o.name)}</h3><div class="st">${esc(k.st)}</div><ul>${k.pro.map(x => `<li class="pro">${esc(x)}</li>`).join("")}${k.con.map(x => `<li class="con">${esc(x)}</li>`).join("")}</ul></div>`;
+}).join("");
+$("txt").value = SAMPLES[0];
+render();
+}
+</script>
+</body>
+</html>
