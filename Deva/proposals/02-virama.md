@@ -1,8 +1,8 @@
 # 02. Visible virāma and conjunct formation
 
 **Status: decided** that a visible virāma and the joining of consonants are
-separate units, and that they mark different akṣara structures. **Open:**
-how the joining is encoded.
+separate units, and that they mark different akṣara structures. How the
+joining is encoded is a set of **options**, A–F.
 
 ## Decided: VIRAMA ends the akṣara, joining keeps it whole
 
@@ -74,7 +74,7 @@ All four agree on only 450 pairs. Siddhanta never shows a virāma; Noto
 shows one wherever it has no form for a cluster after a stemless consonant
 (ट्क, ड्ग).
 
-## Open question: how is joining encoded?
+## Options: how joining is encoded
 
 ### Options
 
@@ -83,7 +83,7 @@ shows one wherever it has no form for a cluster after a stemless consonant
 | **A** One conjoiner | क CONJOINER ष | Joining is one invisible character; the form is the font's |
 | **B** Conjoiner + requests | क CONJOINER (half) ष | A, plus optional form requests that matching ignores |
 | **C** Form joiners | क HALF ष, or क STACK ष | Two joiners: side by side, or one under the other |
-| **D** Ligature units | KSSA | One unit per cluster. Rejected: the set of ligatures is open-ended and differs by tradition |
+| **D** Ligature units | KSSA | One unit per cluster. The set of ligatures is open-ended and differs by tradition |
 | **E** Half letters | HALF-KA ष | Each consonant has a half letter, meaning "not last in its cluster"; no conjoiner |
 | **F** Half + subjoined letters | HALF-KA ष, or क SUBJOINED-SSA | E plus subjoined letters for stacks, as Tibetan does (U+0F90–U+0FBC) |
 
@@ -123,18 +123,20 @@ Notes:
 - **C and F fail the tradition test:** the same word is spelled
   differently in a Hindi and a Sanskrit printing.
 
-### Leaning
+### Comparison
 
-**A and E are the finalists.** Both pass the tradition test and give a
-clean akṣara. E is better on goal 2 and on editing; A is smaller and makes
-no claim about the drawn form. B stays in reserve, as an addition to
-either, if plain-text control of the form turns out to be needed.
+A and E both pass the tradition test and give a clean akṣara. E does
+better on goal 2 and on editing; A is smaller and makes no claim about the
+drawn form. B can be added to either, if plain-text control of the form is
+wanted. C and F record the tradition in the text, which is what they offer
+and what the tradition test counts against them. D needs an open-ended
+inventory.
 
-### What would settle it
+### Evidence that bears on the options
 
 1. **Minimal pairs** whose spelling depends on half vs. stacked vs.
    ligature (EYELASH vs. REPH is one, handled in [01](01-ra.md)). One
-   would revive C or F.
+   would favour C or F.
 2. **Font makers' view:** is a half-letter inventory (E) easier to build
    and test than glyphs reached through a conjoiner (A)?
 3. **Orthographic norms:** which languages *require* a visible virāma

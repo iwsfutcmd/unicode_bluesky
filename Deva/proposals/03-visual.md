@@ -1,6 +1,6 @@
 # 03. Visual encodings
 
-**Status: open.** Should the encoding follow the drawing rather than the
+**Options.** Should the encoding follow the drawing rather than the
 phonology, in its order, in its units, or both?
 
 There are two separate axes:
@@ -26,7 +26,7 @@ stored:
 | Reph | Before the cluster | After it, on its rightmost stem |
 | Prishthamātrā ॎ (old-style e) | After the consonant | Before it |
 
-Reph is handled in [01](01-ra.md#reopened-where-reph-is-stored): storing it
+Reph is handled in [01](01-ra.md#options-where-reph-is-stored): storing it
 last in the akṣara, as a mark, removes its reordering without making the
 encoding visual. Prishthamātrā is a style of the e-sign (see the analysis)
 and needn't be encoded. That leaves **the i-sign**.
@@ -43,7 +43,7 @@ and needn't be encoded. That leaves **the i-sign**.
 | Search, sorting, transliteration | Read in order | Must move ि after its cluster first |
 | Precedent | Every Indic script in Unicode | Thai and Lao pre-vowels: their collation needs a special rule, and UAX #29 lets the cursor stop between the vowel and its consonant |
 
-**Leaning: open.** O2 is the only remaining way to take reordering out of
+**Comparison.** O2 is the only remaining way to take reordering out of
 Devanagari entirely (goal 4) and to make stored order match reading order
 (goal 2). Its cost falls on everything that reads the text for sound, and on
 backspace, unless editors treat the akṣara as the unit of deletion. Goal 5
@@ -79,6 +79,7 @@ a full letter, BODY alone for a half form, STEM for ā.
   shows what it costs: years of text that could be read only with the
   right font.
 
-**Leaning: reject V2 as an encoding.** Bodies and stems are a good way to
-*build fonts* (a font maker can compose half and full forms from them),
-but as text they fail the tradition test and hide the sound.
+**Comparison.** Bodies and stems are a good way to *build fonts* (a font
+maker can compose half and full forms from them). As text they fail the
+tradition test and hide the sound; in exchange they take all reordering
+and most ligature lookup out of the font.

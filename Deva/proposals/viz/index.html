@@ -148,7 +148,7 @@ footer p{max-width:none}
 <section class="band" style="background:var(--panel)">
  <div class="wrap">
   <h2>The options</h2>
-  <p>Decided for every option: reph, rakār and eyelash ra are their own units, and a visible virāma that ends the akṣara is separate from joining consonants into one akṣara. Open: how the joining is encoded (A–F), where reph is stored, and whether the encoding follows the drawing (V1, V2).</p>
+  <p>Settled for every option: reph, rakār and eyelash ra are their own units, and a visible virāma that ends the akṣara is separate from joining consonants into one akṣara. The rest are options, carried side by side: how the joining is encoded (A–F), where reph is stored (the switch above), and whether the encoding follows the drawing (V1, V2).</p>
   <h2 style="margin-top:22px">Against the goals</h2>
   <div class="scroll" style="border:0;margin-top:0"><table class="sc" id="sc"></table></div>
   <p class="note"><span class="dot l2"></span>meets the goal <span class="dot l1" style="margin-inline-start:14px"></span>partly <span class="dot l0" style="margin-inline-start:14px"></span>works against it. Goals from <code>proposals/README.md</code>; input is left to input methods and is not scored.</p>
@@ -229,21 +229,21 @@ const OPTS = [
   {id: "A", b: "A", c: "var(--blue)", name: "One conjoiner", sub: "form left to the font"},
   {id: "B", b: "B", c: "var(--green)", name: "Conjoiner + requests", sub: "requests ignored for matching"},
   {id: "C", b: "C", c: "var(--amber)", name: "Half and stack joiners", sub: "two conjoiners"},
-  {id: "D", b: "D", c: "var(--red)", name: "Ligature units", sub: "rejected"},
+  {id: "D", b: "D", c: "var(--red)", name: "Ligature units", sub: "one unit per cluster"},
   {id: "E", b: "E", c: "var(--violet)", name: "Half letters", sub: "joining folded into the consonant"},
   {id: "F", b: "F", c: "#3a2a6b", name: "Half + subjoined letters", sub: "the Tibetan model"},
   {id: "V1", b: "V1", c: "#111418", name: "Visual order", sub: "A's units, stored as drawn", vis: true},
   {id: "V2", b: "V2", c: "#111418", name: "Visual pieces", sub: "body + stem, in drawn order", vis: true},
 ];
 const CARDS = {
-  A: {st: "Leaning: core", pro: ["One spelling per word: the tradition never changes the text", "Search, collation and segmentation read the cluster directly", "Presentation stays out of the text"], con: ["No plain-text way to ask for a form (today's ZWJ uses)", "An invisible character carries the cluster structure"]},
-  B: {st: "In reserve", pro: ["Same matching as A", "Gives today's ZWJ/ZWNJ control a defined meaning"], con: ["Two texts that look different can match, and the reverse", "Ignorable characters need rules for identifiers and spoofing"]},
-  C: {st: "Only if form proves to be spelling", pro: ["Records the Hindi/Sanskrit difference", "Eyelash ra would be ra + HALF"], con: ["The same word gets two spellings, one per tradition", "Every text has to commit to one style, though the same text is printed in both"]},
-  D: {st: "Rejected", pro: ["Full control"], con: ["The set of ligatures is open-ended and differs by tradition", "The encoding would have to fix one repertoire"]},
-  E: {st: "New: finalist with A", pro: ["Same information as A, so one spelling per word", "What users and font makers see is what is stored: one half form, one code point", "Eyelash ra is simply half ra; a standalone half form needs nothing special", "No invisible character"], con: ["Every consonant twice: about 40 more letters, and nukta letters need a rule", "“Half” is a misnomer where a tradition stacks or shows a virāma: it means “not last in the cluster”", "Rakār before a join needs a half rakār (क्र्य)", "Precedent with trouble: Malayalam chillus and Bengali khanda ta duplicated older sequences"]},
-  V1: {st: "Open (03): the i-sign question", pro: ["No reordering at all: stored order is drawn order", "Stored order is reading order", "Passes the tradition test"], con: ["Needs a prepend rule so that ि belongs to the following akṣara", "Backspace on कि removes क, unless editors delete by akṣara", "Search, sorting and transliteration must move ि back: Thai and Lao pay this in collation"]},
-  V2: {st: "Fails the tradition test", pro: ["A half form is just a body without its stem: no extra letters for stemmed consonants", "Visual spellings that Unicode forbids (अा for आ) become the normal ones"], con: ["Stemless letters (ङ छ ट ठ ड ढ द ह), ligatures and stacks don't split into body + stem", "The same word is spelled differently per tradition", "Phonology must be parsed back out for every use but display", "Kruti Dev and Zawgyi (Myanmar) show what visual encodings cost"]},
-  F: {st: "Fails the tradition test", pro: ["Draws exactly what a stacked tradition shows", "Tibetan precedent (U+0F90–U+0FBC)"], con: ["Like C, the same word is spelled differently per tradition", "Doubles the inventory again"]},
+  A: {st: "Option: joining with one character", pro: ["One spelling per word: the tradition never changes the text", "Search, collation and segmentation read the cluster directly", "Presentation stays out of the text"], con: ["No plain-text way to ask for a form (today's ZWJ uses)", "An invisible character carries the cluster structure"]},
+  B: {st: "Option: can be added to A or E", pro: ["Same matching as A", "Gives today's ZWJ/ZWNJ control a defined meaning"], con: ["Two texts that look different can match, and the reverse", "Ignorable characters need rules for identifiers and spoofing"]},
+  C: {st: "Option: the form is spelling", pro: ["Records the Hindi/Sanskrit difference", "Eyelash ra would be ra + HALF"], con: ["The same word gets two spellings, one per tradition", "Every text has to commit to one style, though the same text is printed in both"]},
+  D: {st: "Option: open-ended inventory", pro: ["Full control"], con: ["The set of ligatures is open-ended and differs by tradition", "The encoding would have to fix one repertoire"]},
+  E: {st: "Option: same information as A", pro: ["Same information as A, so one spelling per word", "What users and font makers see is what is stored: one half form, one code point", "Eyelash ra is simply half ra; a standalone half form needs nothing special", "No invisible character"], con: ["Every consonant twice: about 40 more letters, and nukta letters need a rule", "“Half” is a misnomer where a tradition stacks or shows a virāma: it means “not last in the cluster”", "Rakār before a join needs a half rakār (क्र्य)", "Precedent with trouble: Malayalam chillus and Bengali khanda ta duplicated older sequences"]},
+  V1: {st: "Option (03): drawn order", pro: ["No reordering at all: stored order is drawn order", "Stored order is reading order", "Passes the tradition test"], con: ["Needs a prepend rule so that ि belongs to the following akṣara", "Backspace on कि removes क, unless editors delete by akṣara", "Search, sorting and transliteration must move ि back: Thai and Lao pay this in collation"]},
+  V2: {st: "Option (03): drawn pieces", pro: ["A half form is just a body without its stem: no extra letters for stemmed consonants", "Visual spellings that Unicode forbids (अा for आ) become the normal ones"], con: ["Stemless letters (ङ छ ट ठ ड ढ द ह), ligatures and stacks don't split into body + stem", "The same word is spelled differently per tradition", "Phonology must be parsed back out for every use but display", "Kruti Dev and Zawgyi (Myanmar) show what visual encodings cost"]},
+  F: {st: "Option: the Tibetan model", pro: ["Draws exactly what a stacked tradition shows", "Tibetan precedent (U+0F90–U+0FBC)"], con: ["Like C, the same word is spelled differently per tradition", "Doubles the inventory again"]},
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[ch]);
@@ -481,8 +481,8 @@ $("sc").innerHTML = `<thead><tr><th scope="col">Goal</th>${SC_OPTS.map(id => { c
 $("legend").innerHTML = [
   ["vir0", "◌्", "Unicode's virāma: no vowel, join, or a visible stroke"],
   ["fmt w", "ZWJ", "Today's invisible hints"],
-  ["ra w", "reph", "Reph, rakār, eyelash ra (decided)"],
-  ["vir w", "virāma", "Visible virāma; the akṣara ends (decided)"],
+  ["ra w", "reph", "Reph, rakār, eyelash ra (settled)"],
+  ["vir w", "virāma", "Visible virāma; the akṣara ends (settled)"],
   ["join w", "join", "Conjoiner (A, B); C: join → half, join ↓ stack"],
   ["req w", "stack", "B: optional form request"],
   ["hlf", "क्‍", "E, F: a half letter"],

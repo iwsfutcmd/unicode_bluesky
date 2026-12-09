@@ -1,8 +1,12 @@
 # Proposals: a new encoding for Devanagari
 
 Design work for a clean-slate Devanagari encoding, built on the evidence in
-[`../ANALYSIS.md`](../ANALYSIS.md). Each file records one decision, or one
-open question, with the evidence for it and the options considered.
+[`../ANALYSIS.md`](../ANALYSIS.md). Each file takes one question. A few
+premises are settled; everything else is kept as a set of **options**, with
+the evidence for each and how each fares against the goals. The proposal
+carries the options forward side by side rather than choosing between
+them: a complete encoding is one choice from each set, and the comparisons
+are there to inform that choice, not to make it.
 
 None of this assigns code points. Units have working names (REPH, CONJOINER,
 …). Where we need to test them on real text, the prototype gives them
@@ -47,19 +51,29 @@ What every option is measured against:
 
 *Withdrawn:* an earlier draft had "text order follows speech" as a
 principle. It rested partly on typing, which is the IME's business, and
-it conflicts with goal 4. Where order matters it is now an open question
-([01](01-ra.md#reopened-where-reph-is-stored), [03](03-visual.md)).
+it conflicts with goal 4. Where order matters there are now options
+([01](01-ra.md#options-where-reph-is-stored), [03](03-visual.md)).
 
-## Status
+## Settled premises
 
-| # | Topic | Status |
-|---|-------|--------|
-| [01](01-ra.md) | Reph, rakār and eyelash ra as their own units | **Decided** |
-| [01](01-ra.md#reopened-where-reph-is-stored) | Where reph is stored: before its consonant, or last in the akṣara | **Reopened** |
-| [02](02-virama.md) | Visible virāma (two akṣaras) vs. conjunct (one akṣara) | **Decided** |
-| [02](02-virama.md#open-question-how-is-joining-encoded) | How joining is encoded: one conjoiner, form joiners, half letters, … | **Open** |
-| [03](03-visual.md) | Visual order and visual pieces instead of phonological units | **Open** |
-| [04](04-regional-forms.md) | Language-specific letter forms: separate code points or unified | **Open** |
+| # | Premise |
+|---|---------|
+| [01](01-ra.md) | Reph, rakār and eyelash ra are their own units |
+| [02](02-virama.md) | A visible virāma (two akṣaras) is separate from joining (one akṣara) |
+
+## Option sets
+
+| # | Question | Options |
+|---|----------|---------|
+| [01](01-ra.md#options-where-reph-is-stored) | Where reph is stored | (a) before the cluster · (b) last in the akṣara |
+| [02](02-virama.md#options-how-joining-is-encoded) | How joining is encoded | A one conjoiner · B conjoiner + requests · C form joiners · D ligature units · E half letters · F half + subjoined letters |
+| [03](03-visual.md#the-i-sign-two-options) | Where the i-sign is stored | O1 after its cluster · O2 before it, as drawn |
+| [03](03-visual.md#units-visual-pieces) | Letters or visual pieces | letters · V2 bodies and stems |
+| [04](04-regional-forms.md#options) | Language-specific forms | R1 unify, language picks · R2 separate code points · R3 unify + variation sequences · R4 the font decides |
+
+The sets are independent: any joining option can be combined with either
+reph position and either i-sign position. The options page lets you combine
+them.
 
 ## Options page
 

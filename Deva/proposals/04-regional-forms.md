@@ -1,6 +1,6 @@
 # 04. Language-specific letter forms
 
-**Status: open.** Nepali, Marathi and other languages draw some letters and
+**Options.** Nepali, Marathi and other languages draw some letters and
 digits differently. Should those forms be separate code points, or unified
 with the common letter?
 
@@ -48,13 +48,14 @@ would make that form a separate letter.
 | **R3** Unify, with optional variation sequences | LA + a variation selector for the Marathi form; the language sets the default | Plain text can fix the form where it matters (dictionaries, comparisons, mixed text). Matching ignores the selector | Another invisible character; needs a registry of sequences |
 | **R4** Unify; the font decides | A Marathi font draws the Marathi ल | No mechanism at all | Mixed-language text in one font can't show both forms |
 
-**Leaning: R1 with R3 available.** The forms pass the identity test, so
-they are one letter (ground rule: encode units of writing, not styles).
-Variation sequences give plain text a way to fix the form without a second
-letter. Han unification with ideographic variation sequences, and Cyrillic
+**Comparison.** The forms pass the identity test, which by the ground rule
+(encode units of writing, not styles) points to unifying them (R1, R4).
+R3 adds a way for plain text to fix the form without a second letter. R2
+makes the form explicit at the cost of folding in every process that
+matches text. R1 and R3 can be combined. Han unification with ideographic variation sequences, and Cyrillic
 regional forms selected by language, are the precedents.
 
-## Open points
+## Notes
 
 - **Digits:** the Nepali digits have the same values as the common ones.
   Unifying them is consistent with the letters, but digit shapes matter for
