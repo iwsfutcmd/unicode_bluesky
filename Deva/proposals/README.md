@@ -75,9 +75,10 @@ it conflicts with goal 4. Where order matters there are now options
 | [03](03-visual.md#the-i-sign-two-options) | Where the i-sign is stored | O1 after its cluster · O2 before it, as drawn |
 | [03](03-visual.md#units-visual-pieces) | Letters or visual pieces | letters · V2 bodies and stems |
 | [04](04-regional-forms.md#options) | Language-specific forms | R1 unify, language picks · R2 separate code points · R3 unify + variation sequences · R4 the font decides |
+| [05](05-atomic-conjuncts.md#options) | Atomic conjuncts (क्ष ज्ञ, perhaps त्र श्र) | K0 joined, as today · K1 letters, the sequence means unligated · K2 letters, the sequence not allowed · K3 letters that decompose |
 
 The sets are independent: any joining option can be combined with either
-reph position and either i-sign position. The options page lets you combine
+reph position, either i-sign position and any atomic-letter option. The options page lets you combine
 them.
 
 ## Options page

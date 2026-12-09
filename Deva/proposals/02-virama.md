@@ -134,6 +134,9 @@ with ZWJ and ZWNJ borrowed from General Punctuation.
 | **E** | 3: EYELASH is the half letter of ra | a half letter per consonant (~40), and half rakār | about 43 |
 | **F** | 3 | E's half letters + a subjoined letter per consonant (~40) | about 83 |
 
+Atomic letters ([05](05-atomic-conjuncts.md)) add 2 (क्ष ज्ञ) or 4 (with त्र
+श्र) to any option, and as many again to E and F for their half letters.
+
 Notes:
 - **E carries exactly A's information;** only the factoring differs. "Joins
   the next consonant" is folded into the consonant instead of following it
