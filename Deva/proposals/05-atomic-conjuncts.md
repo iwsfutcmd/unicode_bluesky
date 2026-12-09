@@ -49,7 +49,7 @@ consonant.
 | 1. Font magic | The most opaque ligatures are left to the font | **None for these:** a letter is a glyph | As K1 | As K1 in theory; fonts must handle both spellings |
 | 2. Grapheme ↔ code point | क्ष is three units, one of them invisible | **One letter, one code point** | As K1 | Two spellings for one grapheme |
 | 3. Akṣara | Clean | Clean | Clean | Clean, after normalization |
-| 5. Backspace on क्ष | Two or three steps | **One** | One | Depends on the normal form |
+| 5. Units for editors | क्ष is three units | **One unit** | One unit | One or three, by normal form |
 | 6. No ZWJ | Half क + ष has no way to be written in A, D, E | **The plain sequence is the unligated form** | No unligated form | As K0 |
 | Tradition test | Passes | Passes: क्ष and ज्ञ are ligatures in every tradition sampled | Passes | Passes |
 | Sound, search | Read from the parts | A property: KSSA = /kṣ/; JNYA's value depends on the language, like any letter's | As K1 | Read from the decomposition |

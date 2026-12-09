@@ -116,7 +116,7 @@ ligature, and a standalone half form (क्‍):
 | 2. Grapheme ↔ code point | A half form is two characters, one invisible | More invisible characters | Explicit, but invisible joiners | **One half form, one code point**, in horizontal traditions; in a stack the "half" letter is the top | Explicit in both traditions |
 | 3. Akṣara | Yes | Yes | Yes | Yes | Yes |
 | 4. Reordering | None added | None added | None added | None added | None added |
-| 5. Backspace on क्ष | Removes ष, then the conjoiner; क्‍ (half) shows in between | Same as A, plus the request | Same as A | Removes ष; one more removes the half क | Same as E |
+| 5. Units in क्ष, for editors | क, joiner, ष: three units in one akṣara; a half form is two, one invisible | As A, plus the request | As A | Half क, ष: **a half form is one unit** | As E |
 | Tradition test | Passes | Passes (requests aside) | **Fails** | Passes | **Fails** |
 | Size (see below) | 5 | 5, plus requests: about 8 | 6 | about 43; nukta letters need a rule | about 83 |
 
@@ -141,7 +141,7 @@ Notes:
 - **E carries exactly A's information;** only the factoring differs. "Joins
   the next consonant" is folded into the consonant instead of following it
   as its own character.
-- **E's strengths are goal 2 and editing.** A font maker maps one half
+- **E's strengths are goal 2 and goal 5.** A font maker maps one half
   glyph to one code point; a user who sees a half form sees one character,
   and a standalone half form (in teaching charts) needs nothing special.
   Eyelash ra becomes simply HALF-RA.
@@ -161,7 +161,7 @@ Notes:
 ### Comparison
 
 A and E both pass the tradition test and give a clean akṣara. E does
-better on goal 2 and on editing; A is smaller and makes no claim about the
+better on goals 2 and 5; A is smaller and makes no claim about the
 drawn form. B can be added to either, if plain-text control of the form is
 wanted. C and F record the tradition in the text, which is what they offer
 and what the tradition test counts against them. D needs an open-ended

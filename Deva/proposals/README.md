@@ -27,9 +27,12 @@ What every option is measured against:
    joined by a conjunct, half forms or stacking is **one** akṣara; consonants
    separated by a **visible** virāma are **two**.
 4. **Less reordering** between the stored order and the drawn order.
-5. **Editing and typography work on the akṣara:** cursor movement,
-   selection, deletion and backspace, and spacing (letter-spacing,
-   justification) should fall out of the encoding.
+5. **Editors, IMEs and typography can find the akṣara and its units.**
+   The boundaries of each akṣara, and of the units inside it, can be read
+   from the text without a font. Software can then decide cursor
+   movement, selection, deletion and spacing (letter-spacing,
+   justification). How deletion and backspace behave is the editor's or
+   the IME's choice, not the encoding's.
 6. **No ZWJ or ZWNJ, for anything.** Every distinction they carry today
    (eyelash ra, a requested half form, a visible virāma between consonants,
    a full ra after a half form) is either a unit of its own or presentation
@@ -38,9 +41,12 @@ What every option is measured against:
 
 ## Ground rules
 
-- **Input is the input method's job.** How people prefer to type (in
-  spoken order, by half letters, on a typewriter layout) does not decide
-  the encoding: an IME can map any keystrokes onto it.
+- **Input and editing are the input method's and the editor's job.** How
+  people prefer to type (in spoken order, by half letters, on a typewriter
+  layout) and how backspace should behave do not decide the encoding: an
+  IME can map any keystrokes onto it and delete by whatever unit users
+  expect. The encoding's part is to give the IME good information: where
+  each akṣara begins and ends, and what it is made of.
 - **Encode units of writing, not styles of drawing.** Within one akṣara,
   differences that only a typographic tradition makes (ligature, half
   form, stack) are one text. *Test:* does the difference survive
@@ -87,7 +93,8 @@ them.
 [`tools/viz_template.html`](tools/viz_template.html)) sets any text in every
 option, unit by unit under each akṣara, in a modern Hindi and a stacked
 Sanskrit style. It shows which options change the encoding when only the
-tradition changes, what backspace does in each, how letter-spacing falls
+tradition changes, the units an editor gets in each (stepped through as
+one possible backspace), how letter-spacing falls
 on akṣaras, and a scorecard against the goals.
 
 ## Prototype

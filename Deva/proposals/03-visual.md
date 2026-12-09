@@ -39,15 +39,15 @@ and needn't be encoded. That leaves **the i-sign**.
 | 1. Font magic | The font picks a length spanning the cluster | The same: it must look ahead instead of back |
 | 2. Grapheme ↔ code point | Stored order differs from what the eye reads | **Stored order is reading order** |
 | 3. Akṣara | Falls out: marks extend the akṣara | Needs a "prepend" rule so that ि joins the following akṣara (as UAX #29 does for Prepend characters) |
-| 5. Cursor, backspace | Backspace on कि removes ि, leaving क | Backspace removes क, leaving ि with no consonant, unless editors delete by akṣara |
+| 5. Units for editors | ि is a mark of its akṣara | ि comes before its akṣara: editors and IMEs need a prepend rule to attach it to the following consonant, and deleting one unit from the end of कि removes क |
 | Search, sorting, transliteration | Read in order | Must move ि after its cluster first |
 | Precedent | Every Indic script in Unicode | Thai and Lao pre-vowels: their collation needs a special rule, and UAX #29 lets the cursor stop between the vowel and its consonant |
 
 **Comparison.** O2 is the only remaining way to take reordering out of
 Devanagari entirely (goal 4) and to make stored order match reading order
-(goal 2). Its cost falls on everything that reads the text for sound, and on
-backspace, unless editors treat the akṣara as the unit of deletion. Goal 5
-suggests they should anyway.
+(goal 2). Its cost falls on everything that reads the text for sound, and on the
+akṣara rule that IMEs and editors depend on, which must look forward from
+ि. How deletion behaves is up to them either way.
 
 ## Units: visual pieces
 
