@@ -171,8 +171,8 @@ const D = {"styles":[{"key":"hindi","label":"Modern Hindi style","font":"Noto Sa
 // Inlined into the options page by build_viz.py; checked against proto.py by
 // `node proto.js --check < corpus` (see the Makefile).
 const P = (() => {
-  const REPH = "\u{F0D00}", RAKAR = "\u{F0D01}", EYELASH = "\u{F0D02}", VIRAMA = "\u{F0D03}", CONJOINER = "\u{F0D04}";
-  const NAMES = {[REPH]: "REPH", [RAKAR]: "RAKAR", [EYELASH]: "EYELASH", [VIRAMA]: "VIRAMA", [CONJOINER]: "CONJOINER"};
+  const REPH = "\u{F0D00}", RAKAR = "\u{F0D01}", EYELASH = "\u{F0D02}", VIRAMA = "\u{F0D03}", CONJOINER = "\u{F0D04}", HALFREQ = "\u{F0D05}";
+  const NAMES = {[REPH]: "REPH", [RAKAR]: "RAKAR", [EYELASH]: "EYELASH", [VIRAMA]: "VIRAMA", [CONJOINER]: "CONJOINER", [HALFREQ]: "HALFREQ"};
   const RA = "\u0930", RRA = "\u0931", NUKTA = "\u093C", VIR = "\u094D", ZWJ = "\u200D", ZWNJ = "\u200C";
   const VOCALIC_R = "\u090B\u0960";
   const isCons = c => !!c && ((c >= "\u0915" && c <= "\u0939") || (c >= "\u0958" && c <= "\u095F") || (c >= "\u0978" && c <= "\u097F"));
@@ -187,6 +187,7 @@ const P = (() => {
       const c = s[i], nxt = s[i + 1] || "", nxt2 = s[i + 2] || "";
       const prevJoin = out[out.length - 1] === CONJOINER;
       if (c === RRA && nxt === VIR && !prevJoin) { push(EYELASH, 2); inCluster = true; continue; }  // ऱ् is eyelash ra
+      if (c === RA && nxt === ZWJ && nxt2 === VIR && !prevJoin) { push(EYELASH, 3); inCluster = true; continue; }  // so is र‍्
       if (c === RA && nxt === VIR && !prevJoin) {
         if (nxt2 === ZWJ) { push(EYELASH, 3); inCluster = true; continue; }
         if (isCons(nxt2) || (nxt2 && VOCALIC_R.includes(nxt2))) { push(REPH, 2); inCluster = false; continue; }
@@ -194,9 +195,15 @@ const P = (() => {
       if (c === VIR) {
         if (nxt === RA && inCluster) { push(RAKAR, 2); continue; }
         if (nxt === ZWNJ) { push(VIRAMA, 2); inCluster = false; continue; }
-        if (nxt === ZWJ || isCons(nxt)) { push(CONJOINER, 1); continue; }
+        if (nxt === ZWJ) {  // क्‍ष: half form requested; before a full ra the ZWJ is absorbed
+          push(CONJOINER, 1);
+          if (nxt2 === RA) { src[src.length - 1] += ZWJ; i += 1; } else push(HALFREQ, 1);
+          continue;
+        }
+        if (isCons(nxt)) { push(CONJOINER, 1); continue; }
         push(VIRAMA, 1); inCluster = false; continue;
       }
+      if (c === ZWJ || c === ZWNJ) { if (src.length) src[src.length - 1] += c; i += 1; continue; }  // requested nothing: dropped
       push(c, 1);
       inCluster = isCons(c) || (c === NUKTA && inCluster) || c === EYELASH;
     }
@@ -211,13 +218,14 @@ const P = (() => {
       else if (c === RAKAR) out += VIR + RA;
       else if (c === EYELASH) out += RA + VIR + ZWJ;
       else if (c === VIRAMA) out += VIR + (isCons(nxt) || nxt === RA ? ZWNJ : "");
+      else if (c === HALFREQ) out += ZWJ;
       else if (c === CONJOINER) out += VIR + (nxt === RA ? ZWJ : "");
       else out += c;
     });
     return out.normalize("NFC");
   }
 
-  return {REPH, RAKAR, EYELASH, VIRAMA, CONJOINER, NAMES, RA, VIR, ZWJ, ZWNJ, NUKTA, isCons, toModel, toUnicode,
+  return {REPH, RAKAR, EYELASH, VIRAMA, CONJOINER, HALFREQ, NAMES, RA, VIR, ZWJ, ZWNJ, NUKTA, isCons, toModel, toUnicode,
           show: u => u.map(c => NAMES[c] || c).join(" ")};
 })();
 
@@ -249,7 +257,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[ch]);
 const MARK = /^[\p{M}]$/u;
 const isVowelLetter = c => (c >= "ऄ" && c <= "औ") || c === "ॠ" || c === "ॡ" || (c >= "ॲ" && c <= "ॷ");
-const isNew = u => u === P.RAKAR || u === P.VIRAMA || u === P.CONJOINER;
+const isNew = u => u === P.RAKAR || u === P.VIRAMA || u === P.CONJOINER || u === P.HALFREQ;
 const base = c => c.normalize("NFD")[0];
 let style = "hindi", rephLast = true;
 const TAILMARK = c => /^\u25CC?[\u0900-\u0903\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]$/u.test(c);
@@ -267,7 +275,7 @@ function aksharas(text) {
   const us = P.toModel(text, true), gs = [];
   us.forEach((x, k) => {
     const prev = us[k - 1] && us[k - 1].u, prev2 = us[k - 2] && us[k - 2].u;
-    const glue = prev === P.CONJOINER || prev === P.REPH || prev === P.EYELASH || (prev === P.ZWJ && prev2 === P.CONJOINER);
+    const glue = prev === P.CONJOINER || prev === P.REPH || prev === P.EYELASH || (prev === P.HALFREQ && prev2 === P.CONJOINER);
     const attach = isNew(x.u) || MARK.test(x.u) || x.u === P.ZWJ || x.u === P.ZWNJ;
     if (gs.length && (attach || glue) && !gs[gs.length - 1].gap) gs[gs.length - 1].us.push(x);
     else gs.push({us: [x], gap: /^\s$/.test(x.u)});
@@ -279,7 +287,7 @@ function aksharas(text) {
 function pairAt(us, k) {
   let a = "", b = "";
   for (let j = k - 1; j >= 0; j--) { const u = us[j].u; if (P.isCons(u)) { a = base(u); break; } if (u !== P.NUKTA && u !== P.RAKAR) break; }
-  for (let j = k + 1; j < us.length; j++) { const u = us[j].u; if (P.isCons(u)) { b = base(u); break; } if (u !== P.ZWJ) break; }
+  for (let j = k + 1; j < us.length; j++) { const u = us[j].u; if (P.isCons(u)) { b = base(u); break; } if (u !== P.HALFREQ) break; }
   return D.forms[style][a + b] || "h";
 }
 
@@ -357,13 +365,14 @@ function encode0(g, opt) {
       let [cls, t, title] = UNIT[u];
       if (opt === "C" && u === P.CONJOINER) { cls = "join"; t = f === "s" ? "join ↓" : "join →"; title = f === "s" ? "STACK: the next consonant goes under this one" : "HALF: the next consonant follows this one"; }
       out.push(chip(cls, t, title, true));
-      if (opt === "B" && u === P.CONJOINER && f !== "l" && !(us[k + 1] && us[k + 1].u === P.ZWJ))
+      if (opt === "B" && u === P.CONJOINER && f !== "l" && !(us[k + 1] && us[k + 1].u === P.HALFREQ))
         out.push(chip("req", {s: "stack", v: "open", h: "half", n: "half"}[f], "Optional form request, ignored for matching", true));
       continue;
     }
-    if (u === P.ZWJ) {
-      out.push(opt === "B" ? chip("req", "half", "Form request (today's ZWJ)", true) : chip("fmt", "ZWJ", "Today's half-form request: this option has no equivalent", true));
-      continue;
+    if (u === P.HALFREQ) {  // today's ZWJ after a virāma
+      if (opt === "B") out.push(chip("req", "half", "HALF request: today's ZWJ, as its own character", true));
+      else if (opt === "C") { const j = out.length - 1; if (out[j] && out[j].cls.startsWith("join")) out[j] = chip("join", "join →", "HALF: today's ZWJ request becomes the side-by-side joiner", true); }
+      continue;  // A, D, E, F, V1: the form is the font's; the request is dropped
     }
     out.push(chip("", MARK.test(u) ? "◌" + u : u, hex(u)));
   }
@@ -403,7 +412,7 @@ function backspaceStates(text, gs) {
       const merged = [];
       for (const pc of ps) {
         const u = all[pc[0]];
-        if (u === P.CONJOINER && merged.length) {
+        if ((u === P.CONJOINER || u === P.HALFREQ) && merged.length) {
           let last = merged.pop();
           while (merged.length && [P.NUKTA, P.RAKAR].includes(all[last[0]])) last = merged.pop().concat(last);
           merged.push(last.concat(pc));
@@ -435,6 +444,7 @@ const SCORE = [
   ["4. Less reordering", {today: [0, "i-sign and reph"], A: [1, "i-sign; reph unless stored last"], B: [1, "As A"], C: [1, "As A"], E: [1, "As A"], F: [1, "As A"], V1: [2, "None"], V2: [2, "None"]}],
   ["5. Editing and spacing", {today: [1, "Backspace by code point; spacing by grapheme"], A: [2, "Delete and space by akṣara"], B: [1, "Requests are extra invisible steps"], C: [2, "As A"], E: [2, "A half form goes in one step"], F: [2, "As E"], V1: [1, "Backspace on कि removes क"], V2: [0, "Backspace removes a stem"]}],
   ["Tradition test", {today: [2, "Can't record a tradition"], A: [2, "Passes"], B: [2, "Passes, requests aside"], C: [0, "Fails"], E: [2, "Passes"], F: [0, "Fails"], V1: [2, "Passes"], V2: [0, "Fails"]}],
+  ["6. No ZWJ or ZWNJ", {today: [0, "ZWJ for eyelash ra and half forms; ZWNJ for a visible virāma"], A: [2, "Eyelash and virāma are units; a half-form request is presentation, so there is none"], B: [1, "Requests are characters of their own, but still invisible ones"], C: [2, "The joiner says side by side or stacked"], E: [2, "A half letter is a character, standalone too"], F: [2, "As E"], V1: [2, "As A"], V2: [2, "Bodies are characters"]}],
   ["Inventory", {today: [2, "As is"], A: [2, "+1"], B: [1, "+1, plus requests"], C: [2, "+2"], E: [0, "About 40 half letters"], F: [0, "About 80"], V1: [2, "As A"], V2: [1, "Bodies, stem, and atoms"]}],
 ];
 
@@ -480,7 +490,7 @@ $("sc").innerHTML = `<thead><tr><th scope="col">Goal</th>${SC_OPTS.map(id => { c
   SCORE.map(([g, row]) => `<tr><th scope="row">${esc(g)}</th>${SC_OPTS.map(id => `<td><span class="dot l${row[id][0]}"></span>${esc(row[id][1])}</td>`).join("")}</tr>`).join("")}</tbody>`;
 $("legend").innerHTML = [
   ["vir0", "◌्", "Unicode's virāma: no vowel, join, or a visible stroke"],
-  ["fmt w", "ZWJ", "Today's invisible hints"],
+  ["fmt w", "ZWJ", "Today's invisible hints (no option uses them)"],
   ["ra w", "reph", "Reph, rakār, eyelash ra (settled)"],
   ["vir w", "virāma", "Visible virāma; the akṣara ends (settled)"],
   ["join w", "join", "Conjoiner (A, B); C: join → half, join ↓ stack"],

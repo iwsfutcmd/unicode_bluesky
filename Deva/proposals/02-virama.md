@@ -54,7 +54,10 @@ half, stacked or ligated form for every pair, or a generic one.
 
 **Converting today's text:** U+094D between consonants doesn't say which
 was meant. The prototype maps it to joining, which is what Unicode asks
-for, and ZWNJ to VIRAMA. A Hindi corpus may need a language rule (VIRAMA
+for, and ् ZWNJ to VIRAMA. Today's ् ZWJ (a half form requested) becomes
+a placeholder HALFREQ unit, which is option B's request and which the other
+options drop; any other ZWJ or ZWNJ is dropped. No ZWJ or ZWNJ survives
+conversion (goal 6). A Hindi corpus may need a language rule (VIRAMA
 after the stemless consonants) where the source font showed a virāma.
 
 ### How today's fonts draw clusters
@@ -89,6 +92,21 @@ shows one wherever it has no form for a cluster after a stemless consonant
 
 Visual alternatives (stored in drawn order, or as bodies and stems) are in
 [03](03-visual.md).
+
+**Without ZWJ or ZWNJ (goal 6).** Each option has to cover what today's
+hints do. Eyelash ra (EYELASH), a visible virāma (VIRAMA) and a full ra
+after a half form (CONJOINER र, vs. RAKAR) are settled units in every
+option. What remains is the requested half form, क्‍ष instead of the
+ligature, and a standalone half form (क्‍):
+
+| | Requested half form | Standalone half form |
+|--|--|--|
+| **A** | Not recorded: presentation | No way to write it |
+| **B** | Its own HALF request character | CONJOINER + request with nothing after it |
+| **C** | The HALF joiner | HALF joiner with nothing after it |
+| **D** | Not recorded | No way to write it |
+| **E**, **F** | Not recorded: HALF-KA ष may be ligated | The half letter alone |
+
 
 ### Against the goals
 

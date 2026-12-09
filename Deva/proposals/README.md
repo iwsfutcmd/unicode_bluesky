@@ -30,6 +30,11 @@ What every option is measured against:
 5. **Editing and typography work on the akṣara:** cursor movement,
    selection, deletion and backspace, and spacing (letter-spacing,
    justification) should fall out of the encoding.
+6. **No ZWJ or ZWNJ, for anything.** Every distinction they carry today
+   (eyelash ra, a requested half form, a visible virāma between consonants,
+   a full ra after a half form) is either a unit of its own or presentation
+   the text does not record. Neither character is needed in Devanagari
+   text.
 
 ## Ground rules
 
