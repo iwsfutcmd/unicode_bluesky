@@ -118,7 +118,21 @@ ligature, and a standalone half form (क्‍):
 | 4. Reordering | None added | None added | None added | None added | None added |
 | 5. Backspace on क्ष | Removes ष, then the conjoiner; क्‍ (half) shows in between | Same as A, plus the request | Same as A | Removes ष; one more removes the half क | Same as E |
 | Tradition test | Passes | Passes (requests aside) | **Fails** | Passes | **Fails** |
-| Size | +1 | +1, plus requests | +2 | +1 per consonant (~40); nukta letters need a rule | E, plus 1 per consonant again |
+| Size (see below) | 5 | 5, plus requests: about 8 | 6 | about 43; nukta letters need a rule | about 83 |
+
+**Size** counts the units each option has beyond the letters, vowel signs
+and marks, which all options share. Every option includes the settled
+units REPH, RAKAR, EYELASH and VIRAMA (4); today the count is 1 (U+094D),
+with ZWJ and ZWNJ borrowed from General Punctuation.
+
+| | Settled | Joining | Total |
+|--|--|--|--|
+| **A** | 4 | CONJOINER | 5 |
+| **B** | 4 | CONJOINER + requests (half, stack, open) | about 8 |
+| **C** | 4 | HALF, STACK | 6 |
+| **D** | 4 | one per cluster: hundreds, open-ended | — |
+| **E** | 3: EYELASH is the half letter of ra | a half letter per consonant (~40), and half rakār | about 43 |
+| **F** | 3 | E's half letters + a subjoined letter per consonant (~40) | about 83 |
 
 Notes:
 - **E carries exactly A's information;** only the factoring differs. "Joins
