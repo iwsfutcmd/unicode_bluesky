@@ -27,7 +27,7 @@ h2{font-weight:800;font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:
 p{margin:0 0 12px;max-width:68ch}
 .lede{color:var(--mute);font-size:17px}
 .deva{font-family:NotoDeva,"Noto Sans Devanagari",sans-serif}
-.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px 20px;align-items:end;margin-top:18px}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:12px 20px;align-items:end;margin-top:18px}
 label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
 #txt{width:100%;font:22px/1.3 NotoDeva,sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 #txt:focus,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
@@ -115,6 +115,7 @@ footer p{max-width:none}
    <div><label for="txt">Text</label><input id="txt" lang="sa" dir="ltr" autocomplete="off" spellcheck="false"></div>
    <div><label id="stl">Tradition</label><div class="seg" role="group" aria-labelledby="stl" id="style"></div></div>
    <div><label id="rpl">Reph stored</label><div class="seg" role="group" aria-labelledby="rpl" id="reph"><button type="button" data-r="0">First</button><button type="button" data-r="1">Last</button></div></div>
+   <div><label id="atl">Atomic letters (05)</label><div class="seg" role="group" aria-labelledby="atl" id="atom"><button type="button" data-a="0">None</button><button type="button" data-a="1" lang="sa">क्ष ज्ञ</button><button type="button" data-a="2" lang="sa">+ त्र श्र</button></div></div>
   </div>
   <div class="samples" id="samples" aria-label="Sample texts"></div>
   <div class="renders" id="renders"></div>
@@ -168,7 +169,7 @@ footer p{max-width:none}
 {
 const D = /*DATA*/;
 /*PROTO*/
-const SAMPLES = ["षड्दर्शन", "वाङ्मय", "पङ्क्ति", "कुड्मल", "धर्मक्षेत्रे कुरुक्षेत्रे", "सिद्धि", "स्त्रियों", "वाऱ्याने", "वार्याने", "निर्ऋति", "क्र्य", "जगत्", "क्\u200Dष", "क्\u200Cष", "विद्या"];
+const SAMPLES = ["षड्दर्शन", "लक्ष्मी ज्ञान", "क्षत्रिय श्रीमान्", "वाङ्मय", "पङ्क्ति", "कुड्मल", "धर्मक्षेत्रे कुरुक्षेत्रे", "सिद्धि", "स्त्रियों", "वाऱ्याने", "वार्याने", "निर्ऋति", "क्र्य", "जगत्", "क्\u200Dष", "क्\u200Cष", "विद्या"];
 const SAMPLE_NOTE = {"क्\u200Dष": "+ZWJ", "क्\u200Cष": "+ZWNJ"};
 const OPTS = [
   {id: "today", b: "U", c: "#5b6270", name: "Unicode today", sub: "U+094D does every job"},
@@ -197,7 +198,28 @@ const MARK = /^[\p{M}]$/u;
 const isVowelLetter = c => (c >= "ऄ" && c <= "औ") || c === "ॠ" || c === "ॡ" || (c >= "ॲ" && c <= "ॷ");
 const isNew = u => u === P.RAKAR || u === P.VIRAMA || u === P.CONJOINER || u === P.HALFREQ;
 const base = c => c.normalize("NFD")[0];
-let style = "hindi", rephLast = true;
+let style = "hindi", rephLast = true, atomLevel = 1;
+// 05: atomic conjuncts encoded as letters of their own
+const ATOMS = [["\u0915", "\u0937", "KSSA"], ["\u091C", "\u091E", "JNYA"]];
+const ATOMS_R = [["\u0924", "TRA"], ["\u0936", "SHRA"]];
+const ATOM_NAME = {};
+function atomAt(us, k) {  // length of the atomic letter starting at us[k], or 0
+  const u = k => us[k] && (us[k].u !== undefined ? us[k].u : us[k]);
+  if (atomLevel >= 1) for (const [a, b] of ATOMS) if (u(k) === a && u(k + 1) === P.CONJOINER && u(k + 2) === b) return 3;
+  if (atomLevel >= 2) for (const [a] of ATOMS_R) if (u(k) === a && u(k + 1) === P.RAKAR) return 2;
+  return 0;
+}
+function atomize(us) {
+  const out = [];
+  for (let k = 0; k < us.length; k++) {
+    const n = atomAt(us, k);
+    if (n) { const t = us.slice(k, k + n).map(x => x.src).join("").replace(/\u200D/g, ""); out.push({u: t, src: t, atom: true}); k += n - 1; }
+    else out.push(us[k]);
+  }
+  return out;
+}
+ATOMS.forEach(([a, b, n]) => ATOM_NAME[a + "\u094D" + b] = n);
+ATOMS_R.forEach(([a, n]) => ATOM_NAME[a + "\u094D\u0930"] = n);
 const TAILMARK = c => /^\u25CC?[\u0900-\u0903\u0951-\u0954\u1CD0-\u1CFF\uA8E0-\uA8F1]$/u.test(c);
 function placeReph(cs, last) {  // reph after the vowel sign, before nasal and Vedic marks
   const r = cs.findIndex(c => c.t === "reph");
@@ -265,6 +287,7 @@ function pieces(g) {
 }
 
 function encode(g, opt) {
+  if (opt !== "today" && atomLevel) g = {us: atomize(g.us)};
   if (opt === "V1") return drawnOrder(encode0(g, "A"));
   if (opt === "today" || opt === "V2") return encode0(g, opt);
   return placeReph(encode0(g, opt), rephLast);
@@ -312,6 +335,7 @@ function encode0(g, opt) {
       else if (opt === "C") { const j = out.length - 1; if (out[j] && out[j].cls.startsWith("join")) out[j] = chip("join", "join →", "HALF: today's ZWJ request becomes the side-by-side joiner", true); }
       continue;  // A, D, E, F, V1: the form is the font's; the request is dropped
     }
+    if (ATOM_NAME[u]) { out.push(chip("lig", u, ATOM_NAME[u] + ": an atomic letter of its own (05)")); continue; }
     out.push(chip("", MARK.test(u) ? "◌" + u : u, hex(u)));
   }
   return out;
@@ -345,7 +369,11 @@ function backspaceStates(text, gs) {
   gs.forEach(g => { const ids = g.us.map(x => { all.push(x.u); return all.length - 1; }); g.ids = ids; });
   const pieces = [];
   for (const g of gs) {
-    let ps = g.ids.map(i => [i]);
+    let ps = [];
+    for (let j = 0; j < g.ids.length; j++) {
+      const n = atomLevel ? atomAt(all, g.ids[j]) : 0;
+      ps.push(g.ids.slice(j, j + (n || 1))); j += (n || 1) - 1;
+    }
     if (bsOpt === "E") {
       const merged = [];
       for (const pc of ps) {
@@ -404,6 +432,7 @@ function render() {
   $("mx").innerHTML = head + `<tbody>${body}</tbody>`;
   document.querySelectorAll("#style button").forEach(b => b.setAttribute("aria-pressed", b.dataset.s === style));
   document.querySelectorAll("#reph button").forEach(b => b.setAttribute("aria-pressed", (b.dataset.r === "1") === rephLast));
+  document.querySelectorAll("#atom button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.a === atomLevel));
   document.querySelectorAll("#bsopt button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === bsOpt));
   const st = backspaceStates(text, gs).slice(0, 12);
   $("bs").innerHTML = st.map((t, k) => `${k ? '<span class="ar">⌫</span>' : ""}<span class="st2 f-${style}">${t ? esc(t) : "∅"}</span>`).join("");
@@ -419,6 +448,7 @@ $("style").addEventListener("click", e => { const b = e.target.closest("button")
 $("samples").innerHTML = SAMPLES.map((s, i) => `<button type="button" lang="sa" data-i="${i}" title="${esc([...s].map(hex).join(" "))}">${esc(s)}${SAMPLE_NOTE[s] ? ` <small style="font:600 13px Figtree,sans-serif">${esc(SAMPLE_NOTE[s])}</small>` : ""}</button>`).join("");
 $("samples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("txt").value = SAMPLES[+b.dataset.i]; render(); } });
 $("txt").addEventListener("input", render);
+$("atom").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { atomLevel = +b.dataset.a; render(); } });
 $("reph").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { rephLast = b.dataset.r === "1"; render(); } });
 $("bsopt").innerHTML = BS_OPTS.map(id => { const o = OPTS.find(x => x.id === id); return `<button type="button" data-o="${id}">${esc(o.b)} ${esc(o.name)}</button>`; }).join("");
 $("bsopt").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { bsOpt = b.dataset.o; render(); } });
